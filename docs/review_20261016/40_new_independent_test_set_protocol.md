@@ -155,6 +155,8 @@
    - **注释质量**：8 种中 5 种是 GenBank 提交注释，没有 NCBI BUSCO。是否通过要等下载后的 Q5 核验（§10）。*Descurainia sophia* 在 261 Mb 上注有 49,028 个蛋白编码基因，密度偏高，需重点看 Q5。
    - **Tiberius 适用范围**：*Nuphar pumila*（Nymphaeales）不在 Tiberius angiosperms 模型的 Mesangiospermae 范围内，与现有面板的 Amborella 同样处理（只作敏感性行）。
 
+5. **用户决定（2026-11-24，原话）**："M2、X 保持空缺，其余按规则不改"。据此：M2、X 两个槽位留空；第 4 条所列事项（与 T2 训练物种同科、同属暴露、规模、注释风格）不改规则，按现行规则执行。testset2 定为 §8 的 8 个物种。
+
 ## 10. 下载与派生输入（ont，2026-11-24 21:01–21:32 CET）
 
 - 代码：`experiments/TESTSET2/scripts/`（`ts2_download.sh`、`ts2_common.py` 重定向冻结代码的路径与物种表、`ts2_prep.py`、`ts2_run.sh`）。PANEL-PREP / PANEL-P6 的冻结文件未改动（ont 与本地 md5 一致）。
