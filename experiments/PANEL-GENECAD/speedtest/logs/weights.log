@@ -1,0 +1,10 @@
+Wed Nov 25 03:56:32 CST 2026
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:01<00:05,  1.83s/it]Fetching 4 files:  50%|█████     | 2/4 [00:02<00:01,  1.15it/s]Fetching 4 files: 100%|██████████| 4/4 [02:18<00:00, 43.08s/it]Fetching 4 files: 100%|██████████| 4/4 [02:18<00:00, 34.61s/it]
+/work/home/hhbgroup02/.cache/fontconfig-x2/g11/hf/hub/models--plantcad--genecad_plant/snapshots/21c98c7f895a7f3c5b65f9e7c4c76b7ac7229963
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files:   5%|▍         | 1/21 [00:01<00:31,  1.58s/it]Fetching 21 files:  43%|████▎     | 9/21 [00:02<00:03,  3.83it/s]Fetching 21 files:  48%|████▊     | 10/21 [00:51<01:18,  7.10s/it]Fetching 21 files: 100%|██████████| 21/21 [00:51<00:00,  2.45s/it]
+/work/home/hhbgroup02/.cache/fontconfig-x2/g11/hf/hub/models--emarro--pcad2-200M-cnet-baseline/snapshots/5574ff5dd1795fe58ac929bd89a7f41a07e05997
+4.1G	/work/home/hhbgroup02/.cache/fontconfig-x2/g11/hf
+/work/home/hhbgroup02/.cache/fontconfig-x2/g11/hf/hub/models--plantcad--genecad_plant/snapshots/21c98c7f895a7f3c5b65f9e7c4c76b7ac7229963/model.ckpt
+/work/home/hhbgroup02/.cache/fontconfig-x2/g11/hf/hub/models--emarro--pcad2-200M-cnet-baseline/snapshots/5574ff5dd1795fe58ac929bd89a7f41a07e05997/model.safetensors
+Wed Nov 25 03:59:50 CST 2026
+W_DONE

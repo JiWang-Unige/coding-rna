@@ -1,0 +1,306 @@
+=================================================================
+GeneCAD Prediction Pipeline
+Version: 0.6.1
+=================================================================
+Using GPU(s): 0  (1 total)
+Input FASTA: /work/home/hhbgroup02/.cache/fontconfig-x2/g11/data/sub.fa
+Output Dir:  /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1
+Species ID:  sp
+Mode:        plant  (emarro/pcad2-200M-cnet-baseline + plantcad/genecad_plant)
+Top contigs: all
+Min tx len:  3
+ORF shift:   300
+Decoder:     hybrid (keep partial: 0, merge max gap: 20000)
+Frame-aware: 0 (min intron 20, min exon 9 @ strictness 16, allow U12 introns: 0)
+CPU workers: 8
+=================================================================
+  GPU 0: batch size 20 (detected 24040 MiB free VRAM)
+  > TIP: If you run into CUDA Out-Of-Memory (OOM) errors, lower this using '-b <size>'
+=================================================================
+Discovering chromosomes from FASTA file...
+=================================================================
+Found 1 chromosomes/sequences:
+NC_141374.1
+
+=================================================================
+Extracting sequences for all chromosomes (single pass over FASTA)...
+=================================================================
+Extracting 1 chromosome(s) needing sequences.zarr...
+/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/numcodecs/__init__.py:108: DeprecationWarning: crc32c usage is deprecated since numcodecs v0.16.4. It is recommended to install google_crc32c instead.
+  from numcodecs.checksum32 import CRC32, Adler32, JenkinsLookup3
+2026-11-25 04:18:52,171 - INFO - Loading tokenizer from emarro/pcad2-200M-cnet-baseline
+2026-11-25 04:18:52,296 - INFO - Vectorizing token map: {'[reserved]': 5, '[RESERVED]': 5, 'a': 7, 'A': 7, 'c': 8, 'C': 8, 'g': 9, 'G': 9, 't': 10, 'T': 10, 'n': 11, 'N': 11, 'm': 6, 'M': 6, 'r': 6, 'R': 6, 'w': 6, 'W': 6, 's': 6, 'S': 6, 'y': 6, 'Y': 6, 'k': 6, 'K': 6, 'v': 6, 'V': 6, 'h': 6, 'H': 6, 'd': 6, 'D': 6, 'b': 6, 'B': 6, 'x': 6, 'X': 6}
+2026-11-25 04:18:52,296 - INFO - [species=sp] Processing FASTA file: /work/home/hhbgroup02/.cache/fontconfig-x2/g11/data/sub.fa
+2026-11-25 04:18:52,354 - INFO - [species=sp] Processing NC_141374.1 (from NC_141374.1), length: 20035207
+2026-11-25 04:18:52,419 - INFO - [species=sp] Creating dataset...
+2026-11-25 04:18:52,448 - INFO - [species=sp] Tokenizing forward strand: AGGGGGGGGGGGGGAACTCCTAAACCCCTAAACCCCCTAAACCCTAAACCCTAAACCCTAAACC ...
+2026-11-25 04:18:52,665 - INFO - [species=sp] Token ID frequencies: {10: 6366924, 7: 6343783, 9: 3664097, 8: 3652003, 11: 8400}
+2026-11-25 04:18:52,665 - INFO - [species=sp] Tokenizing reverse strand: TCCCCCCCCCCCCCTTGAGGATTTGGGGATTTGGGGGATTTGGGATTTGGGATTTGGGATTTGG ...
+2026-11-25 04:18:52,874 - INFO - [species=sp] Token ID frequencies: {7: 6366924, 10: 6343783, 8: 3664097, 9: 3652003, 11: 8400}
+2026-11-25 04:18:52,876 - INFO - [species=sp] Saving NC_141374.1 dataset to /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/NC_141374.1/sequences_NC_141374.1.zarr
+2026-11-25 04:18:56,123 - INFO - [species=sp] Saved 1 chromosome sequences to their own Zarr stores
+2026-11-25 04:18:56,123 - INFO - Done: 1 chromosome(s) extracted in one pass
+
+Decoding up to 1 chromosome(s) at once (longest sequence 20 Mb, 60 GB RAM available, CPU allows 1)
+=================================================================
+Processing 1 chromosome(s) in parallel — one GPU per chromosome.
+=================================================================
+[worker 0] Loading model once for scaffold manifest /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/.state/predict_manifest_0.json
+/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/numcodecs/__init__.py:108: DeprecationWarning: crc32c usage is deprecated since numcodecs v0.16.4. It is recommended to install google_crc32c instead.
+  from numcodecs.checksum32 import CRC32, Adler32, JenkinsLookup3
+2026-11-25 04:19:51,723 - INFO - Manifest mode: 1 sequence(s) to process
+2026-11-25 04:19:51,725 - INFO - create_predictions starting: rank=0, world_size=1, device=cuda:0
+2026-11-25 04:19:51,725 - INFO - Loading model from plantcad/genecad_plant
+2026-11-25 04:19:51,725 - INFO - Local path for classifier plantcad/genecad_plant not found; attempting Hugging Face download ...
+2026-11-25 04:19:51,756 - INFO - Downloaded classifier to plantcad/genecad_plant
+2026-11-25 04:19:56,752 - INFO - Patched config.auto_map to fix HuggingFace repo typo (models_mixer_seq -> mixer_seq)
+Some weights of HNetForCausalLM were not initialized from the model checkpoint at emarro/pcad2-200M-cnet-baseline and are newly initialized: ['backbone.main_network.layers.0.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.0.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.1.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.1.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.10.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.10.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.11.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.11.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.12.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.12.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.13.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.13.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.14.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.14.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.15.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.15.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.16.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.16.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.17.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.17.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.18.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.18.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.19.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.19.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.2.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.2.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.20.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.20.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.21.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.21.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.22.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.22.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.4.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.4.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.5.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.5.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.6.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.6.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.7.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.7.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.8.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.8.mixer.mamba_rev.out_proj.weight', 'backbone.main_network.layers.9.mixer.mamba_rev.in_proj.weight', 'backbone.main_network.layers.9.mixer.mamba_rev.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+2026-11-25 04:20:04,179 - INFO - Fixed 44 weight ties (fwd/rev parameter pairs)
+2026-11-25 04:20:04,180 - INFO - Base model params: 403,181,696 (before tie fix) -> 258,281,600 (after tie fix)
+2026-11-25 04:20:04,751 - INFO - Loading tokenizer from emarro/pcad2-200M-cnet-baseline
+2026-11-25 04:20:04,995 - INFO - Model load completed in 13.27s; reusing this model for 1 scaffold(s)
+2026-11-25 04:20:05,839 - INFO - Model fingerprint completed in 0.84s
+2026-11-25 04:20:05,841 - INFO - Opening input sequence datatree from /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/NC_141374.1/sequences_NC_141374.1.zarr
+2026-11-25 04:20:06,653 - INFO - Input sequences:
+<xarray.DataTree>
+Group: /
+└── Group: /sp
+    └── Group: /sp/NC_141374.1
+            Dimensions:             (sequence: 20035207, strand: 2)
+            Coordinates:
+              * sequence            (sequence) int64 160MB 0 1 2 ... 20035205 20035206
+              * strand              (strand) <U8 64B 'positive' 'negative'
+            Data variables:
+                sequence_tokens     (strand, sequence) |S1 40MB ...
+                sequence_masks      (strand, sequence) bool 40MB ...
+                sequence_input_ids  (strand, sequence) int64 321MB ...
+            Attributes:
+                species_id:     sp
+                chromosome_id:  NC_141374.1
+2026-11-25 04:20:06,654 - INFO - Selecting data for species 'sp' and chromosome 'NC_141374.1'
+2026-11-25 04:20:06,654 - INFO - Loaded dataset with dimensions: {'strand': 2, 'sequence': 20035207}
+2026-11-25 04:20:06,809 - INFO - [1/1] Running predictions for sp/NC_141374.1
+2026-11-25 04:20:06,826 - INFO - Generating predictions with batch_size=20, window_size=8192, stride=4096 (rank=0, world_size=1)
+2026-11-25 04:20:06,826 - INFO - Using pad_value=6 (UNK token) for sequence padding
+2026-11-25 04:20:06,827 - INFO - Processing strand: positive
+[GPU 0 | positive]: 0it [00:00, ?it/s][GPU 0 | positive]: 1it [01:12, 72.54s/it][GPU 0 | positive]: 2it [01:15, 31.41s/it][GPU 0 | positive]: 3it [01:17, 18.20s/it][GPU 0 | positive]: 4it [01:20, 12.04s/it][GPU 0 | positive]: 5it [01:22,  8.63s/it][GPU 0 | positive]: 6it [01:25,  6.54s/it][GPU 0 | positive]: 7it [01:27,  5.22s/it][GPU 0 | positive]: 8it [01:30,  4.39s/it][GPU 0 | positive]: 9it [01:32,  3.82s/it][GPU 0 | positive]: 10it [01:35,  3.45s/it][GPU 0 | positive]: 11it [01:38,  3.17s/it][GPU 0 | positive]: 12it [01:40,  2.98s/it][GPU 0 | positive]: 13it [01:43,  2.83s/it][GPU 0 | positive]: 14it [01:45,  2.73s/it][GPU 0 | positive]: 15it [01:48,  2.66s/it][GPU 0 | positive]: 16it [01:50,  2.61s/it][GPU 0 | positive]: 17it [01:53,  2.58s/it][GPU 0 | positive]: 18it [01:55,  2.55s/it][GPU 0 | positive]: 19it [01:58,  2.54s/it][GPU 0 | positive]: 20it [02:00,  2.53s/it][GPU 0 | positive]: 21it [02:03,  2.54s/it][GPU 0 | positive]: 22it [02:05,  2.53s/it][GPU 0 | positive]: 23it [02:08,  2.53s/it][GPU 0 | positive]: 24it [02:10,  2.53s/it][GPU 0 | positive]: 25it [02:13,  2.55s/it][GPU 0 | positive]: 26it [02:15,  2.53s/it][GPU 0 | positive]: 27it [02:18,  2.53s/it][GPU 0 | positive]: 28it [02:20,  2.53s/it][GPU 0 | positive]: 29it [02:23,  2.53s/it][GPU 0 | positive]: 30it [02:25,  2.53s/it][GPU 0 | positive]: 31it [02:28,  2.56s/it][GPU 0 | positive]: 32it [02:31,  2.54s/it][GPU 0 | positive]: 33it [02:33,  2.56s/it][GPU 0 | positive]: 34it [02:36,  2.57s/it][GPU 0 | positive]: 35it [02:38,  2.58s/it][GPU 0 | positive]: 36it [02:41,  2.56s/it][GPU 0 | positive]: 37it [02:43,  2.55s/it][GPU 0 | positive]: 38it [02:46,  2.56s/it][GPU 0 | positive]: 39it [02:49,  2.57s/it][GPU 0 | positive]: 40it [02:51,  2.58s/it][GPU 0 | positive]: 41it [02:54,  2.57s/it][GPU 0 | positive]: 42it [02:56,  2.57s/it][GPU 0 | positive]: 43it [02:59,  2.56s/it][GPU 0 | positive]: 44it [03:01,  2.57s/it][GPU 0 | positive]: 45it [03:04,  2.58s/it][GPU 0 | positive]: 46it [03:07,  2.57s/it][GPU 0 | positive]: 47it [03:09,  2.60s/it][GPU 0 | positive]: 48it [03:12,  2.60s/it][GPU 0 | positive]: 49it [03:14,  2.58s/it][GPU 0 | positive]: 50it [03:17,  2.61s/it][GPU 0 | positive]: 51it [03:20,  2.62s/it][GPU 0 | positive]: 52it [03:22,  2.60s/it][GPU 0 | positive]: 53it [03:25,  2.58s/it][GPU 0 | positive]: 54it [03:27,  2.57s/it][GPU 0 | positive]: 55it [03:30,  2.57s/it][GPU 0 | positive]: 56it [03:32,  2.56s/it][GPU 0 | positive]: 57it [03:35,  2.55s/it][GPU 0 | positive]: 58it [03:38,  2.55s/it][GPU 0 | positive]: 59it [03:40,  2.57s/it][GPU 0 | positive]: 60it [03:43,  2.56s/it][GPU 0 | positive]: 61it [03:45,  2.55s/it][GPU 0 | positive]: 62it [03:48,  2.55s/it][GPU 0 | positive]: 63it [03:50,  2.54s/it][GPU 0 | positive]: 64it [03:53,  2.54s/it][GPU 0 | positive]: 65it [03:55,  2.55s/it][GPU 0 | positive]: 66it [03:58,  2.54s/it][GPU 0 | positive]: 67it [04:00,  2.54s/it][GPU 0 | positive]: 68it [04:03,  2.54s/it][GPU 0 | positive]: 69it [04:06,  2.54s/it][GPU 0 | positive]: 70it [04:08,  2.54s/it][GPU 0 | positive]: 71it [04:11,  2.54s/it][GPU 0 | positive]: 72it [04:13,  2.57s/it][GPU 0 | positive]: 73it [04:16,  2.56s/it][GPU 0 | positive]: 74it [04:18,  2.58s/it][GPU 0 | positive]: 75it [04:21,  2.57s/it][GPU 0 | positive]: 76it [04:24,  2.56s/it][GPU 0 | positive]: 77it [04:26,  2.55s/it][GPU 0 | positive]: 78it [04:29,  2.55s/it][GPU 0 | positive]: 79it [04:31,  2.54s/it][GPU 0 | positive]: 80it [04:34,  2.54s/it][GPU 0 | positive]: 81it [04:36,  2.54s/it][GPU 0 | positive]: 82it [04:39,  2.54s/it][GPU 0 | positive]: 83it [04:41,  2.54s/it][GPU 0 | positive]: 84it [04:44,  2.53s/it][GPU 0 | positive]: 85it [04:46,  2.56s/it][GPU 0 | positive]: 86it [04:49,  2.59s/it][GPU 0 | positive]: 87it [04:52,  2.57s/it][GPU 0 | positive]: 88it [04:54,  2.56s/it][GPU 0 | positive]: 89it [04:57,  2.56s/it][GPU 0 | positive]: 90it [04:59,  2.55s/it][GPU 0 | positive]: 91it [05:02,  2.55s/it][GPU 0 | positive]: 92it [05:04,  2.55s/it][GPU 0 | positive]: 93it [05:07,  2.54s/it][GPU 0 | positive]: 94it [05:09,  2.54s/it][GPU 0 | positive]: 95it [05:12,  2.54s/it][GPU 0 | positive]: 96it [05:14,  2.54s/it][GPU 0 | positive]: 97it [05:17,  2.54s/it][GPU 0 | positive]: 98it [05:20,  2.54s/it][GPU 0 | positive]: 99it [05:22,  2.54s/it][GPU 0 | positive]: 100it [05:25,  2.54s/it][GPU 0 | positive]: 101it [05:27,  2.54s/it][GPU 0 | positive]: 102it [05:30,  2.54s/it][GPU 0 | positive]: 103it [05:32,  2.54s/it][GPU 0 | positive]: 104it [05:35,  2.54s/it][GPU 0 | positive]: 105it [05:37,  2.54s/it][GPU 0 | positive]: 106it [05:40,  2.54s/it][GPU 0 | positive]: 107it [05:42,  2.54s/it][GPU 0 | positive]: 108it [05:45,  2.54s/it][GPU 0 | positive]: 109it [05:47,  2.54s/it][GPU 0 | positive]: 110it [05:50,  2.54s/it][GPU 0 | positive]: 111it [05:53,  2.54s/it][GPU 0 | positive]: 112it [05:55,  2.55s/it][GPU 0 | positive]: 113it [05:58,  2.55s/it][GPU 0 | positive]: 114it [06:00,  2.55s/it][GPU 0 | positive]: 115it [06:03,  2.54s/it][GPU 0 | positive]: 116it [06:05,  2.54s/it][GPU 0 | positive]: 117it [06:08,  2.54s/it][GPU 0 | positive]: 118it [06:10,  2.55s/it][GPU 0 | positive]: 119it [06:13,  2.55s/it][GPU 0 | positive]: 120it [06:15,  2.55s/it][GPU 0 | positive]: 121it [06:18,  2.54s/it][GPU 0 | positive]: 122it [06:21,  2.57s/it][GPU 0 | positive]: 123it [06:23,  2.56s/it][GPU 0 | positive]: 124it [06:26,  2.55s/it][GPU 0 | positive]: 125it [06:28,  2.55s/it][GPU 0 | positive]: 126it [06:31,  2.55s/it][GPU 0 | positive]: 127it [06:33,  2.54s/it][GPU 0 | positive]: 128it [06:36,  2.54s/it][GPU 0 | positive]: 129it [06:38,  2.54s/it][GPU 0 | positive]: 130it [06:41,  2.54s/it][GPU 0 | positive]: 131it [06:43,  2.54s/it][GPU 0 | positive]: 132it [06:46,  2.54s/it][GPU 0 | positive]: 133it [06:49,  2.54s/it][GPU 0 | positive]: 134it [06:51,  2.54s/it][GPU 0 | positive]: 135it [06:54,  2.55s/it][GPU 0 | positive]: 136it [06:56,  2.55s/it][GPU 0 | positive]: 137it [06:59,  2.54s/it][GPU 0 | positive]: 138it [07:01,  2.54s/it][GPU 0 | positive]: 139it [07:04,  2.54s/it][GPU 0 | positive]: 140it [07:06,  2.55s/it][GPU 0 | positive]: 141it [07:09,  2.54s/it][GPU 0 | positive]: 142it [07:11,  2.55s/it][GPU 0 | positive]: 143it [07:14,  2.54s/it][GPU 0 | positive]: 144it [07:17,  2.54s/it][GPU 0 | positive]: 145it [07:19,  2.54s/it][GPU 0 | positive]: 146it [07:22,  2.55s/it][GPU 0 | positive]: 147it [07:24,  2.55s/it][GPU 0 | positive]: 148it [07:27,  2.55s/it][GPU 0 | positive]: 149it [07:29,  2.54s/it][GPU 0 | positive]: 150it [07:32,  2.54s/it][GPU 0 | positive]: 151it [07:34,  2.54s/it][GPU 0 | positive]: 152it [07:37,  2.54s/it][GPU 0 | positive]: 153it [07:39,  2.54s/it][GPU 0 | positive]: 154it [07:42,  2.54s/it][GPU 0 | positive]: 155it [07:45,  2.54s/it][GPU 0 | positive]: 156it [07:47,  2.54s/it][GPU 0 | positive]: 157it [07:50,  2.55s/it][GPU 0 | positive]: 158it [07:52,  2.54s/it][GPU 0 | positive]: 159it [07:55,  2.54s/it][GPU 0 | positive]: 160it [07:57,  2.54s/it][GPU 0 | positive]: 161it [08:00,  2.54s/it][GPU 0 | positive]: 162it [08:02,  2.54s/it][GPU 0 | positive]: 163it [08:05,  2.54s/it][GPU 0 | positive]: 164it [08:07,  2.55s/it][GPU 0 | positive]: 165it [08:10,  2.54s/it][GPU 0 | positive]: 166it [08:12,  2.54s/it][GPU 0 | positive]: 167it [08:15,  2.54s/it][GPU 0 | positive]: 168it [08:18,  2.54s/it][GPU 0 | positive]: 169it [08:20,  2.57s/it][GPU 0 | positive]: 170it [08:23,  2.56s/it][GPU 0 | positive]: 171it [08:25,  2.55s/it][GPU 0 | positive]: 172it [08:28,  2.55s/it][GPU 0 | positive]: 173it [08:30,  2.54s/it][GPU 0 | positive]: 174it [08:33,  2.56s/it][GPU 0 | positive]: 175it [08:35,  2.55s/it][GPU 0 | positive]: 176it [08:38,  2.55s/it][GPU 0 | positive]: 177it [08:41,  2.55s/it][GPU 0 | positive]: 178it [08:43,  2.55s/it][GPU 0 | positive]: 179it [08:46,  2.54s/it][GPU 0 | positive]: 180it [08:48,  2.57s/it][GPU 0 | positive]: 181it [08:51,  2.57s/it][GPU 0 | positive]: 182it [08:53,  2.56s/it][GPU 0 | positive]: 183it [08:56,  2.55s/it][GPU 0 | positive]: 184it [08:58,  2.55s/it][GPU 0 | positive]: 185it [09:01,  2.55s/it][GPU 0 | positive]: 186it [09:04,  2.55s/it][GPU 0 | positive]: 187it [09:06,  2.54s/it][GPU 0 | positive]: 188it [09:09,  2.54s/it][GPU 0 | positive]: 189it [09:11,  2.54s/it][GPU 0 | positive]: 190it [09:14,  2.54s/it][GPU 0 | positive]: 191it [09:16,  2.54s/it][GPU 0 | positive]: 192it [09:19,  2.54s/it][GPU 0 | positive]: 193it [09:21,  2.54s/it][GPU 0 | positive]: 194it [09:24,  2.54s/it][GPU 0 | positive]: 195it [09:26,  2.53s/it][GPU 0 | positive]: 196it [09:29,  2.53s/it][GPU 0 | positive]: 197it [09:31,  2.53s/it][GPU 0 | positive]: 198it [09:34,  2.53s/it][GPU 0 | positive]: 199it [09:36,  2.54s/it][GPU 0 | positive]: 200it [09:39,  2.54s/it][GPU 0 | positive]: 201it [09:42,  2.54s/it][GPU 0 | positive]: 202it [09:44,  2.54s/it][GPU 0 | positive]: 203it [09:47,  2.54s/it][GPU 0 | positive]: 204it [09:49,  2.61s/it][GPU 0 | positive]: 205it [09:52,  2.59s/it][GPU 0 | positive]: 206it [09:55,  2.58s/it][GPU 0 | positive]: 207it [09:57,  2.57s/it][GPU 0 | positive]: 208it [10:00,  2.57s/it][GPU 0 | positive]: 209it [10:02,  2.56s/it][GPU 0 | positive]: 210it [10:05,  2.55s/it][GPU 0 | positive]: 211it [10:07,  2.54s/it][GPU 0 | positive]: 212it [10:10,  2.54s/it][GPU 0 | positive]: 213it [10:12,  2.54s/it][GPU 0 | positive]: 214it [10:15,  2.54s/it][GPU 0 | positive]: 215it [10:17,  2.54s/it][GPU 0 | positive]: 216it [10:20,  2.54s/it][GPU 0 | positive]: 217it [10:22,  2.54s/it][GPU 0 | positive]: 218it [10:25,  2.54s/it][GPU 0 | positive]: 219it [10:28,  2.54s/it][GPU 0 | positive]: 220it [10:30,  2.54s/it][GPU 0 | positive]: 221it [10:33,  2.53s/it][GPU 0 | positive]: 222it [10:35,  2.53s/it][GPU 0 | positive]: 223it [10:38,  2.53s/it][GPU 0 | positive]: 224it [10:40,  2.53s/it][GPU 0 | positive]: 225it [10:43,  2.56s/it][GPU 0 | positive]: 226it [10:45,  2.56s/it][GPU 0 | positive]: 227it [10:48,  2.55s/it][GPU 0 | positive]: 228it [10:50,  2.55s/it][GPU 0 | positive]: 229it [10:53,  2.55s/it][GPU 0 | positive]: 230it [10:56,  2.54s/it][GPU 0 | positive]: 231it [10:58,  2.54s/it][GPU 0 | positive]: 232it [11:01,  2.54s/it][GPU 0 | positive]: 233it [11:03,  2.54s/it][GPU 0 | positive]: 234it [11:06,  2.54s/it][GPU 0 | positive]: 235it [11:08,  2.54s/it][GPU 0 | positive]: 236it [11:11,  2.54s/it][GPU 0 | positive]: 237it [11:13,  2.54s/it][GPU 0 | positive]: 238it [11:16,  2.54s/it][GPU 0 | positive]: 239it [11:18,  2.54s/it][GPU 0 | positive]: 240it [11:21,  2.54s/it][GPU 0 | positive]: 241it [11:23,  2.54s/it][GPU 0 | positive]: 242it [11:26,  2.54s/it][GPU 0 | positive]: 243it [11:29,  2.54s/it][GPU 0 | positive]: 244it [11:31,  2.54s/it][GPU 0 | positive]: 245it [11:32,  2.20s/it]                                            2026-11-25 04:31:40,047 - INFO - Processing strand: negative
+[GPU 0 | negative]: 0it [00:00, ?it/s][GPU 0 | negative]: 1it [00:02,  2.54s/it][GPU 0 | negative]: 2it [00:05,  2.54s/it][GPU 0 | negative]: 3it [00:07,  2.53s/it][GPU 0 | negative]: 4it [00:10,  2.55s/it][GPU 0 | negative]: 5it [00:12,  2.58s/it][GPU 0 | negative]: 6it [00:15,  2.57s/it][GPU 0 | negative]: 7it [00:17,  2.56s/it][GPU 0 | negative]: 8it [00:20,  2.55s/it][GPU 0 | negative]: 9it [00:22,  2.55s/it][GPU 0 | negative]: 10it [00:25,  2.55s/it][GPU 0 | negative]: 11it [00:28,  2.55s/it][GPU 0 | negative]: 12it [00:30,  2.54s/it][GPU 0 | negative]: 13it [00:33,  2.54s/it][GPU 0 | negative]: 14it [00:35,  2.54s/it][GPU 0 | negative]: 15it [00:38,  2.54s/it][GPU 0 | negative]: 16it [00:40,  2.54s/it][GPU 0 | negative]: 17it [00:43,  2.55s/it][GPU 0 | negative]: 18it [00:45,  2.54s/it][GPU 0 | negative]: 19it [00:48,  2.55s/it][GPU 0 | negative]: 20it [00:50,  2.56s/it][GPU 0 | negative]: 21it [00:53,  2.55s/it][GPU 0 | negative]: 22it [00:56,  2.55s/it][GPU 0 | negative]: 23it [00:58,  2.54s/it][GPU 0 | negative]: 24it [01:01,  2.54s/it][GPU 0 | negative]: 25it [01:03,  2.54s/it][GPU 0 | negative]: 26it [01:06,  2.54s/it][GPU 0 | negative]: 27it [01:08,  2.55s/it][GPU 0 | negative]: 28it [01:11,  2.56s/it][GPU 0 | negative]: 29it [01:13,  2.55s/it][GPU 0 | negative]: 30it [01:16,  2.55s/it][GPU 0 | negative]: 31it [01:18,  2.54s/it][GPU 0 | negative]: 32it [01:21,  2.54s/it][GPU 0 | negative]: 33it [01:24,  2.55s/it][GPU 0 | negative]: 34it [01:26,  2.54s/it][GPU 0 | negative]: 35it [01:29,  2.54s/it][GPU 0 | negative]: 36it [01:31,  2.54s/it][GPU 0 | negative]: 37it [01:34,  2.54s/it][GPU 0 | negative]: 38it [01:36,  2.54s/it][GPU 0 | negative]: 39it [01:39,  2.54s/it][GPU 0 | negative]: 40it [01:41,  2.54s/it][GPU 0 | negative]: 41it [01:44,  2.54s/it][GPU 0 | negative]: 42it [01:46,  2.54s/it][GPU 0 | negative]: 43it [01:49,  2.54s/it][GPU 0 | negative]: 44it [01:52,  2.54s/it][GPU 0 | negative]: 45it [01:54,  2.54s/it][GPU 0 | negative]: 46it [01:57,  2.54s/it][GPU 0 | negative]: 47it [01:59,  2.54s/it][GPU 0 | negative]: 48it [02:02,  2.54s/it][GPU 0 | negative]: 49it [02:04,  2.54s/it][GPU 0 | negative]: 50it [02:07,  2.54s/it][GPU 0 | negative]: 51it [02:09,  2.54s/it][GPU 0 | negative]: 52it [02:12,  2.54s/it][GPU 0 | negative]: 53it [02:14,  2.55s/it][GPU 0 | negative]: 54it [02:17,  2.55s/it][GPU 0 | negative]: 55it [02:19,  2.55s/it][GPU 0 | negative]: 56it [02:22,  2.56s/it][GPU 0 | negative]: 57it [02:25,  2.55s/it][GPU 0 | negative]: 58it [02:27,  2.55s/it][GPU 0 | negative]: 59it [02:30,  2.55s/it][GPU 0 | negative]: 60it [02:32,  2.55s/it][GPU 0 | negative]: 61it [02:35,  2.54s/it][GPU 0 | negative]: 62it [02:37,  2.57s/it][GPU 0 | negative]: 63it [02:40,  2.56s/it][GPU 0 | negative]: 64it [02:43,  2.55s/it][GPU 0 | negative]: 65it [02:45,  2.55s/it][GPU 0 | negative]: 66it [02:48,  2.57s/it][GPU 0 | negative]: 67it [02:50,  2.56s/it][GPU 0 | negative]: 68it [02:53,  2.57s/it][GPU 0 | negative]: 69it [02:55,  2.56s/it][GPU 0 | negative]: 70it [02:58,  2.56s/it][GPU 0 | negative]: 71it [03:00,  2.55s/it][GPU 0 | negative]: 72it [03:03,  2.55s/it][GPU 0 | negative]: 73it [03:05,  2.54s/it][GPU 0 | negative]: 74it [03:08,  2.55s/it][GPU 0 | negative]: 75it [03:11,  2.55s/it][GPU 0 | negative]: 76it [03:13,  2.55s/it][GPU 0 | negative]: 77it [03:16,  2.54s/it][GPU 0 | negative]: 78it [03:18,  2.54s/it][GPU 0 | negative]: 79it [03:21,  2.55s/it][GPU 0 | negative]: 80it [03:23,  2.59s/it][GPU 0 | negative]: 81it [03:26,  2.58s/it][GPU 0 | negative]: 82it [03:29,  2.57s/it][GPU 0 | negative]: 83it [03:31,  2.56s/it][GPU 0 | negative]: 84it [03:34,  2.55s/it][GPU 0 | negative]: 85it [03:36,  2.55s/it][GPU 0 | negative]: 86it [03:39,  2.55s/it][GPU 0 | negative]: 87it [03:41,  2.55s/it][GPU 0 | negative]: 88it [03:44,  2.55s/it][GPU 0 | negative]: 89it [03:46,  2.56s/it][GPU 0 | negative]: 90it [03:49,  2.56s/it][GPU 0 | negative]: 91it [03:52,  2.55s/it][GPU 0 | negative]: 92it [03:54,  2.55s/it][GPU 0 | negative]: 93it [03:57,  2.55s/it][GPU 0 | negative]: 94it [03:59,  2.54s/it][GPU 0 | negative]: 95it [04:02,  2.54s/it][GPU 0 | negative]: 96it [04:04,  2.56s/it][GPU 0 | negative]: 97it [04:07,  2.56s/it][GPU 0 | negative]: 98it [04:09,  2.55s/it][GPU 0 | negative]: 99it [04:12,  2.55s/it][GPU 0 | negative]: 100it [04:14,  2.55s/it][GPU 0 | negative]: 101it [04:17,  2.55s/it][GPU 0 | negative]: 102it [04:20,  2.57s/it][GPU 0 | negative]: 103it [04:22,  2.58s/it][GPU 0 | negative]: 104it [04:25,  2.59s/it][GPU 0 | negative]: 105it [04:27,  2.57s/it][GPU 0 | negative]: 106it [04:30,  2.56s/it][GPU 0 | negative]: 107it [04:32,  2.56s/it][GPU 0 | negative]: 108it [04:35,  2.56s/it][GPU 0 | negative]: 109it [04:38,  2.56s/it][GPU 0 | negative]: 110it [04:40,  2.55s/it][GPU 0 | negative]: 111it [04:43,  2.58s/it][GPU 0 | negative]: 112it [04:45,  2.57s/it][GPU 0 | negative]: 113it [04:48,  2.56s/it][GPU 0 | negative]: 114it [04:50,  2.58s/it][GPU 0 | negative]: 115it [04:53,  2.57s/it][GPU 0 | negative]: 116it [04:56,  2.57s/it][GPU 0 | negative]: 117it [04:58,  2.56s/it][GPU 0 | negative]: 118it [05:01,  2.55s/it][GPU 0 | negative]: 119it [05:03,  2.55s/it][GPU 0 | negative]: 120it [05:06,  2.54s/it][GPU 0 | negative]: 121it [05:08,  2.55s/it][GPU 0 | negative]: 122it [05:11,  2.55s/it][GPU 0 | negative]: 123it [05:13,  2.55s/it][GPU 0 | negative]: 124it [05:16,  2.55s/it][GPU 0 | negative]: 125it [05:18,  2.54s/it][GPU 0 | negative]: 126it [05:21,  2.54s/it][GPU 0 | negative]: 127it [05:24,  2.55s/it][GPU 0 | negative]: 128it [05:26,  2.58s/it][GPU 0 | negative]: 129it [05:29,  2.59s/it][GPU 0 | negative]: 130it [05:31,  2.62s/it][GPU 0 | negative]: 131it [05:34,  2.63s/it][GPU 0 | negative]: 132it [05:37,  2.61s/it][GPU 0 | negative]: 133it [05:39,  2.59s/it][GPU 0 | negative]: 134it [05:42,  2.59s/it][GPU 0 | negative]: 135it [05:45,  2.63s/it][GPU 0 | negative]: 136it [05:47,  2.62s/it][GPU 0 | negative]: 137it [05:50,  2.60s/it][GPU 0 | negative]: 138it [05:52,  2.60s/it][GPU 0 | negative]: 139it [05:55,  2.61s/it][GPU 0 | negative]: 140it [05:57,  2.59s/it][GPU 0 | negative]: 141it [06:00,  2.58s/it][GPU 0 | negative]: 142it [06:03,  2.57s/it][GPU 0 | negative]: 143it [06:05,  2.56s/it][GPU 0 | negative]: 144it [06:08,  2.56s/it][GPU 0 | negative]: 145it [06:10,  2.56s/it][GPU 0 | negative]: 146it [06:13,  2.55s/it][GPU 0 | negative]: 147it [06:15,  2.55s/it][GPU 0 | negative]: 148it [06:18,  2.55s/it][GPU 0 | negative]: 149it [06:20,  2.54s/it][GPU 0 | negative]: 150it [06:23,  2.56s/it][GPU 0 | negative]: 151it [06:26,  2.60s/it][GPU 0 | negative]: 152it [06:28,  2.58s/it][GPU 0 | negative]: 153it [06:31,  2.61s/it][GPU 0 | negative]: 154it [06:33,  2.59s/it][GPU 0 | negative]: 155it [06:36,  2.58s/it][GPU 0 | negative]: 156it [06:39,  2.56s/it][GPU 0 | negative]: 157it [06:41,  2.56s/it][GPU 0 | negative]: 158it [06:44,  2.58s/it][GPU 0 | negative]: 159it [06:46,  2.57s/it][GPU 0 | negative]: 160it [06:49,  2.61s/it][GPU 0 | negative]: 161it [06:52,  2.60s/it][GPU 0 | negative]: 162it [06:54,  2.58s/it][GPU 0 | negative]: 163it [06:57,  2.58s/it][GPU 0 | negative]: 164it [06:59,  2.60s/it][GPU 0 | negative]: 165it [07:02,  2.58s/it][GPU 0 | negative]: 166it [07:04,  2.59s/it][GPU 0 | negative]: 167it [07:07,  2.59s/it][GPU 0 | negative]: 168it [07:10,  2.59s/it][GPU 0 | negative]: 169it [07:12,  2.58s/it][GPU 0 | negative]: 170it [07:15,  2.59s/it][GPU 0 | negative]: 171it [07:17,  2.58s/it][GPU 0 | negative]: 172it [07:20,  2.58s/it][GPU 0 | negative]: 173it [07:23,  2.60s/it][GPU 0 | negative]: 174it [07:25,  2.59s/it][GPU 0 | negative]: 175it [07:28,  2.58s/it][GPU 0 | negative]: 176it [07:30,  2.58s/it][GPU 0 | negative]: 177it [07:33,  2.58s/it][GPU 0 | negative]: 178it [07:35,  2.57s/it][GPU 0 | negative]: 179it [07:38,  2.57s/it][GPU 0 | negative]: 180it [07:41,  2.57s/it][GPU 0 | negative]: 181it [07:43,  2.56s/it][GPU 0 | negative]: 182it [07:46,  2.58s/it][GPU 0 | negative]: 183it [07:48,  2.57s/it][GPU 0 | negative]: 184it [07:51,  2.56s/it][GPU 0 | negative]: 185it [07:53,  2.56s/it][GPU 0 | negative]: 186it [07:56,  2.56s/it][GPU 0 | negative]: 187it [07:59,  2.60s/it][GPU 0 | negative]: 188it [08:01,  2.59s/it][GPU 0 | negative]: 189it [08:04,  2.58s/it][GPU 0 | negative]: 190it [08:06,  2.57s/it][GPU 0 | negative]: 191it [08:09,  2.59s/it][GPU 0 | negative]: 192it [08:11,  2.57s/it][GPU 0 | negative]: 193it [08:14,  2.58s/it][GPU 0 | negative]: 194it [08:17,  2.57s/it][GPU 0 | negative]: 195it [08:19,  2.57s/it][GPU 0 | negative]: 196it [08:22,  2.56s/it][GPU 0 | negative]: 197it [08:24,  2.57s/it][GPU 0 | negative]: 198it [08:27,  2.58s/it][GPU 0 | negative]: 199it [08:30,  2.60s/it][GPU 0 | negative]: 200it [08:32,  2.62s/it][GPU 0 | negative]: 201it [08:35,  2.59s/it][GPU 0 | negative]: 202it [08:37,  2.60s/it][GPU 0 | negative]: 203it [08:40,  2.58s/it][GPU 0 | negative]: 204it [08:43,  2.59s/it][GPU 0 | negative]: 205it [08:45,  2.60s/it][GPU 0 | negative]: 206it [08:48,  2.60s/it][GPU 0 | negative]: 207it [08:50,  2.59s/it][GPU 0 | negative]: 208it [08:53,  2.58s/it][GPU 0 | negative]: 209it [08:55,  2.57s/it][GPU 0 | negative]: 210it [08:58,  2.56s/it][GPU 0 | negative]: 211it [09:01,  2.57s/it][GPU 0 | negative]: 212it [09:03,  2.56s/it][GPU 0 | negative]: 213it [09:06,  2.56s/it][GPU 0 | negative]: 214it [09:08,  2.55s/it][GPU 0 | negative]: 215it [09:11,  2.56s/it][GPU 0 | negative]: 216it [09:13,  2.60s/it][GPU 0 | negative]: 217it [09:16,  2.58s/it][GPU 0 | negative]: 218it [09:19,  2.59s/it][GPU 0 | negative]: 219it [09:21,  2.58s/it][GPU 0 | negative]: 220it [09:24,  2.59s/it][GPU 0 | negative]: 221it [09:26,  2.60s/it][GPU 0 | negative]: 222it [09:29,  2.58s/it][GPU 0 | negative]: 223it [09:32,  2.58s/it][GPU 0 | negative]: 224it [09:34,  2.58s/it][GPU 0 | negative]: 225it [09:37,  2.57s/it][GPU 0 | negative]: 226it [09:39,  2.57s/it][GPU 0 | negative]: 227it [09:42,  2.56s/it][GPU 0 | negative]: 228it [09:44,  2.57s/it][GPU 0 | negative]: 229it [09:47,  2.59s/it][GPU 0 | negative]: 230it [09:50,  2.60s/it][GPU 0 | negative]: 231it [09:52,  2.61s/it][GPU 0 | negative]: 232it [09:55,  2.59s/it][GPU 0 | negative]: 233it [09:57,  2.58s/it][GPU 0 | negative]: 234it [10:00,  2.59s/it][GPU 0 | negative]: 235it [10:02,  2.57s/it][GPU 0 | negative]: 236it [10:05,  2.56s/it][GPU 0 | negative]: 237it [10:08,  2.56s/it][GPU 0 | negative]: 238it [10:10,  2.55s/it][GPU 0 | negative]: 239it [10:13,  2.54s/it][GPU 0 | negative]: 240it [10:15,  2.54s/it][GPU 0 | negative]: 241it [10:18,  2.54s/it][GPU 0 | negative]: 242it [10:20,  2.55s/it][GPU 0 | negative]: 243it [10:23,  2.55s/it][GPU 0 | negative]: 244it [10:25,  2.55s/it][GPU 0 | negative]: 245it [10:27,  2.22s/it]                                            2026-11-25 04:42:07,522 - INFO - Finished assigned prediction windows in /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/NC_141374.1/predictions_NC_141374.1 (rank=0, batch=20)
+2026-11-25 04:42:07,522 - INFO - Scaffold NC_141374.1 prediction/write time 1320.71s (batch cap=20)
+2026-11-25 04:42:11,246 - INFO - Scaffold NC_141374.1 finished in 1325.41s including validation
+2026-11-25 04:42:11,247 - INFO - All 1 sequence(s) done across 1 rank(s).
+2026-11-25 04:42:11,247 - INFO - Done
+[NC_141374.1@GPU0] [1/8] Skipping — sequences.zarr already exists
+[NC_141374.1@GPU0] [3/8] Detecting intervals (Viterbi decoding)...
+/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/numcodecs/__init__.py:108: DeprecationWarning: crc32c usage is deprecated since numcodecs v0.16.4. It is recommended to install google_crc32c instead.
+  from numcodecs.checksum32 import CRC32, Adler32, JenkinsLookup3
+2026-11-25 04:43:27,773 - INFO - Detecting intervals from rank files in /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/NC_141374.1/predictions_NC_141374.1 and saving to /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/NC_141374.1/intervals_NC_141374.1.zarr
+2026-11-25 04:43:32,572 - INFO - Detecting intervals
+2026-11-25 04:43:32,572 - INFO - Inferring regions from predicted labels
+2026-11-25 04:43:32,617 - INFO - Using intergenic bias: 0.0
+2026-11-25 04:43:32,617 - INFO - Running viterbi decoding for 'positive' strand (viterbi_alpha=None)
+2026-11-25 04:43:58,703 - INFO - Running viterbi decoding for 'negative' strand (viterbi_alpha=None)
+2026-11-25 04:44:19,911 - INFO - Region intervals detected:
+          entity_index     start      stop    strand decoding      entity_name
+interval                                                                      
+0                    1     34589     43007  positive  viterbi       transcript
+1                    1     47103     53521  positive  viterbi       transcript
+2                    1     73132     76919  positive  viterbi       transcript
+3                    1     77567     79975  positive  viterbi       transcript
+4                    1    232738    234287  positive  viterbi       transcript
+...                ...       ...       ...       ...      ...              ...
+40960                6  19945056  19945290  negative  viterbi  three_prime_utr
+40961                6  19984361  19984632  negative  viterbi  three_prime_utr
+40962                6  19989945  19990175  negative  viterbi  three_prime_utr
+40963                6  20001129  20001149  negative  viterbi  three_prime_utr
+40964                6  20013530  20013711  negative  viterbi  three_prime_utr
+
+[40965 rows x 6 columns]
+2026-11-25 04:44:19,911 - INFO - Region interval info:
+
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 40965 entries, 0 to 40964
+Data columns (total 6 columns):
+ #   Column        Non-Null Count  Dtype 
+---  ------        --------------  ----- 
+ 0   entity_index  40965 non-null  int64 
+ 1   start         40965 non-null  int64 
+ 2   stop          40965 non-null  int64 
+ 3   strand        40965 non-null  object
+ 4   decoding      40965 non-null  object
+ 5   entity_name   40965 non-null  object
+dtypes: int64(3), object(3)
+memory usage: 1.9+ MB
+2026-11-25 04:44:20,116 - INFO - Merging sequence and interval predictions
+2026-11-25 04:44:20,133 - INFO - Final results:
+<xarray.DataTree>
+Group: /
+└── Group: /intervals
+        Dimensions:       (interval: 40965)
+        Coordinates:
+          * interval      (interval) int64 328kB 0 1 2 3 4 ... 40961 40962 40963 40964
+        Data variables:
+            entity_index  (interval) int64 328kB 1 1 1 1 1 1 1 1 1 ... 6 6 6 6 6 6 6 6 6
+            start         (interval) int64 328kB 34589 47103 73132 ... 20001129 20013530
+            stop          (interval) int64 328kB 43007 53521 76919 ... 20001149 20013711
+            strand        (interval) object 328kB 'positive' 'positive' ... 'negative'
+            decoding      (interval) object 328kB 'viterbi' 'viterbi' ... 'viterbi'
+            entity_name   (interval) object 328kB 'transcript' ... 'three_prime_utr'
+        Attributes:
+            interval_entity_names:  ['transcript', 'exon', 'intron', 'five_prime_utr'...
+            species_id:             sp
+            chromosome_id:          NC_141374.1
+            model_checkpoint:       plantcad/genecad_plant
+            model_path:             emarro/pcad2-200M-cnet-baseline
+2026-11-25 04:44:20,133 - INFO - Saving results to output path /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/NC_141374.1/intervals_NC_141374.1.zarr
+2026-11-25 04:44:20,293 - INFO - Done
+[NC_141374.1@GPU0] [4/8] Exporting raw GFF...
+/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/numcodecs/__init__.py:108: DeprecationWarning: crc32c usage is deprecated since numcodecs v0.16.4. It is recommended to install google_crc32c instead.
+  from numcodecs.checksum32 import CRC32, Adler32, JenkinsLookup3
+2026-11-25 04:45:02,175 - INFO - Loading predictions from /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/NC_141374.1/intervals_NC_141374.1.zarr
+2026-11-25 04:45:02,316 - INFO - Loaded intervals for chromosome: NC_141374.1
+2026-11-25 04:45:02,316 - INFO - Converting interval predictions to DataFrame
+2026-11-25 04:45:02,365 - INFO - Grouping intervals by transcript
+2026-11-25 04:45:02,413 - INFO - Filtered out 0 transcripts below minimum length of 3bp
+2026-11-25 04:45:02,413 - INFO - Retained 2200 transcripts
+2026-11-25 04:45:02,468 - INFO - Grouping transcripts with cpu_workers=8 (order-preserving map)
+[GFF NC_141374.1]:   0%|          | 0/2200 [00:00<?, ?it/s][GFF NC_141374.1]:  16%|█▌        | 354/2200 [00:00<00:00, 3498.61it/s][GFF NC_141374.1]:  32%|███▏      | 704/2200 [00:00<00:00, 2076.24it/s][GFF NC_141374.1]:  58%|█████▊    | 1272/2200 [00:00<00:00, 3268.58it/s][GFF NC_141374.1]:  82%|████████▏ | 1793/2200 [00:00<00:00, 3867.66it/s]                                                                        2026-11-25 04:45:03,152 - INFO - Grouped intervals into 2200 transcripts/genes.
+2026-11-25 04:45:03,154 - INFO - Generating GFF3 output for 2200 genes on NC_141374.1
+[GFF write NC_141374.1]:   0%|          | 0/2200 [00:00<?, ?it/s][GFF write NC_141374.1]:   0%|          | 1/2200 [00:00<04:03,  9.01it/s][GFF write NC_141374.1]:   3%|▎         | 71/2200 [00:00<00:05, 396.31it/s][GFF write NC_141374.1]:   7%|▋         | 147/2200 [00:00<00:03, 555.05it/s][GFF write NC_141374.1]:  10%|█         | 221/2200 [00:00<00:03, 624.03it/s][GFF write NC_141374.1]:  14%|█▎        | 298/2200 [00:00<00:02, 674.10it/s][GFF write NC_141374.1]:  17%|█▋        | 383/2200 [00:00<00:02, 731.48it/s][GFF write NC_141374.1]:  21%|██        | 457/2200 [00:00<00:03, 500.03it/s][GFF write NC_141374.1]:  24%|██▍       | 532/2200 [00:00<00:02, 559.09it/s][GFF write NC_141374.1]:  28%|██▊       | 610/2200 [00:01<00:02, 613.19it/s][GFF write NC_141374.1]:  31%|███▏      | 691/2200 [00:01<00:02, 664.24it/s][GFF write NC_141374.1]:  35%|███▍      | 765/2200 [00:01<00:02, 684.06it/s][GFF write NC_141374.1]:  38%|███▊      | 838/2200 [00:01<00:01, 688.21it/s][GFF write NC_141374.1]:  42%|████▏     | 924/2200 [00:01<00:01, 735.61it/s][GFF write NC_141374.1]:  46%|████▌     | 1010/2200 [00:01<00:01, 769.54it/s][GFF write NC_141374.1]:  50%|████▉     | 1089/2200 [00:01<00:01, 759.27it/s][GFF write NC_141374.1]:  53%|█████▎    | 1167/2200 [00:01<00:01, 764.78it/s][GFF write NC_141374.1]:  57%|█████▋    | 1245/2200 [00:01<00:01, 744.07it/s][GFF write NC_141374.1]:  60%|██████    | 1321/2200 [00:01<00:01, 737.98it/s][GFF write NC_141374.1]:  64%|██████▎   | 1397/2200 [00:02<00:01, 744.07it/s][GFF write NC_141374.1]:  67%|██████▋   | 1477/2200 [00:02<00:00, 759.34it/s][GFF write NC_141374.1]:  71%|███████   | 1554/2200 [00:02<00:00, 738.83it/s][GFF write NC_141374.1]:  74%|███████▍  | 1630/2200 [00:02<00:00, 742.69it/s][GFF write NC_141374.1]:  78%|███████▊  | 1716/2200 [00:02<00:00, 774.36it/s][GFF write NC_141374.1]:  82%|████████▏ | 1794/2200 [00:02<00:00, 745.86it/s][GFF write NC_141374.1]:  85%|████████▌ | 1873/2200 [00:02<00:00, 757.05it/s][GFF write NC_141374.1]:  89%|████████▊ | 1949/2200 [00:02<00:00, 747.27it/s][GFF write NC_141374.1]:  92%|█████████▏| 2026/2200 [00:02<00:00, 753.48it/s][GFF write NC_141374.1]:  96%|█████████▌| 2102/2200 [00:03<00:00, 739.62it/s][GFF write NC_141374.1]:  99%|█████████▉| 2177/2200 [00:03<00:00, 741.66it/s]                                                                             2026-11-25 04:45:06,332 - INFO - Writing 20880 lines to /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/NC_141374.1/predictions_raw_NC_141374.1.gff
+2026-11-25 04:45:06,449 - INFO - GFF export complete
+[NC_141374.1@GPU0] [5/8] Filtering features...
+2026-11-25 04:45:15,041 - INFO - Loading GFF file /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/NC_141374.1/predictions_raw_NC_141374.1.gff
+2026-11-25 04:45:15,108 - INFO - Loading complete: 20879 records found
+2026-11-25 04:45:15,112 - INFO - Filtering /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/NC_141374.1/predictions_raw_NC_141374.1.gff to remove five_prime_UTR,three_prime_UTR,CDS features shorter than 2 bp
+2026-11-25 04:45:15,112 - INFO - Validated feature types: ['CDS', 'five_prime_UTR', 'three_prime_UTR'] (all valid)
+2026-11-25 04:45:15,113 - INFO - Found 214 small features to remove
+2026-11-25 04:45:15,341 - INFO - Boundary updates:
+2026-11-25 04:45:15,341 - INFO -   - Genes: 137/2200 (6.2%) had boundaries updated
+2026-11-25 04:45:15,341 - INFO -   - Transcripts: 137/2200 (6.2%) had boundaries updated
+2026-11-25 04:45:15,341 - INFO - Filter complete: 214 features removed, 20665/20879 records retained
+2026-11-25 04:45:15,342 - INFO - Filtering /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/NC_141374.1/predictions_raw_NC_141374.1.gff to remove genes shorter than 30 bp
+2026-11-25 04:45:15,343 - INFO - Found 2200 gene features to check for length
+2026-11-25 04:45:15,343 - INFO - Found 0 genes shorter than 30 bp
+2026-11-25 04:45:15,346 - INFO - Removing 0 genes directly (too short)
+2026-11-25 04:45:15,346 - INFO - Removing 0 features indirectly (parent gene too short)
+2026-11-25 04:45:15,346 - INFO - Total features removed: 0
+2026-11-25 04:45:15,346 - INFO - Filter complete: 20665/20665 records retained
+2026-11-25 04:45:15,346 - INFO - Filtering /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/NC_141374.1/predictions_raw_NC_141374.1.gff to keep only valid transcripts and genes
+2026-11-25 04:45:15,346 - INFO - Requiring only CDS for valid transcripts
+2026-11-25 04:45:15,347 - INFO - Found 2200 mRNA features
+2026-11-25 04:45:15,350 - INFO - Found 2164 valid mRNAs and 36 invalid mRNAs
+2026-11-25 04:45:15,354 - INFO - Removed 36 invalid mRNAs, 15 child features, 51 total features
+2026-11-25 04:45:15,356 - INFO - Found 2200 gene features
+2026-11-25 04:45:15,357 - INFO - Found 36 genes with no valid transcripts
+2026-11-25 04:45:15,362 - INFO - Removed 36 invalid genes, 0 child features, 36 total features
+2026-11-25 04:45:15,362 - INFO - Filter complete: 20578/20665 records retained
+2026-11-25 04:45:15,362 - INFO - Writing GFF to /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/NC_141374.1/predictions_filtered_NC_141374.1.gff
+2026-11-25 04:45:15,452 - INFO - Complete: 20578 records written
+[NC_141374.1@GPU0] Done!
+
+=================================================================
+[6/8] Merging per-chromosome GFFs into single files...
+=================================================================
+Processed /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/NC_141374.1/predictions_filtered_NC_141374.1.gff: 20578 feature lines
+
+Merge complete: /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/intermediate/sp_GeneCAD_raw.gff.new
+  Total feature lines: 20578
+  Total genes: 2164
+  Input files: 1
+
+=================================================================
+[7/8] Repairing CDS boundaries against the genome sequence...
+=================================================================
+2026-11-25 04:45:27,399 - INFO - Reading GFF /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/intermediate/sp_GeneCAD_raw.gff
+2026-11-25 04:45:27,440 - INFO - Read 20578 records
+2026-11-25 04:45:27,449 - INFO - Found 2164 transcripts
+2026-11-25 04:45:28,135 - INFO - Processing NC_141374.1 (2164 transcripts)
+2026-11-25 04:45:28,381 - INFO - Writing 20687 records to /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/intermediate/sp_GeneCAD_orf.gff
+2026-11-25 04:45:28,405 - INFO - Writing per-transcript report to /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/intermediate/sp_GeneCAD_orf_report.tsv
+2026-11-25 04:45:28,408 - INFO - ====================================================================
+2026-11-25 04:45:28,408 - INFO - ORF repair summary (2164 transcripts)
+2026-11-25 04:45:28,408 - INFO -   complete       1889   87.3%
+2026-11-25 04:45:28,408 - INFO -   repaired        176    8.1%
+2026-11-25 04:45:28,408 - INFO -   partial          99    4.6%
+2026-11-25 04:45:28,408 - INFO -   skipped           0    0.0%
+2026-11-25 04:45:28,408 - INFO -   complete ORFs: 1889 -> 2065 (87.3% -> 95.4%)
+2026-11-25 04:45:28,408 - INFO -   by issue:
+2026-11-25 04:45:28,408 - INFO -     orf_outside_window             44
+2026-11-25 04:45:28,408 - INFO -     noncanonical_intron            27
+2026-11-25 04:45:28,408 - INFO -     discontiguous_cds              15
+2026-11-25 04:45:28,408 - INFO -     no_orf_in_transcript           12
+2026-11-25 04:45:28,408 - INFO -     ambiguous_bases                 1
+2026-11-25 04:45:28,408 - INFO -   repair boundary movement (nt): median=53, p90=227, max=503
+2026-11-25 04:45:28,408 - INFO - ====================================================================
+
+[7/8] Hybrid decoding: rescuing partial and merging split genes...
+All chromosomes already have sequences.zarr — nothing to extract.
+All scaffold outputs are complete; no model workers needed.
+2026-11-25 04:45:34,776 - INFO - Loaded sequence 'NC_141374.1' (20035207 bp) from /work/home/hhbgroup02/.cache/fontconfig-x2/g11/data/sub.fa
+/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/numcodecs/__init__.py:108: DeprecationWarning: crc32c usage is deprecated since numcodecs v0.16.4. It is recommended to install google_crc32c instead.
+  from numcodecs.checksum32 import CRC32, Adler32, JenkinsLookup3
+2026-11-25 04:46:55,543 - INFO - Hybrid decoding summary: {'rescue: invalid ORF, dropped': 8, 'partial genes dropped': 14, 'partial genes rescued': 85, 'rescue: tiny, dropped': 1, 'pairs tried': 1699, 'pairs merged': 13}
+2026-11-25 04:46:55,543 - INFO - Wrote 2155 genes to /work/home/hhbgroup02/.cache/fontconfig-x2/g11/out/sp1/intermediate/sp_GeneCAD_hybrid.gff
+
+=================================================================
+[8/8] Running protein refinement on merged predictions...
+=================================================================
+2026-11-25 04:47:36,903 - __main__ - INFO - [Config] Using Hugging Face model repository: plantcad/reelprotein
+2026-11-25 04:47:36,972 - src.reelprotein - INFO - [Step 1] Loading Genome: /work/home/hhbgroup02/.cache/fontconfig-x2/g11/data/sub.fa
+2026-11-25 04:47:37,262 - src.reelprotein - INFO - [Step 1] Found 2155 candidate sequences (single + merged).
+2026-11-25 04:47:37,395 - src.reelprotein - INFO - [Step 2] GPU 0: 23.1 GB free VRAM -> max_residues=18477, max_batch=92
+2026-11-25 04:47:37,395 - src.reelprotein - INFO - [Step 2] Generating embeddings for 2155 sequences across 1 GPU(s): [0]
+2026-11-25 04:47:37,396 - src.reelprotein - INFO - [GPU 0] Loading ProtT5 on cuda:0 (2155 sequences)...
+Traceback (most recent call last):
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/transformers/utils/hub.py", line 479, in cached_files
+    hf_hub_download(
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1121, in _hf_hub_download_to_cache_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1653, in _raise_on_head_call_error
+    raise LocalEntryNotFoundError(
+huggingface_hub.errors.LocalEntryNotFoundError: Cannot find the requested files in the disk cache and outgoing traffic has been disabled. To enable hf.co look-ups and downloads online, set 'local_files_only' to False.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/repo/scripts/refine.py", line 121, in <module>
+    main()
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/repo/scripts/refine.py", line 104, in main
+    run_reelprotein(
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/repo/scripts/refine.py", line 67, in run_reelprotein
+    embeddings_df = reelprotein.generate_embeddings(protein_candidates, gpus=gpus)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/repo/src/reelprotein.py", line 594, in generate_embeddings
+    results_list = _embed_worker(
+                   ^^^^^^^^^^^^^^
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/repo/src/reelprotein.py", line 485, in _embed_worker
+    _model = T5EncoderModel.from_pretrained("Rostlab/prot_t5_xl_half_uniref50-enc")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4843, in from_pretrained
+    config, model_kwargs = cls.config_class.from_pretrained(
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/transformers/configuration_utils.py", line 622, in from_pretrained
+    config_dict, kwargs = cls.get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/transformers/configuration_utils.py", line 662, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/transformers/configuration_utils.py", line 721, in _get_config_dict
+    resolved_config_file = cached_file(
+                           ^^^^^^^^^^^^
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/transformers/utils/hub.py", line 322, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g11/env/lib/python3.12/site-packages/transformers/utils/hub.py", line 553, in cached_files
+    raise OSError(
+OSError: We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.

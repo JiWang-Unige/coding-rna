@@ -1,0 +1,4 @@
+RUN_DONE
+/var/spool/slurmd/job5979985/slurm_script: line 17: 3639136 Terminated              ( while :; do
+    echo "$(date +%s) $(nvidia-smi --query-gpu=memory.used,utilization.gpu --format=csv,noheader,nounits)"; sleep 2;
+done > $G/logs/vram_$TAG.log )

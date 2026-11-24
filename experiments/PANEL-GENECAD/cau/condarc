@@ -1,0 +1,5 @@
+channels: [conda-forge]
+channel_alias: https://mirror.nju.edu.cn/anaconda/cloud
+default_channels: [https://mirror.nju.edu.cn/anaconda/pkgs/main]
+custom_channels: {conda-forge: https://mirror.nju.edu.cn/anaconda/cloud}
+show_channel_urls: true
