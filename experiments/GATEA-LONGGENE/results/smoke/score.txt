@@ -1,0 +1,4 @@
+windows 9
+B   hit 0/9 (0.0%)  mean n_pred 2.67  split 2 merge 0  infeasible 0  misses {'complex_chain': 3, 'exon_missed': 2, 'split': 2, 'other_isoform': 1, 'absent_no_call': 1}
+A2  hit 0/9 (0.0%)  mean n_pred 2.89  split 2 merge 0  infeasible 0  misses {'complex_chain': 4, 'split': 2, 'other_isoform': 1, 'absent_no_call': 1, 'exon_missed': 1}
+A1  hit 1/9 (11.1%)  mean n_pred 2.56  split 0 merge 0  infeasible 0  misses {'complex_chain': 5, 'exon_extra': 2, 'single_junction_shift': 1, 'hit': 1}

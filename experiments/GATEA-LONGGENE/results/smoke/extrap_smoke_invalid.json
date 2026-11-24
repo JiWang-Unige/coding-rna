@@ -1,0 +1,71 @@
+{
+ "n_species": 3,
+ "n_windows": 9,
+ "point": {
+  "recall10_gain_A2": 0.0,
+  "recall10_gain_A1": 30.89051397749079,
+  "median_F1_base": 64.06146859240091,
+  "median_F1_A2": 63.79867995477136,
+  "median_F1_A1": 64.19367641222384,
+  "median_F1_gain_A2": -0.26278863762955496,
+  "median_F1_gain_A1": 0.1322078198229235,
+  "n_species_F1_improved_A2": 0,
+  "recall10_A1_minus_A2": 30.89051397749079,
+  "F1_by_species": {
+   "dryas_octopetala": {
+    "base": 69.46508515253612,
+    "A2": 69.46508515253612,
+    "A1": 69.20371207650985
+   },
+   "juncus_effusus": {
+    "base": 64.06146859240091,
+    "A2": 63.79867995477136,
+    "A1": 64.19367641222384
+   },
+   "amborella_trichopoda": {
+    "base": 38.91340319911748,
+    "A2": 38.91340319911748,
+    "A1": 52.75227573329183
+   }
+  }
+ },
+ "ci95": {
+  "recall10_gain_A2": [
+   0.0,
+   0.0
+  ],
+  "recall10_gain_A1": [
+   0.0,
+   92.67154193247238
+  ],
+  "recall10_A1_minus_A2": [
+   0.0,
+   92.67154193247238
+  ],
+  "median_F1_gain_A2": [
+   -0.3933761159530178,
+   -0.13166437116827012
+  ],
+  "median_F1_gain_A1": [
+   0.0,
+   4.889315286284573
+  ],
+  "n_species_F1_improved_A2": [
+   0.0,
+   0.0
+  ]
+ },
+ "verdict": "INCOMPLETE (species < 10; mechanical verdict not defined)",
+ "A1_addendum": "A1 gain over A2 >= 3 points: locus-proposal potential worth doing",
+ "hit_rate_sampled": {
+  "B": 0.0,
+  "A2": 0.0,
+  "A1": 11.11111111111111
+ },
+ "consistency": {
+  "B_sampled_hit_rate": 0.0,
+  "full_genome_hit_rate": 0.0,
+  "diff": 0.0,
+  "window_effect_flag": false
+ }
+}

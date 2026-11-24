@@ -1,0 +1,4 @@
+data/windows.fa
+data/windows.fa.gz
+__pycache__/
+*.pyc

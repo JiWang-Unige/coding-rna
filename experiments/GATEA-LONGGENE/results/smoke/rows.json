@@ -1,0 +1,263 @@
+[
+ {
+  "id": "w0021",
+  "species": "dryas_octopetala",
+  "span": 10256,
+  "n_exons": 5,
+  "longest_intron": 6619,
+  "full_genome_hit": 0,
+  "B": {
+   "hit": 0,
+   "n_pred": 1,
+   "cat": "other_isoform",
+   "infeasible": 0,
+   "decode_seconds": 0.1766781909391284
+  },
+  "A2": {
+   "hit": 0,
+   "n_pred": 1,
+   "cat": "other_isoform",
+   "infeasible": 0,
+   "decode_seconds": 0.1762884557247162
+  },
+  "A1": {
+   "hit": 0,
+   "n_pred": 1,
+   "cat": "complex_chain",
+   "infeasible": 0,
+   "decode_seconds": 0.20912913093343377
+  }
+ },
+ {
+  "id": "w0033",
+  "species": "dryas_octopetala",
+  "span": 15433,
+  "n_exons": 6,
+  "longest_intron": 12213,
+  "full_genome_hit": 0,
+  "B": {
+   "hit": 0,
+   "n_pred": 0,
+   "cat": "absent_no_call",
+   "infeasible": 0,
+   "decode_seconds": 0.18449383601546288
+  },
+  "A2": {
+   "hit": 0,
+   "n_pred": 0,
+   "cat": "absent_no_call",
+   "infeasible": 0,
+   "decode_seconds": 0.18058644095435739
+  },
+  "A1": {
+   "hit": 0,
+   "n_pred": 1,
+   "cat": "complex_chain",
+   "infeasible": 0,
+   "decode_seconds": 0.23219138896092772
+  }
+ },
+ {
+  "id": "w0188",
+  "species": "dryas_octopetala",
+  "span": 7741,
+  "n_exons": 6,
+  "longest_intron": 4894,
+  "full_genome_hit": 0,
+  "B": {
+   "hit": 0,
+   "n_pred": 1,
+   "cat": "complex_chain",
+   "infeasible": 0,
+   "decode_seconds": 0.17927016504108906
+  },
+  "A2": {
+   "hit": 0,
+   "n_pred": 1,
+   "cat": "complex_chain",
+   "infeasible": 0,
+   "decode_seconds": 0.18338172417134047
+  },
+  "A1": {
+   "hit": 0,
+   "n_pred": 1,
+   "cat": "single_junction_shift",
+   "infeasible": 0,
+   "decode_seconds": 0.19133933866396546
+  }
+ },
+ {
+  "id": "w1259",
+  "species": "juncus_effusus",
+  "span": 7528,
+  "n_exons": 7,
+  "longest_intron": 4353,
+  "full_genome_hit": 0,
+  "B": {
+   "hit": 0,
+   "n_pred": 3,
+   "cat": "exon_missed",
+   "infeasible": 0,
+   "decode_seconds": 0.1804046630859375
+  },
+  "A2": {
+   "hit": 0,
+   "n_pred": 4,
+   "cat": "exon_missed",
+   "infeasible": 0,
+   "decode_seconds": 0.18037109076976776
+  },
+  "A1": {
+   "hit": 0,
+   "n_pred": 3,
+   "cat": "exon_extra",
+   "infeasible": 0,
+   "decode_seconds": 0.19783393386751413
+  }
+ },
+ {
+  "id": "w1341",
+  "species": "juncus_effusus",
+  "span": 9427,
+  "n_exons": 11,
+  "longest_intron": 7169,
+  "full_genome_hit": 0,
+  "B": {
+   "hit": 0,
+   "n_pred": 6,
+   "cat": "complex_chain",
+   "infeasible": 0,
+   "decode_seconds": 0.22316491790115833
+  },
+  "A2": {
+   "hit": 0,
+   "n_pred": 7,
+   "cat": "complex_chain",
+   "infeasible": 0,
+   "decode_seconds": 0.22668367205187678
+  },
+  "A1": {
+   "hit": 0,
+   "n_pred": 6,
+   "cat": "complex_chain",
+   "infeasible": 0,
+   "decode_seconds": 0.29948458820581436
+  }
+ },
+ {
+  "id": "w1374",
+  "species": "juncus_effusus",
+  "span": 13143,
+  "n_exons": 2,
+  "longest_intron": 11793,
+  "full_genome_hit": 0,
+  "B": {
+   "hit": 0,
+   "n_pred": 8,
+   "cat": "split",
+   "infeasible": 0,
+   "decode_seconds": 0.20049040531739593
+  },
+  "A2": {
+   "hit": 0,
+   "n_pred": 8,
+   "cat": "split",
+   "infeasible": 0,
+   "decode_seconds": 0.19437121599912643
+  },
+  "A1": {
+   "hit": 0,
+   "n_pred": 7,
+   "cat": "exon_extra",
+   "infeasible": 0,
+   "decode_seconds": 0.2097868099808693
+  }
+ },
+ {
+  "id": "w1856",
+  "species": "amborella_trichopoda",
+  "span": 16614,
+  "n_exons": 9,
+  "longest_intron": 10005,
+  "full_genome_hit": 0,
+  "B": {
+   "hit": 0,
+   "n_pred": 2,
+   "cat": "split",
+   "infeasible": 0,
+   "decode_seconds": 0.19588016672059894
+  },
+  "A2": {
+   "hit": 0,
+   "n_pred": 2,
+   "cat": "split",
+   "infeasible": 0,
+   "decode_seconds": 0.1963674142025411
+  },
+  "A1": {
+   "hit": 1,
+   "n_pred": 1,
+   "cat": "hit",
+   "infeasible": 0,
+   "decode_seconds": 0.24008753895759583
+  }
+ },
+ {
+  "id": "w1878",
+  "species": "amborella_trichopoda",
+  "span": 25738,
+  "n_exons": 14,
+  "longest_intron": 10455,
+  "full_genome_hit": 0,
+  "B": {
+   "hit": 0,
+   "n_pred": 1,
+   "cat": "exon_missed",
+   "infeasible": 0,
+   "decode_seconds": 0.23591482173651457
+  },
+  "A2": {
+   "hit": 0,
+   "n_pred": 1,
+   "cat": "complex_chain",
+   "infeasible": 0,
+   "decode_seconds": 0.25330760376527905
+  },
+  "A1": {
+   "hit": 0,
+   "n_pred": 1,
+   "cat": "complex_chain",
+   "infeasible": 0,
+   "decode_seconds": 0.3618830651976168
+  }
+ },
+ {
+  "id": "w1967",
+  "species": "amborella_trichopoda",
+  "span": 10885,
+  "n_exons": 5,
+  "longest_intron": 8924,
+  "full_genome_hit": 0,
+  "B": {
+   "hit": 0,
+   "n_pred": 2,
+   "cat": "complex_chain",
+   "infeasible": 0,
+   "decode_seconds": 0.1900735879316926
+  },
+  "A2": {
+   "hit": 0,
+   "n_pred": 2,
+   "cat": "complex_chain",
+   "infeasible": 0,
+   "decode_seconds": 0.18672999925911427
+  },
+  "A1": {
+   "hit": 0,
+   "n_pred": 2,
+   "cat": "complex_chain",
+   "infeasible": 0,
+   "decode_seconds": 0.20370339741930366
+  }
+ }
+]
