@@ -1,0 +1,8 @@
+species 10  windows 2000  sampled hit rates {'B': 11.6, 'A2': 18.4, 'A1': 30.9}
+  recall10_gain_A2                 7.53  95% CI [5.84, 9.36]
+  recall10_gain_A1                16.30  95% CI [14.03, 18.70]
+  recall10_A1_minus_A2             8.77  95% CI [6.77, 10.73]
+  median_F1_gain_A2                1.13  95% CI [0.72, 1.57]
+  n_species_F1_improved_A2        10.00  95% CI [8.00, 10.00]
+  verdict NO-GO | A1 gain over A2 >= 3 points: locus-proposal potential worth doing
+  consistency {'B_sampled_hit_rate': 11.6, 'full_genome_hit_rate': 10.0, 'diff': 1.6, 'window_effect_flag': False}

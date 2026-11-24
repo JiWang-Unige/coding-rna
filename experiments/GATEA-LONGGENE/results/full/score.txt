@@ -1,0 +1,4 @@
+windows 2000
+B   hit 232/2000 (11.6%)  mean n_pred 2.61  split 635 merge 8  infeasible 0  misses {'split': 635, 'absent_no_call': 349, 'complex_chain': 341, 'hit': 232, 'exon_missed': 227, 'single_junction_shift': 141, 'other_isoform': 37, 'exon_extra': 21, 'endpoint_only': 9, 'merge': 8}
+A2  hit 368/2000 (18.4%)  mean n_pred 2.55  split 481 merge 12  infeasible 0  misses {'split': 481, 'complex_chain': 421, 'hit': 368, 'absent_no_call': 295, 'exon_missed': 157, 'single_junction_shift': 151, 'exon_extra': 62, 'other_isoform': 36, 'endpoint_only': 17, 'merge': 12}
+A1  hit 617/2000 (30.9%)  mean n_pred 2.32  split 0 merge 71  infeasible 0  misses {'complex_chain': 805, 'hit': 617, 'exon_extra': 279, 'single_junction_shift': 172, 'merge': 71, 'absent_no_call': 23, 'endpoint_only': 13, 'exon_missed': 12, 'other_isoform': 8}

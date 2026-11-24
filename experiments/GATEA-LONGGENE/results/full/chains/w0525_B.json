@@ -1,0 +1,1 @@
+{"id": "w0525", "cond": "B", "strand": "+", "start": 21948051, "end": 21996484, "chains": [{"exons": [[21980093, 21982118]], "gain": 0.7552604228258133}], "total_gain": 0.7552604228258133, "decode_seconds": 0.1678082039579749, "infeasible": false, "masked_positions": 0}
