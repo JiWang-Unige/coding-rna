@@ -1,0 +1,968 @@
+{
+ "meta": {
+  "query_date": "2026-11-24",
+  "query_time": "2026-11-24T20:58:18+0100",
+  "annotated_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3193/dataset_report?page_size=1000&filters.assembly_version=all_assemblies&filters.has_annotation=true",
+  "refseq_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/3193/dataset_report?page_size=1000&filters.assembly_version=all_assemblies&filters.assembly_source=refseq",
+  "n_annotated": 1139,
+  "n_refseq": 354,
+  "clades_check": {
+   "Liliopsida": "Liliopsida",
+   "commelinids": "commelinids",
+   "Poales": "Poales",
+   "eudicotyledons": "eudicotyledons",
+   "rosids": "rosids",
+   "fabids": "fabids",
+   "asterids": "asterids",
+   "lamiids": "lamiids",
+   "Magnoliopsida": "Magnoliopsida",
+   "Acrogymnospermae": "Acrogymnospermae",
+   "Polypodiopsida": "Polypodiopsida"
+  }
+ },
+ "seed": 20261125,
+ "th_date": "2026-05-01",
+ "carbon_date": "2026-02-23",
+ "exclusion_counts": {
+  "E1 project species/genus": 152,
+  "E2 PlantCAD2 genus": 340,
+  "E3 helixer,annevo_paper,carbon_a": 6,
+  "E3 annevo_paper,plantgeneann,carbon_a": 24,
+  "E3 carbon_a": 130,
+  "E3 vipsania": 31,
+  "E3 annevo_paper,vipsania,carbon_a": 7,
+  "E3 helixer,vipsania,carbon_a": 7,
+  "PASS": 130,
+  "E3 helixer,vipsania": 6,
+  "Q3 size": 11,
+  "Q2 protein-coding genes 78173": 1,
+  "E3 annevo_paper,carbon_a": 12,
+  "E3 tiberius": 3,
+  "Q4 contig N50 < 1 Mb": 29,
+  "E3 tiberius,annevo_paper,plantgeneann,carbon_a": 5,
+  "E3 tiberius,carbon_a": 7,
+  "E3 tiberius,helixer,carbon_a": 10,
+  "E3 vipsania,carbon_a": 13,
+  "E3 helixer,plantgeneann,carbon_a": 8,
+  "E3 plantgeneann,carbon_a": 8,
+  "E3 helixer,annevo_paper,plantgeneann,carbon_a": 7,
+  "E3 helixer,carbon_a": 9,
+  "Q2 protein-coding genes 64841": 1,
+  "E3 tiberius,vipsania,carbon_a": 2,
+  "Q2 protein-coding genes 70226": 1,
+  "Q2 protein-coding genes 89426": 1,
+  "Q2 protein-coding genes 259254": 1,
+  "no slot (not angiosperm/gymnosperm/fern)": 14,
+  "Q2 protein-coding genes 126000": 1,
+  "Q2 protein-coding genes 83389": 1,
+  "E3 tiberius,vipsania": 1,
+  "Q2 protein-coding genes 78303": 1,
+  "Q2 protein-coding genes 71634": 1,
+  "Q1 not chromosome-level": 139,
+  "Q2 protein-coding genes 74561": 1,
+  "Q2 protein-coding genes 99168": 1,
+  "Q2 protein-coding genes 1153": 1,
+  "Q2 protein-coding genes 102229": 1,
+  "Q2 protein-coding genes 97148": 1,
+  "Q2 protein-coding genes 72039": 1,
+  "Q2 protein-coding genes 78281": 1,
+  "Q2 protein-coding genes 88435": 1,
+  "Q2 protein-coding genes 74660": 1,
+  "Q1 not current": 10
+ },
+ "n_species_passing": 104,
+ "slots": {
+  "M1": {
+   "pick": "GCA_964340505.1",
+   "species": "Alopecurus aequalis",
+   "reserves": [
+    {
+     "accession": "GCA_011114355.1",
+     "species": "Carex littledalei",
+     "tier": "D",
+     "order": "Poales"
+    }
+   ],
+   "n_candidates": 2,
+   "ranked_top10": [
+    [
+     "Alopecurus aequalis",
+     "GCA_964340505.1",
+     "D",
+     0,
+     2849.1
+    ],
+    [
+     "Carex littledalei",
+     "GCA_011114355.1",
+     "D",
+     2,
+     373.9
+    ]
+   ]
+  },
+  "M2": {
+   "pick": null,
+   "species": null,
+   "reserves": [],
+   "n_candidates": 0,
+   "ranked_top10": []
+  },
+  "M3": {
+   "pick": "GCA_062074677.1",
+   "species": "Dendrobium moniliforme",
+   "reserves": [
+    {
+     "accession": "GCA_019925795.1",
+     "species": "Dendrobium chrysotoxum",
+     "tier": "D",
+     "order": "Asparagales"
+    },
+    {
+     "accession": "GCA_040670175.1",
+     "species": "Dendrobium thyrsiflorum",
+     "tier": "D",
+     "order": "Asparagales"
+    }
+   ],
+   "n_candidates": 3,
+   "ranked_top10": [
+    [
+     "Dendrobium moniliforme",
+     "GCA_062074677.1",
+     "B",
+     3,
+     1205.3
+    ],
+    [
+     "Dendrobium chrysotoxum",
+     "GCA_019925795.1",
+     "D",
+     3,
+     1368.2
+    ],
+    [
+     "Dendrobium thyrsiflorum",
+     "GCA_040670175.1",
+     "D",
+     3,
+     1443.6
+    ]
+   ]
+  },
+  "R1": {
+   "pick": "GCF_054948205.1",
+   "species": "Urtica dioica",
+   "reserves": [
+    {
+     "accession": "GCA_060230425.1",
+     "species": "Pyrus sp. GL-2026",
+     "tier": "B",
+     "order": "Rosales"
+    },
+    {
+     "accession": "GCA_007844105.2",
+     "species": "Rhamnella rubrinervis",
+     "tier": "D",
+     "order": "Rosales"
+    },
+    {
+     "accession": "GCA_022379115.2",
+     "species": "Bauhinia variegata",
+     "tier": "D",
+     "order": "Fabales"
+    }
+   ],
+   "n_candidates": 20,
+   "ranked_top10": [
+    [
+     "Urtica dioica",
+     "GCF_054948205.1",
+     "A",
+     0,
+     534.0
+    ],
+    [
+     "Pyrus sp. GL-2026",
+     "GCA_060230425.1",
+     "B",
+     1,
+     493.2
+    ],
+    [
+     "Rhamnella rubrinervis",
+     "GCA_007844105.2",
+     "D",
+     0,
+     245.3
+    ],
+    [
+     "Bauhinia variegata",
+     "GCA_022379115.2",
+     "D",
+     0,
+     326.4
+    ],
+    [
+     "Senna tora",
+     "GCA_014851425.1",
+     "D",
+     0,
+     526.4
+    ],
+    [
+     "Canavalia gladiata",
+     "GCA_037954105.1",
+     "D",
+     0,
+     614.5
+    ],
+    [
+     "Psophocarpus tetragonolobus",
+     "GCA_037954015.1",
+     "D",
+     0,
+     709.8
+    ],
+    [
+     "Spatholobus suberectus",
+     "GCA_004329165.1",
+     "D",
+     0,
+     798.5
+    ],
+    [
+     "Lithocarpus litseifolius",
+     "GCA_040182985.1",
+     "D",
+     0,
+     963.8
+    ],
+    [
+     "Flemingia macrophylla",
+     "GCA_043165305.1",
+     "D",
+     0,
+     1006.2
+    ]
+   ]
+  },
+  "R2": {
+   "pick": "GCA_062020486.1",
+   "species": "Descurainia sophia",
+   "reserves": [
+    {
+     "accession": "GCA_062043729.1",
+     "species": "Brassica fruticulosa",
+     "tier": "B",
+     "order": "Brassicales"
+    },
+    {
+     "accession": "GCA_056512385.1",
+     "species": "Cardamine amara",
+     "tier": "D",
+     "order": "Brassicales"
+    },
+    {
+     "accession": "GCA_028052125.1",
+     "species": "Melia azedarach",
+     "tier": "D",
+     "order": "Sapindales"
+    }
+   ],
+   "n_candidates": 25,
+   "ranked_top10": [
+    [
+     "Descurainia sophia",
+     "GCA_062020486.1",
+     "B",
+     0,
+     261.0
+    ],
+    [
+     "Brassica fruticulosa",
+     "GCA_062043729.1",
+     "B",
+     4,
+     406.3
+    ],
+    [
+     "Cardamine amara",
+     "GCA_056512385.1",
+     "D",
+     0,
+     212.0
+    ],
+    [
+     "Melia azedarach",
+     "GCA_028052125.1",
+     "D",
+     0,
+     230.8
+    ],
+    [
+     "Melastoma candidum",
+     "GCA_023653495.1",
+     "D",
+     0,
+     256.2
+    ],
+    [
+     "Cochlearia groenlandica",
+     "GCA_965650935.1",
+     "D",
+     0,
+     295.3
+    ],
+    [
+     "Corchorus olitorius",
+     "GCA_055754775.1",
+     "D",
+     0,
+     395.6
+    ],
+    [
+     "Acer negundo",
+     "GCA_035582765.1",
+     "D",
+     0,
+     420.9
+    ],
+    [
+     "Thlaspi arvense",
+     "GCA_056507925.1",
+     "D",
+     0,
+     463.1
+    ],
+    [
+     "Xanthoceras sorbifolium",
+     "GCA_049350635.1",
+     "D",
+     0,
+     467.2
+    ]
+   ]
+  },
+  "T1": {
+   "pick": "GCA_062009544.1",
+   "species": "Periploca sepium",
+   "reserves": [
+    {
+     "accession": "GCA_062087892.1",
+     "species": "Stachys geobombycis",
+     "tier": "B",
+     "order": "Lamiales"
+    },
+    {
+     "accession": "GCA_059927905.1",
+     "species": "Orobanche cernua",
+     "tier": "B",
+     "order": "Lamiales"
+    },
+    {
+     "accession": "GCA_061082575.1",
+     "species": "Agalinis fasciculata",
+     "tier": "B",
+     "order": "Lamiales"
+    }
+   ],
+   "n_candidates": 17,
+   "ranked_top10": [
+    [
+     "Periploca sepium",
+     "GCA_062009544.1",
+     "B",
+     0,
+     381.5
+    ],
+    [
+     "Stachys geobombycis",
+     "GCA_062087892.1",
+     "B",
+     0,
+     881.8
+    ],
+    [
+     "Orobanche cernua",
+     "GCA_059927905.1",
+     "B",
+     0,
+     1468.9
+    ],
+    [
+     "Agalinis fasciculata",
+     "GCA_061082575.1",
+     "B",
+     0,
+     2286.9
+    ],
+    [
+     "Utricularia aurea",
+     "GCA_056322005.1",
+     "D",
+     0,
+     180.3
+    ],
+    [
+     "Oldenlandia corymbosa",
+     "GCA_949775105.1",
+     "D",
+     0,
+     273.7
+    ],
+    [
+     "Penstemon smallii",
+     "GCA_046254845.1",
+     "D",
+     0,
+     438.5
+    ],
+    [
+     "Catharanthus roseus",
+     "GCA_024505715.1",
+     "D",
+     0,
+     572.8
+    ],
+    [
+     "Buddleja alternifolia",
+     "GCA_019426215.1",
+     "D",
+     0,
+     853.1
+    ],
+    [
+     "Cinchona calisaya",
+     "GCA_046055965.1",
+     "D",
+     0,
+     867.8
+    ]
+   ]
+  },
+  "T2": {
+   "pick": "GCA_062016112.1",
+   "species": "Campanula americana",
+   "reserves": [
+    {
+     "accession": "GCA_980990915.2",
+     "species": "Helichrysum odoratissimum",
+     "tier": "B",
+     "order": "Asterales"
+    },
+    {
+     "accession": "GCA_982374385.1",
+     "species": "Androsace vitaliana",
+     "tier": "D",
+     "order": "Ericales"
+    },
+    {
+     "accession": "GCA_982374465.1",
+     "species": "Androsace wulfeniana",
+     "tier": "D",
+     "order": "Ericales"
+    }
+   ],
+   "n_candidates": 23,
+   "ranked_top10": [
+    [
+     "Campanula americana",
+     "GCA_062016112.1",
+     "B",
+     0,
+     1972.9
+    ],
+    [
+     "Helichrysum odoratissimum",
+     "GCA_980990915.2",
+     "B",
+     0,
+     2441.5
+    ],
+    [
+     "Androsace vitaliana",
+     "GCA_982374385.1",
+     "D",
+     0,
+     422.4
+    ],
+    [
+     "Androsace wulfeniana",
+     "GCA_982374465.1",
+     "D",
+     0,
+     426.4
+    ],
+    [
+     "Androsace septentrionalis",
+     "GCA_982319215.1",
+     "D",
+     0,
+     494.2
+    ],
+    [
+     "Calluna vulgaris",
+     "GCA_965153025.1",
+     "D",
+     0,
+     552.5
+    ],
+    [
+     "Hottonia inflata",
+     "GCA_982374445.1",
+     "D",
+     0,
+     592.1
+    ],
+    [
+     "Centaurea solstitialis",
+     "GCA_030169165.1",
+     "D",
+     0,
+     765.1
+    ],
+    [
+     "Tagetes erecta",
+     "GCA_030867185.1",
+     "D",
+     0,
+     778.9
+    ],
+    [
+     "Hottonia palustris",
+     "GCA_982319205.1",
+     "D",
+     0,
+     794.2
+    ]
+   ]
+  },
+  "E": {
+   "pick": "GCF_056320005.1",
+   "species": "Nelumbo lutea",
+   "reserves": [
+    {
+     "accession": "GCA_059336085.1",
+     "species": "Fibraurea recisa",
+     "tier": "B",
+     "order": "Ranunculales"
+    },
+    {
+     "accession": "GCA_059995475.2",
+     "species": "Kalidium schrenkianum",
+     "tier": "B",
+     "order": "Caryophyllales"
+    },
+    {
+     "accession": "GCA_059631505.1",
+     "species": "Phytolacca americana",
+     "tier": "B",
+     "order": "Caryophyllales"
+    }
+   ],
+   "n_candidates": 13,
+   "ranked_top10": [
+    [
+     "Nelumbo lutea",
+     "GCF_056320005.1",
+     "A",
+     3,
+     838.5
+    ],
+    [
+     "Fibraurea recisa",
+     "GCA_059336085.1",
+     "B",
+     0,
+     479.5
+    ],
+    [
+     "Kalidium schrenkianum",
+     "GCA_059995475.2",
+     "B",
+     0,
+     985.4
+    ],
+    [
+     "Phytolacca americana",
+     "GCA_059631505.1",
+     "B",
+     0,
+     1057.9
+    ],
+    [
+     "Gypsophila vaccaria",
+     "GCA_045678815.1",
+     "D",
+     0,
+     1089.9
+    ],
+    [
+     "Saponaria officinalis",
+     "GCA_040167595.1",
+     "D",
+     0,
+     2089.9
+    ],
+    [
+     "Ranunculus cassubicifolius",
+     "GCA_049309505.1",
+     "D",
+     0,
+     2691.2
+    ],
+    [
+     "Stephania japonica",
+     "GCA_039657345.1",
+     "D",
+     1,
+     643.4
+    ],
+    [
+     "Rhodiola kirilowii",
+     "GCA_040869135.1",
+     "D",
+     1,
+     653.5
+    ],
+    [
+     "Liquidambar formosana",
+     "GCA_039720395.1",
+     "D",
+     1,
+     718.4
+    ]
+   ]
+  },
+  "B": {
+   "pick": "GCF_984573655.1",
+   "species": "Nuphar pumila",
+   "reserves": [],
+   "n_candidates": 1,
+   "ranked_top10": [
+    [
+     "Nuphar pumila",
+     "GCF_984573655.1",
+     "A",
+     0,
+     2130.9
+    ]
+   ]
+  },
+  "X": {
+   "pick": null,
+   "species": null,
+   "reserves": [],
+   "n_candidates": 0,
+   "ranked_top10": []
+  }
+ },
+ "chosen": [
+  {
+   "accession": "GCA_964340505.1",
+   "assembly_name": "Alaeq_EIv0.2",
+   "organism": "Alopecurus aequalis",
+   "species_taxid": 114194,
+   "species": "Alopecurus aequalis",
+   "genus": "Alopecurus",
+   "family": "Poaceae",
+   "order": "Poales",
+   "order_id": 38820,
+   "slot": "M1",
+   "source": "GenBank",
+   "level": "Chromosome",
+   "status": "current",
+   "assembly_type": "haploid",
+   "diploid_role": null,
+   "assembly_date": "2024-11-17",
+   "submitter": "Earlham Institute",
+   "annotation_name": "Annotation submitted by Earlham Institute",
+   "annotation_date": "2024-11-16",
+   "annotation_provider": "Earlham Institute",
+   "annotation_method": null,
+   "pcg": 33758,
+   "total_bp": 2849141745,
+   "contig_n50": 374747030,
+   "busco_complete": null,
+   "busco_lineage": null,
+   "first_annotation_species": "2024-11-16",
+   "first_gcf_species": null,
+   "paired": null,
+   "exclusion": "",
+   "tier": "D",
+   "genus_exposure": [],
+   "n_genus_exposure": 0,
+   "in_tool_test": [],
+   "tiebreak": 0.1505835073232643
+  },
+  {
+   "accession": "GCA_062074677.1",
+   "assembly_name": "ASM62074677v1",
+   "organism": "Dendrobium moniliforme",
+   "species_taxid": 142614,
+   "species": "Dendrobium moniliforme",
+   "genus": "Dendrobium",
+   "family": "Orchidaceae",
+   "order": "Asparagales",
+   "order_id": 73496,
+   "slot": "M3",
+   "source": "GenBank",
+   "level": "Complete Genome",
+   "status": "current",
+   "assembly_type": "haploid",
+   "diploid_role": null,
+   "assembly_date": "2026-11-03",
+   "submitter": "Nanjing Normal University",
+   "annotation_name": "Annotation submitted by Nanjing Normal University",
+   "annotation_date": "2026-11-03",
+   "annotation_provider": "Nanjing Normal University",
+   "annotation_method": null,
+   "pcg": 27144,
+   "total_bp": 1205277984,
+   "contig_n50": 70300584,
+   "busco_complete": null,
+   "busco_lineage": null,
+   "first_annotation_species": "2026-11-03",
+   "first_gcf_species": null,
+   "paired": null,
+   "exclusion": "",
+   "tier": "B",
+   "genus_exposure": [
+    "tiberius",
+    "vipsania",
+    "carbon_a"
+   ],
+   "n_genus_exposure": 3,
+   "in_tool_test": [],
+   "tiebreak": 0.7377637449273403
+  },
+  {
+   "accession": "GCF_054948205.1",
+   "assembly_name": "U.dioica_male_clone48M_v1_H2",
+   "organism": "Urtica dioica subsp. dioica",
+   "species_taxid": 3501,
+   "species": "Urtica dioica",
+   "genus": "Urtica",
+   "family": "Urticaceae",
+   "order": "Rosales",
+   "order_id": 3744,
+   "slot": "R1",
+   "source": "RefSeq",
+   "level": "Chromosome",
+   "status": "current",
+   "assembly_type": "haploid",
+   "diploid_role": null,
+   "assembly_date": "2026-02-06",
+   "submitter": "University of British Columbia",
+   "annotation_name": "GCF_054948205.1-RS_2026_09",
+   "annotation_date": "2026-09-28",
+   "annotation_provider": "NCBI RefSeq",
+   "annotation_method": "Gnomon; cmsearch; tRNAscan-SE",
+   "pcg": 23586,
+   "total_bp": 533953390,
+   "contig_n50": 11166129,
+   "busco_complete": 0.9393809,
+   "busco_lineage": "eudicots_odb10",
+   "first_annotation_species": "2026-09-28",
+   "first_gcf_species": "2026-09-28",
+   "paired": "GCA_054948205.1",
+   "exclusion": "",
+   "tier": "A",
+   "genus_exposure": [],
+   "n_genus_exposure": 0,
+   "in_tool_test": [],
+   "tiebreak": 0.8445902684052226
+  },
+  {
+   "accession": "GCA_062020486.1",
+   "assembly_name": "ASM62020486v1",
+   "organism": "Descurainia sophia",
+   "species_taxid": 89411,
+   "species": "Descurainia sophia",
+   "genus": "Descurainia",
+   "family": "Brassicaceae",
+   "order": "Brassicales",
+   "order_id": 3699,
+   "slot": "R2",
+   "source": "GenBank",
+   "level": "Chromosome",
+   "status": "current",
+   "assembly_type": "haploid",
+   "diploid_role": null,
+   "assembly_date": "2026-10-06",
+   "submitter": "Province, Institute of Cereal and Oil Crops, Hebei Academy of Agriculture and Forestry Sciences",
+   "annotation_name": "Annotation submitted by Province, Institute of Cereal and Oil Crops, Hebei Academy of Agriculture and Forestry Sciences",
+   "annotation_date": "2026-10-06",
+   "annotation_provider": "Province, Institute of Cereal and Oil Crops, Hebei Academy of Agriculture and Forestry Sciences",
+   "annotation_method": null,
+   "pcg": 49028,
+   "total_bp": 260956380,
+   "contig_n50": 15649979,
+   "busco_complete": null,
+   "busco_lineage": null,
+   "first_annotation_species": "2026-10-06",
+   "first_gcf_species": null,
+   "paired": null,
+   "exclusion": "",
+   "tier": "B",
+   "genus_exposure": [],
+   "n_genus_exposure": 0,
+   "in_tool_test": [],
+   "tiebreak": 0.6171209493985166
+  },
+  {
+   "accession": "GCA_062009544.1",
+   "assembly_name": "ASM62009544v1",
+   "organism": "Periploca sepium",
+   "species_taxid": 190712,
+   "species": "Periploca sepium",
+   "genus": "Periploca",
+   "family": "Apocynaceae",
+   "order": "Gentianales",
+   "order_id": 4055,
+   "slot": "T1",
+   "source": "GenBank",
+   "level": "Chromosome",
+   "status": "current",
+   "assembly_type": "haploid",
+   "diploid_role": null,
+   "assembly_date": "2026-09-29",
+   "submitter": "Ningxia University",
+   "annotation_name": "Annotation submitted by Ningxia University",
+   "annotation_date": "2026-09-29",
+   "annotation_provider": "Ningxia University",
+   "annotation_method": null,
+   "pcg": 19190,
+   "total_bp": 381538729,
+   "contig_n50": 3070999,
+   "busco_complete": null,
+   "busco_lineage": null,
+   "first_annotation_species": "2026-09-29",
+   "first_gcf_species": null,
+   "paired": null,
+   "exclusion": "",
+   "tier": "B",
+   "genus_exposure": [],
+   "n_genus_exposure": 0,
+   "in_tool_test": [],
+   "tiebreak": 0.44186159371198497
+  },
+  {
+   "accession": "GCA_062016112.1",
+   "assembly_name": "ASM62016112v1",
+   "organism": "Campanula americana",
+   "species_taxid": 239430,
+   "species": "Campanula americana",
+   "genus": "Campanula",
+   "family": "Campanulaceae",
+   "order": "Asterales",
+   "order_id": 4209,
+   "slot": "T2",
+   "source": "GenBank",
+   "level": "Chromosome",
+   "status": "current",
+   "assembly_type": "haploid",
+   "diploid_role": "haplotype_1",
+   "assembly_date": "2026-10-01",
+   "submitter": "University of Virginia",
+   "annotation_name": "Annotation submitted by University of Virginia",
+   "annotation_date": "2026-10-05",
+   "annotation_provider": "University of Virginia",
+   "annotation_method": null,
+   "pcg": 46149,
+   "total_bp": 1972942880,
+   "contig_n50": 22148371,
+   "busco_complete": null,
+   "busco_lineage": null,
+   "first_annotation_species": "2026-10-05",
+   "first_gcf_species": null,
+   "paired": null,
+   "exclusion": "",
+   "tier": "B",
+   "genus_exposure": [],
+   "n_genus_exposure": 0,
+   "in_tool_test": [],
+   "tiebreak": 0.5142307353224879
+  },
+  {
+   "accession": "GCF_056320005.1",
+   "assembly_name": "American lotus-T2T",
+   "organism": "Nelumbo lutea",
+   "species_taxid": 4431,
+   "species": "Nelumbo lutea",
+   "genus": "Nelumbo",
+   "family": "Nelumbonaceae",
+   "order": "Proteales",
+   "order_id": 232378,
+   "slot": "E",
+   "source": "RefSeq",
+   "level": "Complete Genome",
+   "status": "current",
+   "assembly_type": "haploid",
+   "diploid_role": null,
+   "assembly_date": "2026-03-25",
+   "submitter": "Wuhan Botanical Garden, Chinese Academy of Sciences",
+   "annotation_name": "GCF_056320005.1-RS_2026_09",
+   "annotation_date": "2026-09-24",
+   "annotation_provider": "NCBI RefSeq",
+   "annotation_method": "Gnomon; cmsearch; tRNAscan-SE",
+   "pcg": 22264,
+   "total_bp": 838457245,
+   "contig_n50": 115282544,
+   "busco_complete": 0.98451054,
+   "busco_lineage": "embryophyta_odb10",
+   "first_annotation_species": "2026-09-24",
+   "first_gcf_species": "2026-09-24",
+   "paired": "GCA_056320005.1",
+   "exclusion": "",
+   "tier": "A",
+   "genus_exposure": [
+    "annevo_paper",
+    "vipsania",
+    "carbon_a"
+   ],
+   "n_genus_exposure": 3,
+   "in_tool_test": [],
+   "tiebreak": 0.8710580886261312
+  },
+  {
+   "accession": "GCF_984573655.1",
+   "assembly_name": "dmNupPumi1.hap1.1",
+   "organism": "Nuphar pumila",
+   "species_taxid": 38861,
+   "species": "Nuphar pumila",
+   "genus": "Nuphar",
+   "family": "Nymphaeaceae",
+   "order": "Nymphaeales",
+   "order_id": 261007,
+   "slot": "B",
+   "source": "RefSeq",
+   "level": "Chromosome",
+   "status": "current",
+   "assembly_type": "haploid",
+   "diploid_role": null,
+   "assembly_date": "2026-06-15",
+   "submitter": "WELLCOME SANGER INSTITUTE",
+   "annotation_name": "GCF_984573655.1-RS_2026_10",
+   "annotation_date": "2026-10-28",
+   "annotation_provider": "NCBI RefSeq",
+   "annotation_method": "Gnomon; cmsearch; tRNAscan-SE",
+   "pcg": 28443,
+   "total_bp": 2130904642,
+   "contig_n50": 82605489,
+   "busco_complete": 0.9628253,
+   "busco_lineage": "embryophyta_odb10",
+   "first_annotation_species": "2026-10-28",
+   "first_gcf_species": "2026-10-28",
+   "paired": "GCA_984573655.1",
+   "exclusion": "",
+   "tier": "A",
+   "genus_exposure": [],
+   "n_genus_exposure": 0,
+   "in_tool_test": [],
+   "tiebreak": 0.5656623257461292
+  }
+ ],
+ "carbon_a_inferred_species": 190
+}
