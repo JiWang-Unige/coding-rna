@@ -1,0 +1,8 @@
+alopecurus_aequalis assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) 145 15154589 73
+campanula_americana assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) 3077 276413504 1567
+dendrobium_moniliforme assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) 0 0 0
+descurainia_sophia assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) 0 0 0
+nelumbo_lutea assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) 1 163206 132
+nuphar_pumila assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) 869 37398001 2395
+periploca_sepium assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) 0 0 0
+urtica_dioica assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) 53 3065392 921

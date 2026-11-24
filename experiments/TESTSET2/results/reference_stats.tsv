@@ -1,0 +1,8 @@
+alopecurus_aequalis	GCA_964340505.1	7	2834.0	33685	33638	{'1': 9274, '2-5': 14642, '>=6': 9722}	1146	79	0.0036	Annotation submitted by Earlham Institute	9fadd21adc	345dcf23be
+campanula_americana	GCA_062016112.1	29	1696.5	44582	44580	{'1': 8876, '2-5': 19666, '>=6': 16038}	1071	578	0.0	Annotation submitted by University of Virginia	3b0025f7f8	2911d91651
+dendrobium_moniliforme	GCA_062074677.1	19	1205.3	27144	27142	{'1': 5157, '2-5': 13231, '>=6': 8754}	915	4346	0.0189	Annotation submitted by Nanjing Normal University	f84ea9d8af	5277bad930
+descurainia_sophia	GCA_062020486.1	14	261.0	49028	48385	{'1': 10646, '2-5': 20902, '>=6': 16837}	1032	6	0.0	Annotation submitted by Province, Institute of Cereal and Oil Crops, Hebei Academy of Agriculture and Forestry Sciences	9a43b6758b	e4d1de8073
+nelumbo_lutea	GCF_056320005.1	8	838.5	22179	22083	{'1': 3594, '2-5': 9745, '>=6': 8744}	1161	2854	0.0181	GCF_056320005.1-RS_2026_09	4aa44e66b4	b5ab15a489
+nuphar_pumila	GCF_984573655.1	17	2094.3	27489	27405	{'1': 4011, '2-5': 12100, '>=6': 11294}	1137	5044	0.0143	GCF_984573655.1-RS_2026_10	ce7ec122e8	662e1ccbfc
+periploca_sepium	GCA_062009544.1	11	381.5	19190	19097	{'1': 3793, '2-5': 8848, '>=6': 6456}	975	92	0.0021	Annotation submitted by Ningxia University	0d4d4213b7	2ffc699213
+urtica_dioica	GCF_054948205.1	13	530.9	23479	23359	{'1': 4218, '2-5': 11143, '>=6': 7998}	1092	83	0.0164	GCF_054948205.1-RS_2026_09	08130f5ac8	0a9da87a99

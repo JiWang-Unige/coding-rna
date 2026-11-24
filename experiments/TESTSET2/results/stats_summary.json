@@ -1,0 +1,106 @@
+{
+ "alopecurus_aequalis": {
+  "kept_pc_fraction": 0.9978375496178683,
+  "assessable_fraction": 0.9986047202018703,
+  "nonstandard_splice": 0.0035971223021582736,
+  "single_exon_fraction": 0.2757001010761639,
+  "pass": {
+   "kept_pc": true,
+   "assessable": true,
+   "splice": true,
+   "single_exon": true
+  },
+  "PASS": true
+ },
+ "dendrobium_moniliforme": {
+  "kept_pc_fraction": 1.0,
+  "assessable_fraction": 0.9999263188918361,
+  "nonstandard_splice": 0.018900596860953505,
+  "single_exon_fraction": 0.1900007368653747,
+  "pass": {
+   "kept_pc": true,
+   "assessable": true,
+   "splice": true,
+   "single_exon": true
+  },
+  "PASS": true
+ },
+ "urtica_dioica": {
+  "kept_pc_fraction": 0.9622540983606558,
+  "assessable_fraction": 0.9948890497891733,
+  "nonstandard_splice": 0.01643905989126247,
+  "single_exon_fraction": 0.1805727984930862,
+  "pass": {
+   "kept_pc": true,
+   "assessable": true,
+   "splice": true,
+   "single_exon": true
+  },
+  "PASS": true
+ },
+ "descurainia_sophia": {
+  "kept_pc_fraction": 1.0,
+  "assessable_fraction": 0.986885045280248,
+  "nonstandard_splice": 0.0,
+  "single_exon_fraction": 0.22002686783093933,
+  "pass": {
+   "kept_pc": true,
+   "assessable": true,
+   "splice": true,
+   "single_exon": true
+  },
+  "PASS": true
+ },
+ "periploca_sepium": {
+  "kept_pc_fraction": 1.0,
+  "assessable_fraction": 0.9951537258989057,
+  "nonstandard_splice": 0.0021469340734146724,
+  "single_exon_fraction": 0.1986175839137037,
+  "pass": {
+   "kept_pc": true,
+   "assessable": true,
+   "splice": true,
+   "single_exon": true
+  },
+  "PASS": true
+ },
+ "campanula_americana": {
+  "kept_pc_fraction": 0.9660447680339769,
+  "assessable_fraction": 0.9999551388452739,
+  "nonstandard_splice": 0.0,
+  "single_exon_fraction": 0.1991027366532077,
+  "pass": {
+   "kept_pc": true,
+   "assessable": true,
+   "splice": true,
+   "single_exon": true
+  },
+  "PASS": true
+ },
+ "nelumbo_lutea": {
+  "kept_pc_fraction": 0.9940836358746806,
+  "assessable_fraction": 0.9956715812254836,
+  "nonstandard_splice": 0.018113480958203143,
+  "single_exon_fraction": 0.16274962640945523,
+  "pass": {
+   "kept_pc": true,
+   "assessable": true,
+   "splice": true,
+   "single_exon": true
+  },
+  "PASS": true
+ },
+ "nuphar_pumila": {
+  "kept_pc_fraction": 0.9198567795475839,
+  "assessable_fraction": 0.9969442322383499,
+  "nonstandard_splice": 0.014267469439883234,
+  "single_exon_fraction": 0.14636015325670498,
+  "pass": {
+   "kept_pc": true,
+   "assessable": true,
+   "splice": true,
+   "single_exon": true
+  },
+  "PASS": true
+ }
+}

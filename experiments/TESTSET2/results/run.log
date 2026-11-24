@@ -1,0 +1,76 @@
+[2026-11-24T21:01:59+01:00] START download
+[2026-11-24T21:01:59+01:00] alopecurus_aequalis -> /home/ji/coding-rna-reorg/data/testset2/raw/GCA_964340505.1_Alaeq_EIv0.2
+[2026-11-24T21:02:36+01:00] alopecurus_aequalis md5 OK
+[2026-11-24T21:02:36+01:00] dendrobium_moniliforme -> /home/ji/coding-rna-reorg/data/testset2/raw/GCA_062074677.1_ASM62074677v1
+[2026-11-24T21:02:55+01:00] dendrobium_moniliforme md5 OK
+[2026-11-24T21:02:55+01:00] urtica_dioica -> /home/ji/coding-rna-reorg/data/testset2/raw/GCF_054948205.1_U.dioica_male_clone48M_v1_H2
+[2026-11-24T21:03:05+01:00] urtica_dioica md5 OK
+[2026-11-24T21:03:05+01:00] descurainia_sophia -> /home/ji/coding-rna-reorg/data/testset2/raw/GCA_062020486.1_ASM62020486v1
+[2026-11-24T21:03:13+01:00] descurainia_sophia md5 OK
+[2026-11-24T21:03:13+01:00] periploca_sepium -> /home/ji/coding-rna-reorg/data/testset2/raw/GCA_062009544.1_ASM62009544v1
+[2026-11-24T21:03:22+01:00] periploca_sepium md5 OK
+[2026-11-24T21:03:22+01:00] campanula_americana -> /home/ji/coding-rna-reorg/data/testset2/raw/GCA_062016112.1_ASM62016112v1
+[2026-11-24T21:03:49+01:00] campanula_americana md5 OK
+[2026-11-24T21:03:49+01:00] nelumbo_lutea -> /home/ji/coding-rna-reorg/data/testset2/raw/GCF_056320005.1_American_lotus-T2T
+[2026-11-24T21:04:08+01:00] nelumbo_lutea md5 OK
+[2026-11-24T21:04:08+01:00] nuphar_pumila -> /home/ji/coding-rna-reorg/data/testset2/raw/GCF_984573655.1_dmNupPumi1.hap1.1
+[2026-11-24T21:04:37+01:00] nuphar_pumila md5 OK
+[2026-11-24T21:04:37+01:00] ALL_DONE
+[2026-11-24T21:04:37+01:00] START prep
+alopecurus_aequalis assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) | kept 7 seqs 2833987156 bp | dropped 145 seqs 15154589 bp, 73 genes | kept genes 33685 33685 pc
+dendrobium_moniliforme assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) | kept 19 seqs 1205277984 bp | dropped 0 seqs 0 bp, 0 genes | kept genes 28393 27144 pc
+urtica_dioica assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) | kept 13 seqs 530887998 bp | dropped 53 seqs 3065392 bp, 921 genes | kept genes 28955 23479 pc
+descurainia_sophia assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) | kept 14 seqs 260956380 bp | dropped 0 seqs 0 bp, 0 genes | kept genes 49028 49028 pc
+periploca_sepium assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) | kept 11 seqs 381538729 bp | dropped 0 seqs 0 bp, 0 genes | kept genes 19190 19190 pc
+campanula_americana assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) | kept 29 seqs 1696529376 bp | dropped 3077 seqs 276413504 bp, 1567 genes | kept genes 44582 44582 pc
+nelumbo_lutea assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) | kept 8 seqs 838457245 bp | dropped 1 seqs 163206 bp, 132 genes | kept genes 33303 22179 pc
+nuphar_pumila assembled-molecule+Chromosome+Primary Assembly+>=5Mb (M34) | kept 17 seqs 2094253551 bp | dropped 869 seqs 37398001 bp, 2395 genes | kept genes 35905 27489 pc
+TS2_PREP_DONE prep
+[2026-11-24T21:07:11+01:00] START stats
+{"species": "alopecurus_aequalis", "bp": 2833987156, "coding_genes_parsed": 33685, "cds_assessable_references": 33638, "complete_supported_nonoverlapping": 33416, "exon_hist": {"1": 9274, "2-5": 14642, ">=6": 9722}, "nonstandard_splice_fraction": 0.0035971223021582736}
+alopecurus_aequalis Q5 {"kept_pc_fraction": 0.9978375496178683, "assessable_fraction": 0.9986047202018703, "nonstandard_splice": 0.0035971223021582736, "single_exon_fraction": 0.2757001010761639, "pass": {"kept_pc": true, "assessable": true, "splice": true, "single_exon": true}, "PASS": true}
+/home/ji/coding-rna-reorg/experiments/M29-A1-RESIDUAL/scripts/a1_common.py:27: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+{"species": "dendrobium_moniliforme", "bp": 1205277984, "coding_genes_parsed": 27144, "cds_assessable_references": 27142, "complete_supported_nonoverlapping": 26597, "exon_hist": {"1": 5157, "2-5": 13231, ">=6": 8754}, "nonstandard_splice_fraction": 0.018900596860953505}
+dendrobium_moniliforme Q5 {"kept_pc_fraction": 1.0, "assessable_fraction": 0.9999263188918361, "nonstandard_splice": 0.018900596860953505, "single_exon_fraction": 0.1900007368653747, "pass": {"kept_pc": true, "assessable": true, "splice": true, "single_exon": true}, "PASS": true}
+{"species": "urtica_dioica", "bp": 530887998, "coding_genes_parsed": 23479, "cds_assessable_references": 23359, "complete_supported_nonoverlapping": 22823, "exon_hist": {"1": 4218, "2-5": 11143, ">=6": 7998}, "nonstandard_splice_fraction": 0.01643905989126247}
+urtica_dioica Q5 {"kept_pc_fraction": 0.9622540983606558, "assessable_fraction": 0.9948890497891733, "nonstandard_splice": 0.01643905989126247, "single_exon_fraction": 0.1805727984930862, "pass": {"kept_pc": true, "assessable": true, "splice": true, "single_exon": true}, "PASS": true}
+{"species": "descurainia_sophia", "bp": 260956380, "coding_genes_parsed": 49028, "cds_assessable_references": 48385, "complete_supported_nonoverlapping": 48385, "exon_hist": {"1": 10646, "2-5": 20902, ">=6": 16837}, "nonstandard_splice_fraction": 0.0}
+descurainia_sophia Q5 {"kept_pc_fraction": 1.0, "assessable_fraction": 0.986885045280248, "nonstandard_splice": 0.0, "single_exon_fraction": 0.22002686783093933, "pass": {"kept_pc": true, "assessable": true, "splice": true, "single_exon": true}, "PASS": true}
+{"species": "periploca_sepium", "bp": 381538729, "coding_genes_parsed": 19190, "cds_assessable_references": 19097, "complete_supported_nonoverlapping": 19023, "exon_hist": {"1": 3793, "2-5": 8848, ">=6": 6456}, "nonstandard_splice_fraction": 0.0021469340734146724}
+periploca_sepium Q5 {"kept_pc_fraction": 1.0, "assessable_fraction": 0.9951537258989057, "nonstandard_splice": 0.0021469340734146724, "single_exon_fraction": 0.1986175839137037, "pass": {"kept_pc": true, "assessable": true, "splice": true, "single_exon": true}, "PASS": true}
+{"species": "campanula_americana", "bp": 1696529376, "coding_genes_parsed": 44582, "cds_assessable_references": 44580, "complete_supported_nonoverlapping": 44072, "exon_hist": {"1": 8876, "2-5": 19666, ">=6": 16038}, "nonstandard_splice_fraction": 0.0}
+campanula_americana Q5 {"kept_pc_fraction": 0.9660447680339769, "assessable_fraction": 0.9999551388452739, "nonstandard_splice": 0.0, "single_exon_fraction": 0.1991027366532077, "pass": {"kept_pc": true, "assessable": true, "splice": true, "single_exon": true}, "PASS": true}
+{"species": "nelumbo_lutea", "bp": 838457245, "coding_genes_parsed": 22179, "cds_assessable_references": 22083, "complete_supported_nonoverlapping": 21537, "exon_hist": {"1": 3594, "2-5": 9745, ">=6": 8744}, "nonstandard_splice_fraction": 0.018113480958203143}
+nelumbo_lutea Q5 {"kept_pc_fraction": 0.9940836358746806, "assessable_fraction": 0.9956715812254836, "nonstandard_splice": 0.018113480958203143, "single_exon_fraction": 0.16274962640945523, "pass": {"kept_pc": true, "assessable": true, "splice": true, "single_exon": true}, "PASS": true}
+{"species": "nuphar_pumila", "bp": 2094253551, "coding_genes_parsed": 27489, "cds_assessable_references": 27405, "complete_supported_nonoverlapping": 26842, "exon_hist": {"1": 4011, "2-5": 12100, ">=6": 11294}, "nonstandard_splice_fraction": 0.014267469439883234}
+nuphar_pumila Q5 {"kept_pc_fraction": 0.9198567795475839, "assessable_fraction": 0.9969442322383499, "nonstandard_splice": 0.014267469439883234, "single_exon_fraction": 0.14636015325670498, "pass": {"kept_pc": true, "assessable": true, "splice": true, "single_exon": true}, "PASS": true}
+TS2_PREP_DONE stats
+[2026-11-24T21:11:23+01:00] START genomes
+alopecurus_aequalis: 152 seqs 2,849,141,745 bp main 7/2,833,987,156 soft-masked 0.6362
+dendrobium_moniliforme: 19 seqs 1,205,277,984 bp main 19/1,205,277,984 soft-masked 0.4689
+urtica_dioica: 66 seqs 533,953,390 bp main 13/530,887,998 soft-masked 0.5435
+descurainia_sophia: 14 seqs 260,956,380 bp main 14/260,956,380 soft-masked 0.2782
+periploca_sepium: 11 seqs 381,538,729 bp main 11/381,538,729 soft-masked 0.4478
+campanula_americana: 3106 seqs 1,972,942,880 bp main 29/1,696,529,376 soft-masked 0.6686
+nelumbo_lutea: 8 seqs 838,457,245 bp main 8/838,457,245 soft-masked 0.3968
+nuphar_pumila: 883 seqs 2,130,904,642 bp main 17/2,094,253,551 soft-masked 0.5543
+TS2_PREP_DONE genomes
+[2026-11-24T21:20:53+01:00] START refcache
+alopecurus_aequalis refcache {"refs": 33638, "reference_stats": 33638, "equal": true}
+dendrobium_moniliforme refcache {"refs": 27142, "reference_stats": 27142, "equal": true}
+urtica_dioica refcache {"refs": 23359, "reference_stats": 23359, "equal": true}
+descurainia_sophia refcache {"refs": 48385, "reference_stats": 48385, "equal": true}
+periploca_sepium refcache {"refs": 19097, "reference_stats": 19097, "equal": true}
+campanula_americana refcache {"refs": 44580, "reference_stats": 44580, "equal": true}
+nelumbo_lutea refcache {"refs": 22083, "reference_stats": 22083, "equal": true}
+nuphar_pumila refcache {"refs": 27405, "reference_stats": 27405, "equal": true}
+TS2_PREP_DONE refcache
+20G	/home/ji/coding-rna-reorg/data/testset2/genomes
+11G	/home/ji/coding-rna-reorg/data/testset2/prepared
+3.0G	/home/ji/coding-rna-reorg/data/testset2/raw
+193M	/home/ji/coding-rna-reorg/data/testset2/refcache
+4.0K	/home/ji/coding-rna-reorg/data/testset2/refcache_summary.json
+12K	/home/ji/coding-rna-reorg/data/testset2/run.log
+4.0K	/home/ji/coding-rna-reorg/data/testset2/stats_summary.json
+[2026-11-24T21:32:00+01:00] TS2_RUN_DONE

@@ -154,3 +154,30 @@
    - **规模**：8 种总长 10.2 Gb，约为现有核心 10 种（5.1 Gb）的 2 倍。*Alopecurus*（2.85 Gb）、*Nuphar*（2.13 Gb）、*Campanula*（1.97 Gb）三种占 6.95 Gb。最终评估的 GPU 时间需按此估算（我方按 17 kbp/s 约 170 GPU-h 量级，粗略外推）。
    - **注释质量**：8 种中 5 种是 GenBank 提交注释，没有 NCBI BUSCO。是否通过要等下载后的 Q5 核验（§10）。*Descurainia sophia* 在 261 Mb 上注有 49,028 个蛋白编码基因，密度偏高，需重点看 Q5。
    - **Tiberius 适用范围**：*Nuphar pumila*（Nymphaeales）不在 Tiberius angiosperms 模型的 Mesangiospermae 范围内，与现有面板的 Amborella 同样处理（只作敏感性行）。
+
+## 10. 下载与派生输入（ont，2026-11-24 21:01–21:32 CET）
+
+- 代码：`experiments/TESTSET2/scripts/`（`ts2_download.sh`、`ts2_common.py` 重定向冻结代码的路径与物种表、`ts2_prep.py`、`ts2_run.sh`）。PANEL-PREP / PANEL-P6 的冻结文件未改动（ont 与本地 md5 一致）。
+- 资源：1 个串行 curl（下载 3 min，3.0 GB）；之后 1 个 Python 进程，`nice -n 19`；全程约 31 min。没有运行任何注释器或模型；数据只在 ont。
+- 校验：8 种 × 5 个文件 = 40 个文件 md5 与 NCBI `md5checksums.txt` 全部一致；每个目录另有 `local_sha256.txt`（汇总 `experiments/TESTSET2/results/ont_sha256.txt`）与 `download_date.txt`。
+- ont `/home/ji/coding-rna-reorg/data/testset2/`（物理位置 `~/coding-rna/data/testset2`）：`raw/` 3.0 GB；`prepared/` 11 GB；`genomes/` 20 GB（软屏蔽版 + 大写版整核 FASTA，`genomes_manifest.json`）；`refcache/` 193 MB（M26 CDS-assessable 主参考，`ref_<seq>.pkl`）。
+- 参考缓存与 `reference_stats.json` 的条数逐种相同（8/8）。
+- **Q5 全部通过**，无需替补。
+
+| 物种 | 主核序列（条 / Mb） | 丢弃（条 / Mb / 注释基因） | 解析编码基因 | CDS-assessable 主参考（1 / 2–5 / ≥6 段） | 中位 CDS bp | CDS 跨度 > 24,576 bp | 非标准剪接 | 单外显子占比 | 注释（GFF md5 前 10 位） |
+|---|---|---|---:|---|---:|---:|---:|---:|---|
+| *Alopecurus aequalis* | 7 / 2,834.0 | 145 / 15.2 / 73 | 33,685 | 33,638（9,274 / 14,642 / 9,722） | 1,146 | 79 | 0.4% | 27.6% | Earlham 提交（9fadd21adc） |
+| *Dendrobium moniliforme* | 19 / 1,205.3 | 0 | 27,144 | 27,142（5,157 / 13,231 / 8,754） | 915 | 4,346 | 1.9% | 19.0% | 南京师大提交（f84ea9d8af） |
+| *Urtica dioica* | 13 / 530.9 | 53 / 3.1 / 921 | 23,479 | 23,359（4,218 / 11,143 / 7,998） | 1,092 | 83 | 1.6% | 18.1% | RS_2026_09（08130f5ac8） |
+| *Descurainia sophia* | 14 / 261.0 | 0 | 49,028 | 48,385（10,646 / 20,902 / 16,837） | 1,032 | 6 | 0.0% | 22.0% | 河北农林科学院提交（9a43b6758b） |
+| *Periploca sepium* | 11 / 381.5 | 0 | 19,190 | 19,097（3,793 / 8,848 / 6,456） | 975 | 92 | 0.2% | 19.9% | 宁夏大学提交（0d4d4213b7） |
+| *Campanula americana* | 29 / 1,696.5 | 3,077 / 276.4 / 1,567 | 44,582 | 44,580（8,876 / 19,666 / 16,038） | 1,071 | 578 | 0.0% | 19.9% | UVA 提交（3b0025f7f8） |
+| *Nelumbo lutea* | 8 / 838.5 | 1 / 0.2 / 132 | 22,179 | 22,083（3,594 / 9,745 / 8,744） | 1,161 | 2,854 | 1.8% | 16.3% | RS_2026_09（4aa44e66b4） |
+| *Nuphar pumila* | 17 / 2,094.3 | 869 / 37.4 / 2,395 | 27,489 | 27,405（4,011 / 12,100 / 11,294） | 1,137 | 5,044 | 1.4% | 14.6% | RS_2026_10（ce7ec122e8） |
+| **合计** | **118 / 9,842** | | 246,776 | **245,689** | | | | | |
+
+观察（只描述参考注释，不涉及模型）：
+1. *Descurainia* 与 *Campanula* 的非标准剪接恰为 0.0%，提示其提交注释的流程强制规范剪接位点（多见于从头预测为主的流程）；这类注释与 ab initio 工具风格相近，最终评估时宜把 RefSeq（A 层）与 GenBank（B/D 层）分开报告。
+2. *Alopecurus* 单外显子占比 27.6%，接近 Q5 的 30% 上限。
+3. 长基因：*Nuphar* 5,044（18.4%）、*Dendrobium* 4,346（16.0%）、*Nelumbo* 2,854（12.9%）个参考的 CDS 跨度超过 24,576 bp，长基因诊断（Gate A）在这几个物种上将是主要难点。
+4. 蛋白同源审计（报告 25 §5 的做法）本次未做（mmseqs 多线程会与 TE 项目争 CPU），留待 ont 空闲时补。

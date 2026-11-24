@@ -1,0 +1,42 @@
+{
+ "alopecurus_aequalis": {
+  "refs": 33638,
+  "reference_stats": 33638,
+  "equal": true
+ },
+ "dendrobium_moniliforme": {
+  "refs": 27142,
+  "reference_stats": 27142,
+  "equal": true
+ },
+ "urtica_dioica": {
+  "refs": 23359,
+  "reference_stats": 23359,
+  "equal": true
+ },
+ "descurainia_sophia": {
+  "refs": 48385,
+  "reference_stats": 48385,
+  "equal": true
+ },
+ "periploca_sepium": {
+  "refs": 19097,
+  "reference_stats": 19097,
+  "equal": true
+ },
+ "campanula_americana": {
+  "refs": 44580,
+  "reference_stats": 44580,
+  "equal": true
+ },
+ "nelumbo_lutea": {
+  "refs": 22083,
+  "reference_stats": 22083,
+  "equal": true
+ },
+ "nuphar_pumila": {
+  "refs": 27405,
+  "reference_stats": 27405,
+  "equal": true
+ }
+}

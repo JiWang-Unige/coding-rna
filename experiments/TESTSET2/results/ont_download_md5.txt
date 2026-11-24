@@ -1,0 +1,64 @@
+[2026-11-24T21:02:36+01:00] alopecurus_aequalis md5 OK
+[2026-11-24T21:02:55+01:00] dendrobium_moniliforme md5 OK
+[2026-11-24T21:03:05+01:00] urtica_dioica md5 OK
+[2026-11-24T21:03:13+01:00] descurainia_sophia md5 OK
+[2026-11-24T21:03:22+01:00] periploca_sepium md5 OK
+[2026-11-24T21:03:49+01:00] campanula_americana md5 OK
+[2026-11-24T21:04:08+01:00] nelumbo_lutea md5 OK
+[2026-11-24T21:04:37+01:00] nuphar_pumila md5 OK
+## raw/GCA_062009544.1_ASM62009544v1/
+2ffc699213303dde5f8b3a7746997f6a  GCA_062009544.1_ASM62009544v1_genomic.fna.gz  ncbi=2ffc699213303dde5f8b3a7746997f6a  OK
+0d4d4213b77cbd742ea673a9a2cad417  GCA_062009544.1_ASM62009544v1_genomic.gff.gz  ncbi=0d4d4213b77cbd742ea673a9a2cad417  OK
+5079280980828464fb0e9fe8de82df53  GCA_062009544.1_ASM62009544v1_protein.faa.gz  ncbi=5079280980828464fb0e9fe8de82df53  OK
+3dd92faec2ff14e184f42c4acebd65d7  GCA_062009544.1_ASM62009544v1_assembly_report.txt  ncbi=3dd92faec2ff14e184f42c4acebd65d7  OK
+adb1be88de79c64cb44eef8df797fb47  GCA_062009544.1_ASM62009544v1_assembly_stats.txt  ncbi=adb1be88de79c64cb44eef8df797fb47  OK
+2026-11-24T21:03:22+01:00
+## raw/GCA_062016112.1_ASM62016112v1/
+2911d916518d37c7078222cdaae0f10c  GCA_062016112.1_ASM62016112v1_genomic.fna.gz  ncbi=2911d916518d37c7078222cdaae0f10c  OK
+3b0025f7f8e56ce2aed6d824a720026f  GCA_062016112.1_ASM62016112v1_genomic.gff.gz  ncbi=3b0025f7f8e56ce2aed6d824a720026f  OK
+015d5aa275046a10775014becb84868e  GCA_062016112.1_ASM62016112v1_protein.faa.gz  ncbi=015d5aa275046a10775014becb84868e  OK
+615cce03ab74f8d1e49b32a8c980d60a  GCA_062016112.1_ASM62016112v1_assembly_report.txt  ncbi=615cce03ab74f8d1e49b32a8c980d60a  OK
+f4cb239b83d3df36953b207e83c9fe59  GCA_062016112.1_ASM62016112v1_assembly_stats.txt  ncbi=f4cb239b83d3df36953b207e83c9fe59  OK
+2026-11-24T21:03:49+01:00
+## raw/GCA_062020486.1_ASM62020486v1/
+e4d1de807353657d0762259b8a39fcec  GCA_062020486.1_ASM62020486v1_genomic.fna.gz  ncbi=e4d1de807353657d0762259b8a39fcec  OK
+9a43b6758b8e86cc6049cc1e603be513  GCA_062020486.1_ASM62020486v1_genomic.gff.gz  ncbi=9a43b6758b8e86cc6049cc1e603be513  OK
+ea3081df6e3424a68b55eecad705b23b  GCA_062020486.1_ASM62020486v1_protein.faa.gz  ncbi=ea3081df6e3424a68b55eecad705b23b  OK
+a84b9cd8d3130fedcdd615a8f390b8a1  GCA_062020486.1_ASM62020486v1_assembly_report.txt  ncbi=a84b9cd8d3130fedcdd615a8f390b8a1  OK
+693f6d8bbdd3ba512a5012aae7a5c93f  GCA_062020486.1_ASM62020486v1_assembly_stats.txt  ncbi=693f6d8bbdd3ba512a5012aae7a5c93f  OK
+2026-11-24T21:03:13+01:00
+## raw/GCA_062074677.1_ASM62074677v1/
+5277bad930ccbb1e1c276a197c9f5d61  GCA_062074677.1_ASM62074677v1_genomic.fna.gz  ncbi=5277bad930ccbb1e1c276a197c9f5d61  OK
+f84ea9d8afdd900b1a9ae5ab813200d1  GCA_062074677.1_ASM62074677v1_genomic.gff.gz  ncbi=f84ea9d8afdd900b1a9ae5ab813200d1  OK
+a42aa4f0483cf7bb0b5821df2921e1c1  GCA_062074677.1_ASM62074677v1_protein.faa.gz  ncbi=a42aa4f0483cf7bb0b5821df2921e1c1  OK
+0da2c108f6ae264caeb5349398e7205f  GCA_062074677.1_ASM62074677v1_assembly_report.txt  ncbi=0da2c108f6ae264caeb5349398e7205f  OK
+ace5674c5d35356400f241c6b93b927d  GCA_062074677.1_ASM62074677v1_assembly_stats.txt  ncbi=ace5674c5d35356400f241c6b93b927d  OK
+2026-11-24T21:02:55+01:00
+## raw/GCA_964340505.1_Alaeq_EIv0.2/
+345dcf23be225db210d440ae744d68cd  GCA_964340505.1_Alaeq_EIv0.2_genomic.fna.gz  ncbi=345dcf23be225db210d440ae744d68cd  OK
+9fadd21adc2ca464f3f6a981b7e893a6  GCA_964340505.1_Alaeq_EIv0.2_genomic.gff.gz  ncbi=9fadd21adc2ca464f3f6a981b7e893a6  OK
+93b70c799aeaa12af6b5f67d07494fd3  GCA_964340505.1_Alaeq_EIv0.2_protein.faa.gz  ncbi=93b70c799aeaa12af6b5f67d07494fd3  OK
+e6bf389d22d174cce7c0495883477571  GCA_964340505.1_Alaeq_EIv0.2_assembly_report.txt  ncbi=e6bf389d22d174cce7c0495883477571  OK
+3c4b1ce779db30b59ac85bfa77dfc6db  GCA_964340505.1_Alaeq_EIv0.2_assembly_stats.txt  ncbi=3c4b1ce779db30b59ac85bfa77dfc6db  OK
+2026-11-24T21:02:36+01:00
+## raw/GCF_054948205.1_U.dioica_male_clone48M_v1_H2/
+0a9da87a99bc64f5d5c0036c886c534a  GCF_054948205.1_U.dioica_male_clone48M_v1_H2_genomic.fna.gz  ncbi=0a9da87a99bc64f5d5c0036c886c534a  OK
+08130f5ac8eeda8ac5ecdc6ec2f9cbdf  GCF_054948205.1_U.dioica_male_clone48M_v1_H2_genomic.gff.gz  ncbi=08130f5ac8eeda8ac5ecdc6ec2f9cbdf  OK
+9007fe5d3ba3e33847e49721aa8416dd  GCF_054948205.1_U.dioica_male_clone48M_v1_H2_protein.faa.gz  ncbi=9007fe5d3ba3e33847e49721aa8416dd  OK
+1516120ecf2bc8939affdb670739ff64  GCF_054948205.1_U.dioica_male_clone48M_v1_H2_assembly_report.txt  ncbi=1516120ecf2bc8939affdb670739ff64  OK
+8cd854d7c77b4ec6329006878b5ca494  GCF_054948205.1_U.dioica_male_clone48M_v1_H2_assembly_stats.txt  ncbi=8cd854d7c77b4ec6329006878b5ca494  OK
+2026-11-24T21:03:05+01:00
+## raw/GCF_056320005.1_American_lotus-T2T/
+b5ab15a48918f6d267e54f6d3883564a  GCF_056320005.1_American_lotus-T2T_genomic.fna.gz  ncbi=b5ab15a48918f6d267e54f6d3883564a  OK
+4aa44e66b44c917cfd5a51f0b4da10f3  GCF_056320005.1_American_lotus-T2T_genomic.gff.gz  ncbi=4aa44e66b44c917cfd5a51f0b4da10f3  OK
+9cee203dd5fd948b091e4608a22bd484  GCF_056320005.1_American_lotus-T2T_protein.faa.gz  ncbi=9cee203dd5fd948b091e4608a22bd484  OK
+13cdb9c5d07d15bd9d0cfc397be1825f  GCF_056320005.1_American_lotus-T2T_assembly_report.txt  ncbi=13cdb9c5d07d15bd9d0cfc397be1825f  OK
+be9a0849290decc76531667409e8fcad  GCF_056320005.1_American_lotus-T2T_assembly_stats.txt  ncbi=be9a0849290decc76531667409e8fcad  OK
+2026-11-24T21:04:08+01:00
+## raw/GCF_984573655.1_dmNupPumi1.hap1.1/
+662e1ccbfc96503df101d4cd55542821  GCF_984573655.1_dmNupPumi1.hap1.1_genomic.fna.gz  ncbi=662e1ccbfc96503df101d4cd55542821  OK
+ce7ec122e855e2399167ea078bfebe69  GCF_984573655.1_dmNupPumi1.hap1.1_genomic.gff.gz  ncbi=ce7ec122e855e2399167ea078bfebe69  OK
+19e97a041bf8f9d1f82d04306278a9ce  GCF_984573655.1_dmNupPumi1.hap1.1_protein.faa.gz  ncbi=19e97a041bf8f9d1f82d04306278a9ce  OK
+7d809848dbe29ff45b037fb0d982a1b1  GCF_984573655.1_dmNupPumi1.hap1.1_assembly_report.txt  ncbi=7d809848dbe29ff45b037fb0d982a1b1  OK
+135aa3bf22ad286a18adc4e39509f939  GCF_984573655.1_dmNupPumi1.hap1.1_assembly_stats.txt  ncbi=135aa3bf22ad286a18adc4e39509f939  OK
+2026-11-24T21:04:37+01:00
