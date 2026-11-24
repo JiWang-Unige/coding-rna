@@ -1,0 +1,29 @@
+Round 3+4 (we merge "repositories & cross-domain" with "reveal", because the three reports have converged on "diagnose before building"). Here is our actual project. Please judge it directly.
+
+OUR SYSTEM
+- Backbone: PlantCAD2-Small (RC-equivariant Mamba2, 8,192-bp hard context) + LoRA; per-base features mean-pooled to 6-bp tokens; encoder windows 8,192 bp, stride 6,144, nearest-centre stitching. So each base sees at most ~±4 kb.
+- Output layer: exact full-gene-grammar CRF (19,078 states: stage x exons-used x pending codon), trained with the partition function on 24,576-bp regions plus 12,288-bp flanks; unknown positions can be marginalised (partial labels). Decoding is exact over whole regions. Strands are decoded separately. Final model "T2", single seed, trained on 2 plant species (Arabidopsis, rice).
+- Gene-level posterior from the CRF used as a confidence score.
+
+RESULTS (all numbers: exact CDS-chain F1 on CDS-assessable primary transcripts, >=96 bp)
+- Independent 10-species plant panel (none in training), panel medians: T2 55.05; Helixer 42.10; Vipsania-finetune 57.41; Tiberius 59.25; ANNEVO 63.08; Carbon-A (filtered) 67.65. Per species T2 vs Tiberius 5 wins / 5 losses; vs ANNEVO 1/9.
+- Long genes: T2 recall on genes with CDS span 10-20 / 20-50 / >=50 kb is 24 / 3 / 0 % vs Carbon-A 59 / 54 / 46 %. Genes >=10 kb are 8.4% of references but explain ~half (3.3 of 6.5 pts) of T2's recall gap to Carbon-A. Among genes Carbon-A gets right and T2 misses, "split" is 23% overall and 31-44% in the three worst species; single-junction shifts 23%, missed single exon 12%.
+- Partial-label training (the method's original selling point): when only part of the genes are labelled, marginalising unknown positions instead of filling them as background prevents a recall collapse (+16.5 / +14.2 F1 on one backbone; +3.2 and +15.0, 8/8 species, two seeds on PlantCAD2). But in a REAL annotation update (jujube RefSeq old -> new release, train on old annotation of half the chromosomes, evaluate on the rest against the new release), the marginalised model was 2.0 pts WORSE than the zero-shot model; it only recovered +2.2 pts more of the newly added genes than fill-background.
+- Confidence: gene-level posterior AUROC 0.768 for "exact match" across 10 species (Carbon-A's own confidence 0.751 on the same panel), ECE 0.088, over-confident (bin predicted 0.94 -> observed 0.77); a frozen posterior threshold raises F1 in 10/10 species (+1.0 to +7.7).
+
+ALREADY TRIED (do not re-propose without a new angle)
+- Mixture intron-length states (long/short branch, i.e. non-geometric intron durations) in the grammar: no detectable effect (>=6-exon genes -0.74 [-1.71, +0.23]).
+- Scaling training from 2 to 10 plant species: no gain (-0.96 on DEV).
+- Self-training / protein-seeded adaptation to the target genome (7 arms): all 1.5-7.7 pts below zero-shot.
+- Three backbones with the same head (NT-v2, PlantCAD2, GENERanno-derived): reconstruction is dominated by the pretrained representation; PlantCAD2+LoRA best.
+- Coarse-region channel, codon-energy terms, early token-classification heads: dropped.
+- Running: insect replication of the partial-label result (NT-v2 backbone, 10 insects).
+
+THE AUTHOR'S OWN CRITIQUE: no strong positive result; not the first gLM annotator; no animals; benchmark has too few tools; calibration result alone is not enough; wants LLM-inspired architecture ideas.
+
+PLEASE ANSWER (Simplified Chinese, keep English terms; direct; no clarifying questions; you may search to check facts):
+1. Given these data, which of the three gates (A: error decomposition / context vs decoder via inference-time interventions and oracle injection; B: upper bound of homology/comparative information, e.g. miniprot protein alignments or projected homolog logits as features; C: K-best oracle coverage -> gene-level risk training) should we run first, and what exact threshold should decide go / no-go? Note our 8-kb encoder vs everyone else's >=40 kb.
+2. Repositories: for each gate and for the top directions, name concrete GitHub / Hugging Face repos we can reuse (long-range heads on top of short-window encoders, semi-Markov / structured-risk training for CRFs, homology-feature gene finders, gene-level evaluation tools such as gffcompare-class error taxonomies). Say whether each is maintained and usable as a baseline.
+3. Cross-domain: 2-3 validated methods from other fields (e.g. video temporal action segmentation over-segmentation fixes, long-form ASR chunk-state passing, protein domain segmentation) that map onto OUR specific failure (8-kb windows, splitting of long genes), and what must change.
+4. Which directions are now dead for us, which are alive, and 2-3 genuinely new directions you would add given these specifics.
+5. Continue / pivot / stop: what is the most defensible paper we could write within ~2-3 months on a few 24-48 GB GPUs, and what would be its single core claim?

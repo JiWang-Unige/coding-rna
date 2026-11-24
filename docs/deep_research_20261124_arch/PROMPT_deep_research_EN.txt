@@ -1,0 +1,32 @@
+Research from scratch. Do not use saved memories, earlier conversations or any connector; use the public web and literature only. Write the report in Simplified Chinese, keeping English technical terms, tool names and paper titles in English.
+
+Background (deliberately minimal): we are a small computational-biology group. We have built a eukaryotic gene-structure annotator on top of a pretrained DNA language model (gLM): a LoRA-tuned gLM produces per-nucleotide features, and a structured output layer (a CRF over a full gene grammar, decoded exactly over long regions) turns them into complete transcript models. We have a few GPUs (24-48 GB class), understand gLMs well, and are willing to train new architectures. It is fine to conclude that the area is saturated or that a direction is not worth doing.
+
+Question: what concrete, still-open innovations could make a gLM-based ab initio eukaryotic gene-structure annotator meaningfully better or meaningfully different from existing tools, especially by borrowing recent architecture and training ideas from large language models, and which of them would support a publishable, novel claim?
+
+Please cover all of the following:
+
+A. State of the art (2023-2026), with exact versions and dates:
+ - Deep-learning and gLM-based gene-structure annotators: e.g. Helixer, Tiberius, ANNEVO, SegmentNT, GeneCAD, Carbon-A (HuggingFace Bio), GENERanno CDS annotator, Vipsania, PlantGeneAnn, GENATATOR, OrionGeno, NTv3, and anything newer. For each: architecture, context length, output (per-base labels vs full gene models), training species, how evaluation was done (independent/time-held-out genomes? which truth? gene-level exact F1?), and published accuracy.
+ - Which ones run on animals vs plants vs fungi, and what independent benchmarks exist.
+ - Known failure modes: long genes / long introns split into fragments, alternative splicing, UTRs, single-exon genes, gene fusions, repeats/TE contamination, cross-lineage transfer.
+
+B. Ideas from LLM / sequence-model research that could transfer, judged critically (what exactly is the bottleneck it would fix in gene annotation, and is there evidence?):
+ - Long context: how far do current gLMs actually see (PlantCAD2, Caduceus, Evo/Evo2, HyenaDNA, NT-v2/v3, GENERator, AlphaGenome, etc.), and is context length plausibly the cause of long-gene splitting? Context-extension tricks (RoPE scaling, sliding/chunked attention, state-space hybrids, memory tokens, recurrence over chunks).
+ - Residual / depth innovations, e.g. attention-based residual connections or "attention residuals" (e.g. the Kimi/Moonshot proposal), hyper-connections, layer-wise attention over previous layers.
+ - Dynamic tokenization: learned merging/splitting of tokens, byte-latent transformers (BLT), dynamic chunking (H-Net), MrT5, token merging; and gLM-specific tokenizers (k-mer, BPE, single-nucleotide).
+ - Mixture-of-experts (ANNEVO is described as MoE-like; is MoE really what drives its accuracy?), conditional computation, lineage-specific experts.
+ - Training: test-time training / adaptation to a new genome, self-training on unlabeled genomes, preference/RL-style objectives on whole gene models, multi-task with RNA-seq or protein evidence, distillation from stronger annotators.
+ - Structured prediction on top of LMs: CRF / semi-Markov / HMM layers, differentiable decoding, gene-level confidence calibration.
+
+C. Biological signals beyond single-strand sequence:
+ - Explicit double-strand / reverse-complement modelling (RC-equivariance as in Caduceus; joint two-strand decoding), and whether existing tools already handle it.
+ - Phylogenetic / comparative information: multi-genome alignments, conservation, protein homology, cross-species consistency (e.g. ClaMSA in Tiberius, comparative gene finders such as AUGUSTUS-CGP, TOGA), phylogeny-aware gLMs; what is realistic for a gLM annotator.
+
+D. Code repositories: for the main tools and transferable methods, find GitHub / GitLab / Hugging Face / Zenodo repos; give maintenance status (last commit, stars), whether they can be used as a baseline, and open issues that reveal unsolved problems.
+
+E. Cross-domain inspiration: structurally similar problems in other fields (speech segmentation and long-form ASR, document layout/long-document NER, protein domain / structure prediction, time-series segmentation, video temporal action segmentation, music transcription) and methods validated there that could be moved to gene annotation. For each: what maps to what, and what must change.
+
+F. Ranked recommendations: 2-3 concrete research projects. For each: the core hypothesis; why it has not been done (name the closest work); the minimal experiment with a falsifiable threshold; the strongest baseline (including non-ML baselines such as BRAKER3/AUGUSTUS with evidence); the ground-truth source; collision risk (name the groups likely doing it). Also list directions that are NOT worth doing and why (e.g. "just add MoE").
+
+Output requirements: Simplified Chinese; verifiable citations with links; mark preprints as preprints; every number must have a source; be direct and critical; do not ask clarifying questions.
