@@ -1,0 +1,32 @@
+{
+ "arabidopsis_thaliana": {
+  "n_train_primary": 13487,
+  "n_pos": 13325,
+  "long_all": 2,
+  "long_pos": 2,
+  "gt12288_pos": 23,
+  "gt8192_pos": 89,
+  "gt16384_pos": 6,
+  "long_pos_in_some_window": 0,
+  "pos_without_window": 5,
+  "pos_le24576_without_window": 3,
+  "pos_gt8192_in_window": 84,
+  "max_span": 25800,
+  "n_long_intron_proxy": null
+ },
+ "oryza_sativa": {
+  "n_train_primary": 3377,
+  "n_pos": 3284,
+  "long_all": 3,
+  "long_pos": 0,
+  "gt12288_pos": 59,
+  "gt8192_pos": 158,
+  "gt16384_pos": 22,
+  "long_pos_in_some_window": 0,
+  "pos_without_window": 16,
+  "pos_le24576_without_window": 16,
+  "pos_gt8192_in_window": 142,
+  "max_span": 23716,
+  "n_long_intron_proxy": null
+ }
+}
