@@ -1,0 +1,959 @@
+{
+ "protocol": "docs/review_20261016/39_gateC_kbest_coverage_protocol.md",
+ "n_rows": 32,
+ "missing": 3968,
+ "R": {
+  "1": 0.0,
+  "5": 3.7432098518422183,
+  "20": 24.43169502772748,
+  "64": 35.65740638849151
+ },
+ "gain": 35.65740638849151,
+ "gain_CI95": [
+  19.408317160359207,
+  55.42821492048561
+ ],
+ "R_CI95": {
+  "1": [
+   0.0,
+   0.0
+  ],
+  "5": [
+   0.0,
+   7.486419703684437
+  ],
+  "20": [
+   14.035309187249693,
+   34.885980532407615
+  ],
+  "64": [
+   19.408317160359207,
+   55.42821492048561
+  ]
+ },
+ "F_SJS": 66.9762305026468,
+ "F_SJS_CI95": [
+  30.567979903192207,
+  100.0
+ ],
+ "n_SJS": 6,
+ "n_SJS_recovered": 4,
+ "F_class": {
+  "complex_chain": 0.0,
+  "single_junction_shift": 66.9762305026468,
+  "single_exon_miss": 33.96617304312211,
+  "exon_missed": 0.0,
+  "absent_no_call": 0.0,
+  "merge": 0.0,
+  "endpoint_only": 100.0,
+  "other_isoform": 100.00000000000001,
+  "exon_extra": 100.0
+ },
+ "F_class_counts": {
+  "complex_chain": {
+   "n": 4,
+   "in_list64": 0
+  },
+  "single_exon_miss": {
+   "n": 10,
+   "in_list64": 3
+  },
+  "endpoint_only": {
+   "n": 1,
+   "in_list64": 1
+  },
+  "single_junction_shift": {
+   "n": 6,
+   "in_list64": 4
+  },
+  "other_isoform": {
+   "n": 1,
+   "in_list64": 1
+  },
+  "absent_no_call": {
+   "n": 5,
+   "in_list64": 0
+  },
+  "exon_extra": {
+   "n": 2,
+   "in_list64": 2
+  },
+  "merge": {
+   "n": 2,
+   "in_list64": 0
+  },
+  "exon_missed": {
+   "n": 1,
+   "in_list64": 0
+  }
+ },
+ "R_species": {
+  "acorus_gramineus": {
+   "1": 0.0,
+   "5": 0.0,
+   "20": 0.0,
+   "64": 0.0
+  },
+  "akebia_trifoliata": {
+   "1": 0.0,
+   "5": 0.0,
+   "20": 33.33333333333333,
+   "64": 33.33333333333333
+  },
+  "amborella_trichopoda": {
+   "1": 0.0,
+   "5": 50.0,
+   "20": 50.0,
+   "64": 50.0
+  },
+  "dryas_octopetala": {
+   "1": 0.0,
+   "5": 25.0,
+   "20": 50.0,
+   "64": 50.0
+  },
+  "eschscholzia_californica": {
+   "1": 0.0,
+   "5": 0.0,
+   "20": 33.333333333333336,
+   "64": 33.333333333333336
+  },
+  "hakea_prostrata": {
+   "1": 0.0,
+   "5": 0.0,
+   "20": 33.33333333333333,
+   "64": 33.33333333333333
+  },
+  "juncus_effusus": {
+   "1": 0.0,
+   "5": 0.0,
+   "20": 0.0,
+   "64": 33.333333333333336
+  },
+  "rhynchospora_breviuscula": {
+   "1": 0.0,
+   "5": 0.0,
+   "20": 0.0,
+   "64": 0.0
+  },
+  "themeda_triandra": {
+   "1": 0.0,
+   "5": 0.0,
+   "20": 0.0,
+   "64": 33.333333333333336
+  },
+  "zizania_latifolia": {
+   "1": 0.0,
+   "5": 0.0,
+   "20": 75.0,
+   "64": 75.0
+  }
+ },
+ "n_distinct": {
+  "1": {
+   "mean": 2.5625,
+   "median": 2.0
+  },
+  "5": {
+   "mean": 4.0625,
+   "median": 4.0
+  },
+  "20": {
+   "mean": 7.46875,
+   "median": 6.0
+  },
+  "64": {
+   "mean": 14.71875,
+   "median": 9.5
+  }
+ },
+ "post_frac": {
+  "mean": 0.029296875,
+  "median": 0.0,
+  "truth_in_list64_but_top1_miss": 11
+ },
+ "consistency": {
+  "M": {
+   "n": 32,
+   "window_top1_hit": 0.0,
+   "full_genome_hit": 0.0,
+   "agree": 100.0
+  }
+ },
+ "thresholds": {
+  "GO_gain": 8.0,
+  "DROP_gain": 4.0,
+  "GO_SJS": 40.0
+ },
+ "verdict": "INCOMPLETE",
+ "rows": [
+  {
+   "id": "c0001",
+   "species": "dryas_octopetala",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 2,
+   "span": 1419,
+   "top1_hit": 0,
+   "top1_cat": "complex_chain",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 6,
+    "5": 6,
+    "20": 6,
+    "64": 8
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c0063",
+   "species": "dryas_octopetala",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 1,
+   "span": 1776,
+   "top1_hit": 0,
+   "top1_cat": "single_exon_miss",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 1,
+    "5": 1,
+    "20": 1,
+    "64": 1
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c0125",
+   "species": "dryas_octopetala",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 2,
+   "span": 2832,
+   "top1_hit": 0,
+   "top1_cat": "endpoint_only",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 1,
+    "64": 1
+   },
+   "n_distinct": {
+    "1": 7,
+    "5": 8,
+    "20": 10,
+    "64": 13
+   },
+   "post_frac": 0.09375
+  },
+  {
+   "id": "c0187",
+   "species": "dryas_octopetala",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 4,
+   "span": 2100,
+   "top1_hit": 0,
+   "top1_cat": "single_junction_shift",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 1,
+    "20": 1,
+    "64": 1
+   },
+   "n_distinct": {
+    "1": 2,
+    "5": 5,
+    "20": 10,
+    "64": 23
+   },
+   "post_frac": 0.109375
+  },
+  {
+   "id": "c0449",
+   "species": "eschscholzia_californica",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 1,
+   "span": 1056,
+   "top1_hit": 0,
+   "top1_cat": "single_exon_miss",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c0511",
+   "species": "eschscholzia_californica",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 6,
+   "span": 2774,
+   "top1_hit": 0,
+   "top1_cat": "other_isoform",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 1,
+    "64": 1
+   },
+   "n_distinct": {
+    "1": 2,
+    "5": 3,
+    "20": 6,
+    "64": 13
+   },
+   "post_frac": 0.046875
+  },
+  {
+   "id": "c0573",
+   "species": "eschscholzia_californica",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 5,
+   "span": 2244,
+   "top1_hit": 0,
+   "top1_cat": "absent_no_call",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 2,
+    "5": 2,
+    "20": 2,
+    "64": 2
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c0835",
+   "species": "akebia_trifoliata",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 2,
+   "span": 1101,
+   "top1_hit": 0,
+   "top1_cat": "absent_no_call",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 4,
+    "5": 8,
+    "20": 17,
+    "64": 34
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c0897",
+   "species": "akebia_trifoliata",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 16,
+   "span": 5658,
+   "top1_hit": 0,
+   "top1_cat": "single_junction_shift",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 1,
+    "64": 1
+   },
+   "n_distinct": {
+    "1": 3,
+    "5": 8,
+    "20": 17,
+    "64": 28
+   },
+   "post_frac": 0.0625
+  },
+  {
+   "id": "c0959",
+   "species": "akebia_trifoliata",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 2,
+   "span": 1941,
+   "top1_hit": 0,
+   "top1_cat": "complex_chain",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 3,
+    "5": 7,
+    "20": 12,
+    "64": 24
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c1221",
+   "species": "hakea_prostrata",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 1,
+   "span": 597,
+   "top1_hit": 0,
+   "top1_cat": "single_exon_miss",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c1283",
+   "species": "hakea_prostrata",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 1,
+   "span": 354,
+   "top1_hit": 0,
+   "top1_cat": "single_exon_miss",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 1,
+    "64": 1
+   },
+   "n_distinct": {
+    "1": 5,
+    "5": 5,
+    "20": 6,
+    "64": 7
+   },
+   "post_frac": 0.25
+  },
+  {
+   "id": "c1345",
+   "species": "hakea_prostrata",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 1,
+   "span": 783,
+   "top1_hit": 0,
+   "top1_cat": "single_exon_miss",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c1607",
+   "species": "zizania_latifolia",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 1,
+   "span": 744,
+   "top1_hit": 0,
+   "top1_cat": "single_exon_miss",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 1,
+    "64": 1
+   },
+   "n_distinct": {
+    "1": 3,
+    "5": 3,
+    "20": 4,
+    "64": 5
+   },
+   "post_frac": 0.015625
+  },
+  {
+   "id": "c1669",
+   "species": "zizania_latifolia",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 3,
+   "span": 993,
+   "top1_hit": 0,
+   "top1_cat": "exon_extra",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 1,
+    "64": 1
+   },
+   "n_distinct": {
+    "1": 2,
+    "5": 4,
+    "20": 9,
+    "64": 13
+   },
+   "post_frac": 0.046875
+  },
+  {
+   "id": "c1731",
+   "species": "zizania_latifolia",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 3,
+   "span": 4187,
+   "top1_hit": 0,
+   "top1_cat": "single_junction_shift",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 1,
+    "64": 1
+   },
+   "n_distinct": {
+    "1": 6,
+    "5": 7,
+    "20": 10,
+    "64": 13
+   },
+   "post_frac": 0.03125
+  },
+  {
+   "id": "c1793",
+   "species": "zizania_latifolia",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 3,
+   "span": 855,
+   "top1_hit": 0,
+   "top1_cat": "absent_no_call",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 0,
+    "5": 0,
+    "20": 1,
+    "64": 1
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c2055",
+   "species": "themeda_triandra",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 1,
+   "span": 972,
+   "top1_hit": 0,
+   "top1_cat": "single_exon_miss",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 1
+   },
+   "n_distinct": {
+    "1": 2,
+    "5": 2,
+    "20": 2,
+    "64": 3
+   },
+   "post_frac": 0.015625
+  },
+  {
+   "id": "c2117",
+   "species": "themeda_triandra",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 1,
+   "span": 396,
+   "top1_hit": 0,
+   "top1_cat": "single_exon_miss",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 1,
+    "5": 1,
+    "20": 1,
+    "64": 1
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c2179",
+   "species": "themeda_triandra",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 1,
+   "span": 711,
+   "top1_hit": 0,
+   "top1_cat": "single_exon_miss",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 1,
+    "5": 1,
+    "20": 1,
+    "64": 2
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c2441",
+   "species": "juncus_effusus",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 4,
+   "span": 1088,
+   "top1_hit": 0,
+   "top1_cat": "exon_extra",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 1
+   },
+   "n_distinct": {
+    "1": 2,
+    "5": 4,
+    "20": 6,
+    "64": 11
+   },
+   "post_frac": 0.046875
+  },
+  {
+   "id": "c2503",
+   "species": "juncus_effusus",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 2,
+   "span": 1169,
+   "top1_hit": 0,
+   "top1_cat": "absent_no_call",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 2,
+    "5": 2,
+    "20": 2,
+    "64": 2
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c2565",
+   "species": "juncus_effusus",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 2,
+   "span": 475,
+   "top1_hit": 0,
+   "top1_cat": "absent_no_call",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 2,
+    "5": 2,
+    "20": 2,
+    "64": 2
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c2827",
+   "species": "rhynchospora_breviuscula",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 12,
+   "span": 6335,
+   "top1_hit": 0,
+   "top1_cat": "single_junction_shift",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 2,
+    "5": 5,
+    "20": 14,
+    "64": 32
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c2889",
+   "species": "rhynchospora_breviuscula",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 2,
+   "span": 4521,
+   "top1_hit": 0,
+   "top1_cat": "complex_chain",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 1,
+    "5": 2,
+    "20": 4,
+    "64": 7
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c2951",
+   "species": "rhynchospora_breviuscula",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 2,
+   "span": 1182,
+   "top1_hit": 0,
+   "top1_cat": "merge",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 3,
+    "5": 7,
+    "20": 22,
+    "64": 61
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c3213",
+   "species": "acorus_gramineus",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 7,
+   "span": 7686,
+   "top1_hit": 0,
+   "top1_cat": "complex_chain",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 5,
+    "5": 12,
+    "20": 23,
+    "64": 50
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c3275",
+   "species": "acorus_gramineus",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 3,
+   "span": 3315,
+   "top1_hit": 0,
+   "top1_cat": "single_junction_shift",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 3,
+    "5": 4,
+    "20": 7,
+    "64": 17
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c3337",
+   "species": "acorus_gramineus",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 1,
+   "span": 162,
+   "top1_hit": 0,
+   "top1_cat": "single_exon_miss",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 4,
+    "5": 4,
+    "20": 4,
+    "64": 4
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c3399",
+   "species": "acorus_gramineus",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 9,
+   "span": 5701,
+   "top1_hit": 0,
+   "top1_cat": "exon_missed",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 5,
+    "5": 7,
+    "20": 14,
+    "64": 26
+   },
+   "post_frac": 0.0
+  },
+  {
+   "id": "c3661",
+   "species": "amborella_trichopoda",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 7,
+   "span": 7204,
+   "top1_hit": 0,
+   "top1_cat": "single_junction_shift",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 1,
+    "20": 1,
+    "64": 1
+   },
+   "n_distinct": {
+    "1": 1,
+    "5": 5,
+    "20": 9,
+    "64": 20
+   },
+   "post_frac": 0.21875
+  },
+  {
+   "id": "c3723",
+   "species": "amborella_trichopoda",
+   "stratum": "M",
+   "full_genome_hit": 0,
+   "n_exons": 3,
+   "span": 3100,
+   "top1_hit": 0,
+   "top1_cat": "merge",
+   "K_avail": 64,
+   "oracle": {
+    "1": 0,
+    "5": 0,
+    "20": 0,
+    "64": 0
+   },
+   "n_distinct": {
+    "1": 2,
+    "5": 5,
+    "20": 17,
+    "64": 48
+   },
+   "post_frac": 0.0
+  }
+ ]
+}

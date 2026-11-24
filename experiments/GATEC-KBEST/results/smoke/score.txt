@@ -1,0 +1,6 @@
+rows 9 missing 3991
+oracle@K pooled R(K): {1: 67.63, 5: 77.73, 20: 77.73, 64: 83.29}
+gain 15.66 CI [11.108631254311575, 20.21263644848436]  F_SJS 100.0% CI [100.0, 100.0] (n=2)
+F_class (weighted %): {'absent_no_call': 0.0, 'complex_chain': 0.0, 'hit': 100.0, 'merge': 100.0, 'other_isoform': 0.0, 'single_junction_shift': 100.0}
+consistency: {'M': {'n': 6, 'window_top1_hit': 0.0, 'full_genome_hit': 0.0, 'agree': 100.0}, 'H': {'n': 3, 'window_top1_hit': 100.0, 'full_genome_hit': 100.0, 'agree': 100.0}}
+verdict: INCOMPLETE

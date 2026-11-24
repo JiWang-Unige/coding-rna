@@ -1,0 +1,6 @@
+rows 4000 missing 0
+oracle@K pooled R(K): {1: 56.43, 5: 61.91, 20: 65.71, 64: 68.25}
+gain 11.82 CI [10.742299126320098, 12.887107328689579]  F_SJS 59.2% CI [52.19586761160059, 66.40276010152095] (n=225)
+F_class (weighted %): {'absent_no_call': 9.3, 'complex_chain': 8.7, 'endpoint_only': 88.4, 'exon_extra': 25.2, 'exon_missed': 28.8, 'hit': 100.0, 'merge': 6.7, 'other_isoform': 38.2, 'single_exon_miss': 30.1, 'single_junction_shift': 59.2, 'split': 2.5}
+consistency: {'M': {'n': 2000, 'window_top1_hit': 7.049999999999999, 'full_genome_hit': 0.0, 'agree': 92.95}, 'H': {'n': 2000, 'window_top1_hit': 96.75, 'full_genome_hit': 100.0, 'agree': 96.75}}
+verdict: GO

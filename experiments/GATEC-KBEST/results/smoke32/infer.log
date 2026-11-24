@@ -1,0 +1,16 @@
+/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/experiments/M32-C1-PLANTCAD2/scripts/a1_common.py:29: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/experiments/M32-C1-PLANTCAD2/scripts/a1_common.py:29: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/experiments/M32-C1-PLANTCAD2/scripts/a1_common.py:29: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/experiments/M32-C1-PLANTCAD2/scripts/a1_common.py:29: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/experiments/M32-C1-PLANTCAD2/scripts/a1_common.py:29: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/experiments/M32-C1-PLANTCAD2/scripts/a1_common.py:29: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/experiments/M32-C1-PLANTCAD2/scripts/a1_common.py:29: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+{"event": "batch", "bi": 0, "n": 32, "Lmax": 47686, "kb": 1355.4, "encode_s": 67.14, "ffbs_s": 30.41, "t": 97.6, "peak_GB": 5.72}
+{"completed": true, "model": "/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/outputs/M34-NTV2-SCALEUP/pc2_T2/model_002304.pt", "step": 2304, "K": 64, "batch": 32, "ckpt": 512, "seed": 0, "windows": 32, "windows_run": 32, "kb_single_strand": 1355.4, "wall_seconds": 99.58114176429808, "encode_seconds": 67.14, "ffbs_seconds": 30.41, "viterbi_seconds": 6.013999999999998, "extract_seconds": 1.7040000000000002, "peak_gpu_alloc_GB": 5.716634750366211}

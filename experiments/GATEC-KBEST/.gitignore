@@ -1,0 +1,4 @@
+data/windows.fa
+data/windows.fa.gz
+results/**/res/
+results/cau_out.tgz

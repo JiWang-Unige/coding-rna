@@ -1,0 +1,140 @@
+/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/experiments/M32-C1-PLANTCAD2/scripts/a1_common.py:29: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/experiments/M32-C1-PLANTCAD2/scripts/a1_common.py:29: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/experiments/M32-C1-PLANTCAD2/scripts/a1_common.py:29: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/experiments/M32-C1-PLANTCAD2/scripts/a1_common.py:29: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/experiments/M32-C1-PLANTCAD2/scripts/a1_common.py:29: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/experiments/M32-C1-PLANTCAD2/scripts/a1_common.py:29: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/experiments/M32-C1-PLANTCAD2/scripts/a1_common.py:29: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(v, Path) and str(v).startswith(BAOBAB):
+{"event": "batch", "bi": 0, "n": 32, "Lmax": 49992, "kb": 1595.1, "encode_s": 71.11, "ffbs_s": 32.04, "t": 103.2, "peak_GB": 5.75}
+{"event": "batch", "bi": 1, "n": 32, "Lmax": 49680, "kb": 1583.2, "encode_s": 31.11, "ffbs_s": 31.85, "t": 167.2, "peak_GB": 5.75}
+{"event": "batch", "bi": 2, "n": 32, "Lmax": 49305, "kb": 1572.9, "encode_s": 31.16, "ffbs_s": 31.62, "t": 231.0, "peak_GB": 5.75}
+{"event": "batch", "bi": 3, "n": 32, "Lmax": 48897, "kb": 1560.1, "encode_s": 31.33, "ffbs_s": 31.41, "t": 294.8, "peak_GB": 5.75}
+{"event": "batch", "bi": 4, "n": 32, "Lmax": 48588, "kb": 1549.5, "encode_s": 31.2, "ffbs_s": 31.26, "t": 358.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 5, "n": 32, "Lmax": 48279, "kb": 1539.3, "encode_s": 31.21, "ffbs_s": 30.93, "t": 421.5, "peak_GB": 5.75}
+{"event": "batch", "bi": 6, "n": 32, "Lmax": 47953, "kb": 1530.2, "encode_s": 31.21, "ffbs_s": 30.76, "t": 484.5, "peak_GB": 5.75}
+{"event": "batch", "bi": 7, "n": 32, "Lmax": 47659, "kb": 1521.6, "encode_s": 31.2, "ffbs_s": 30.57, "t": 547.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 8, "n": 32, "Lmax": 47415, "kb": 1514.3, "encode_s": 31.26, "ffbs_s": 30.4, "t": 610.0, "peak_GB": 5.75}
+{"event": "batch", "bi": 9, "n": 32, "Lmax": 47226, "kb": 1507.6, "encode_s": 31.24, "ffbs_s": 30.29, "t": 672.6, "peak_GB": 5.75}
+{"event": "batch", "bi": 10, "n": 32, "Lmax": 47028, "kb": 1501.2, "encode_s": 31.29, "ffbs_s": 30.18, "t": 735.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 11, "n": 32, "Lmax": 46815, "kb": 1495.1, "encode_s": 31.29, "ffbs_s": 30.05, "t": 797.5, "peak_GB": 5.75}
+{"event": "batch", "bi": 12, "n": 32, "Lmax": 46606, "kb": 1488.0, "encode_s": 31.25, "ffbs_s": 29.86, "t": 859.6, "peak_GB": 5.75}
+{"event": "batch", "bi": 13, "n": 32, "Lmax": 46407, "kb": 1481.5, "encode_s": 31.25, "ffbs_s": 29.85, "t": 921.8, "peak_GB": 5.75}
+{"event": "batch", "bi": 14, "n": 32, "Lmax": 46169, "kb": 1473.2, "encode_s": 31.21, "ffbs_s": 29.61, "t": 983.6, "peak_GB": 5.75}
+{"event": "batch", "bi": 15, "n": 32, "Lmax": 45925, "kb": 1467.3, "encode_s": 31.2, "ffbs_s": 29.58, "t": 1045.5, "peak_GB": 5.75}
+{"event": "batch", "bi": 16, "n": 32, "Lmax": 45797, "kb": 1462.4, "encode_s": 31.22, "ffbs_s": 29.45, "t": 1107.2, "peak_GB": 5.75}
+{"event": "batch", "bi": 17, "n": 32, "Lmax": 45607, "kb": 1457.1, "encode_s": 31.23, "ffbs_s": 29.28, "t": 1168.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 18, "n": 32, "Lmax": 45457, "kb": 1452.5, "encode_s": 31.25, "ffbs_s": 29.18, "t": 1230.2, "peak_GB": 5.75}
+{"event": "batch", "bi": 19, "n": 32, "Lmax": 45327, "kb": 1448.5, "encode_s": 31.28, "ffbs_s": 29.14, "t": 1291.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 20, "n": 32, "Lmax": 45210, "kb": 1444.6, "encode_s": 31.29, "ffbs_s": 29.08, "t": 1353.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 21, "n": 32, "Lmax": 45064, "kb": 1440.1, "encode_s": 27.61, "ffbs_s": 28.95, "t": 1410.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 22, "n": 32, "Lmax": 44935, "kb": 1436.7, "encode_s": 27.34, "ffbs_s": 28.83, "t": 1467.9, "peak_GB": 5.75}
+{"event": "batch", "bi": 23, "n": 32, "Lmax": 44841, "kb": 1433.1, "encode_s": 27.33, "ffbs_s": 28.79, "t": 1525.0, "peak_GB": 5.75}
+{"event": "batch", "bi": 24, "n": 32, "Lmax": 44712, "kb": 1429.0, "encode_s": 27.33, "ffbs_s": 28.7, "t": 1582.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 25, "n": 32, "Lmax": 44575, "kb": 1425.1, "encode_s": 27.35, "ffbs_s": 28.55, "t": 1639.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 26, "n": 32, "Lmax": 44493, "kb": 1422.4, "encode_s": 27.35, "ffbs_s": 28.51, "t": 1696.0, "peak_GB": 5.75}
+{"event": "batch", "bi": 27, "n": 32, "Lmax": 44405, "kb": 1419.8, "encode_s": 27.36, "ffbs_s": 28.5, "t": 1752.9, "peak_GB": 5.75}
+{"event": "batch", "bi": 28, "n": 32, "Lmax": 44333, "kb": 1417.0, "encode_s": 27.37, "ffbs_s": 28.45, "t": 1809.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 29, "n": 32, "Lmax": 44238, "kb": 1414.2, "encode_s": 27.37, "ffbs_s": 28.34, "t": 1866.5, "peak_GB": 5.75}
+{"event": "batch", "bi": 30, "n": 32, "Lmax": 44152, "kb": 1411.9, "encode_s": 27.35, "ffbs_s": 28.31, "t": 1923.2, "peak_GB": 5.75}
+{"event": "batch", "bi": 31, "n": 32, "Lmax": 44085, "kb": 1409.4, "encode_s": 27.35, "ffbs_s": 28.3, "t": 1979.9, "peak_GB": 5.75}
+{"event": "batch", "bi": 32, "n": 32, "Lmax": 43993, "kb": 1406.5, "encode_s": 27.46, "ffbs_s": 28.25, "t": 2036.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 33, "n": 32, "Lmax": 43919, "kb": 1404.0, "encode_s": 27.38, "ffbs_s": 28.19, "t": 2093.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 34, "n": 32, "Lmax": 43841, "kb": 1401.9, "encode_s": 27.42, "ffbs_s": 28.12, "t": 2149.8, "peak_GB": 5.75}
+{"event": "batch", "bi": 35, "n": 32, "Lmax": 43776, "kb": 1399.0, "encode_s": 27.45, "ffbs_s": 28.11, "t": 2206.5, "peak_GB": 5.75}
+{"event": "batch", "bi": 36, "n": 32, "Lmax": 43671, "kb": 1396.6, "encode_s": 27.46, "ffbs_s": 28.07, "t": 2263.0, "peak_GB": 5.75}
+{"event": "batch", "bi": 37, "n": 32, "Lmax": 43616, "kb": 1394.6, "encode_s": 27.47, "ffbs_s": 28.02, "t": 2319.6, "peak_GB": 5.75}
+{"event": "batch", "bi": 38, "n": 32, "Lmax": 43552, "kb": 1392.5, "encode_s": 27.48, "ffbs_s": 27.98, "t": 2376.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 39, "n": 32, "Lmax": 43469, "kb": 1390.0, "encode_s": 27.48, "ffbs_s": 27.95, "t": 2432.5, "peak_GB": 5.75}
+{"event": "batch", "bi": 40, "n": 32, "Lmax": 43402, "kb": 1387.7, "encode_s": 27.5, "ffbs_s": 27.89, "t": 2489.0, "peak_GB": 5.75}
+{"event": "batch", "bi": 41, "n": 32, "Lmax": 43335, "kb": 1385.6, "encode_s": 27.5, "ffbs_s": 27.83, "t": 2545.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 42, "n": 32, "Lmax": 43263, "kb": 1383.5, "encode_s": 27.46, "ffbs_s": 27.86, "t": 2601.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 43, "n": 32, "Lmax": 43204, "kb": 1381.7, "encode_s": 27.43, "ffbs_s": 27.76, "t": 2657.9, "peak_GB": 5.75}
+{"event": "batch", "bi": 44, "n": 32, "Lmax": 43157, "kb": 1380.4, "encode_s": 27.43, "ffbs_s": 27.72, "t": 2714.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 45, "n": 32, "Lmax": 43118, "kb": 1378.9, "encode_s": 27.44, "ffbs_s": 27.74, "t": 2770.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 46, "n": 32, "Lmax": 43059, "kb": 1377.2, "encode_s": 27.41, "ffbs_s": 27.68, "t": 2826.5, "peak_GB": 5.75}
+{"event": "batch", "bi": 47, "n": 32, "Lmax": 43013, "kb": 1375.6, "encode_s": 27.4, "ffbs_s": 27.65, "t": 2882.6, "peak_GB": 5.75}
+{"event": "batch", "bi": 48, "n": 32, "Lmax": 42963, "kb": 1374.0, "encode_s": 27.4, "ffbs_s": 27.62, "t": 2938.6, "peak_GB": 5.75}
+{"event": "batch", "bi": 49, "n": 32, "Lmax": 42901, "kb": 1371.9, "encode_s": 27.39, "ffbs_s": 27.6, "t": 2994.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 50, "n": 32, "Lmax": 42841, "kb": 1370.1, "encode_s": 27.51, "ffbs_s": 27.59, "t": 3050.8, "peak_GB": 5.75}
+{"event": "batch", "bi": 51, "n": 32, "Lmax": 42784, "kb": 1368.4, "encode_s": 27.34, "ffbs_s": 27.51, "t": 3106.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 52, "n": 32, "Lmax": 42740, "kb": 1367.0, "encode_s": 27.35, "ffbs_s": 27.49, "t": 3162.6, "peak_GB": 5.75}
+{"event": "batch", "bi": 53, "n": 32, "Lmax": 42698, "kb": 1365.7, "encode_s": 27.35, "ffbs_s": 27.42, "t": 3218.4, "peak_GB": 5.75}
+{"event": "batch", "bi": 54, "n": 32, "Lmax": 42658, "kb": 1364.2, "encode_s": 27.36, "ffbs_s": 27.4, "t": 3274.2, "peak_GB": 5.75}
+{"event": "batch", "bi": 55, "n": 32, "Lmax": 42607, "kb": 1362.8, "encode_s": 27.35, "ffbs_s": 27.35, "t": 3329.9, "peak_GB": 5.75}
+{"event": "batch", "bi": 56, "n": 32, "Lmax": 42557, "kb": 1361.1, "encode_s": 27.37, "ffbs_s": 27.36, "t": 3385.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 57, "n": 32, "Lmax": 42514, "kb": 1359.8, "encode_s": 27.38, "ffbs_s": 27.31, "t": 3441.4, "peak_GB": 5.75}
+{"event": "batch", "bi": 58, "n": 32, "Lmax": 42467, "kb": 1358.2, "encode_s": 27.39, "ffbs_s": 27.22, "t": 3497.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 59, "n": 32, "Lmax": 42421, "kb": 1356.8, "encode_s": 27.35, "ffbs_s": 27.26, "t": 3552.8, "peak_GB": 5.75}
+{"event": "batch", "bi": 60, "n": 32, "Lmax": 42379, "kb": 1355.8, "encode_s": 27.35, "ffbs_s": 27.15, "t": 3608.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 61, "n": 32, "Lmax": 42355, "kb": 1354.7, "encode_s": 27.33, "ffbs_s": 27.14, "t": 3663.8, "peak_GB": 5.75}
+{"event": "batch", "bi": 62, "n": 32, "Lmax": 42313, "kb": 1353.4, "encode_s": 27.34, "ffbs_s": 27.15, "t": 3719.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 63, "n": 32, "Lmax": 42279, "kb": 1352.4, "encode_s": 27.33, "ffbs_s": 27.15, "t": 3774.9, "peak_GB": 5.75}
+{"event": "batch", "bi": 64, "n": 32, "Lmax": 42237, "kb": 1350.9, "encode_s": 27.36, "ffbs_s": 27.16, "t": 3830.4, "peak_GB": 5.75}
+{"event": "batch", "bi": 65, "n": 32, "Lmax": 42190, "kb": 1349.2, "encode_s": 27.32, "ffbs_s": 27.06, "t": 3885.8, "peak_GB": 5.75}
+{"event": "batch", "bi": 66, "n": 32, "Lmax": 42137, "kb": 1347.8, "encode_s": 27.33, "ffbs_s": 27.06, "t": 3941.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 67, "n": 32, "Lmax": 42094, "kb": 1346.4, "encode_s": 27.34, "ffbs_s": 27.03, "t": 3996.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 68, "n": 32, "Lmax": 42059, "kb": 1345.3, "encode_s": 27.35, "ffbs_s": 26.97, "t": 4052.0, "peak_GB": 5.75}
+{"event": "batch", "bi": 69, "n": 32, "Lmax": 42006, "kb": 1343.4, "encode_s": 27.37, "ffbs_s": 26.95, "t": 4107.4, "peak_GB": 5.75}
+{"event": "batch", "bi": 70, "n": 32, "Lmax": 41964, "kb": 1342.4, "encode_s": 27.35, "ffbs_s": 26.92, "t": 4162.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 71, "n": 32, "Lmax": 41935, "kb": 1341.3, "encode_s": 27.36, "ffbs_s": 26.92, "t": 4218.0, "peak_GB": 5.75}
+{"event": "batch", "bi": 72, "n": 32, "Lmax": 41893, "kb": 1339.8, "encode_s": 27.35, "ffbs_s": 26.89, "t": 4273.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 73, "n": 32, "Lmax": 41846, "kb": 1338.6, "encode_s": 27.34, "ffbs_s": 26.83, "t": 4328.5, "peak_GB": 5.75}
+{"event": "batch", "bi": 74, "n": 32, "Lmax": 41813, "kb": 1337.3, "encode_s": 27.33, "ffbs_s": 26.82, "t": 4383.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 75, "n": 32, "Lmax": 41775, "kb": 1336.4, "encode_s": 27.37, "ffbs_s": 26.85, "t": 4439.0, "peak_GB": 5.75}
+{"event": "batch", "bi": 76, "n": 32, "Lmax": 41750, "kb": 1335.2, "encode_s": 27.35, "ffbs_s": 26.83, "t": 4494.2, "peak_GB": 5.75}
+{"event": "batch", "bi": 77, "n": 32, "Lmax": 41698, "kb": 1333.6, "encode_s": 27.39, "ffbs_s": 26.75, "t": 4549.4, "peak_GB": 5.75}
+{"event": "batch", "bi": 78, "n": 32, "Lmax": 41655, "kb": 1332.4, "encode_s": 27.39, "ffbs_s": 26.79, "t": 4604.6, "peak_GB": 5.75}
+{"event": "batch", "bi": 79, "n": 32, "Lmax": 41617, "kb": 1331.3, "encode_s": 27.4, "ffbs_s": 26.71, "t": 4659.8, "peak_GB": 5.75}
+{"event": "batch", "bi": 80, "n": 32, "Lmax": 41587, "kb": 1330.1, "encode_s": 27.39, "ffbs_s": 26.68, "t": 4714.9, "peak_GB": 5.75}
+{"event": "batch", "bi": 81, "n": 32, "Lmax": 41546, "kb": 1329.0, "encode_s": 27.38, "ffbs_s": 26.66, "t": 4770.0, "peak_GB": 5.75}
+{"event": "batch", "bi": 82, "n": 32, "Lmax": 41516, "kb": 1327.9, "encode_s": 27.37, "ffbs_s": 26.64, "t": 4825.0, "peak_GB": 5.75}
+{"event": "batch", "bi": 83, "n": 32, "Lmax": 41471, "kb": 1326.4, "encode_s": 27.37, "ffbs_s": 26.63, "t": 4880.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 84, "n": 32, "Lmax": 41434, "kb": 1325.5, "encode_s": 27.37, "ffbs_s": 26.59, "t": 4935.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 85, "n": 32, "Lmax": 41409, "kb": 1324.6, "encode_s": 27.37, "ffbs_s": 26.61, "t": 4990.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 86, "n": 32, "Lmax": 41378, "kb": 1323.5, "encode_s": 27.37, "ffbs_s": 26.56, "t": 5045.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 87, "n": 32, "Lmax": 41336, "kb": 1322.3, "encode_s": 27.37, "ffbs_s": 26.58, "t": 5100.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 88, "n": 32, "Lmax": 41313, "kb": 1321.6, "encode_s": 27.37, "ffbs_s": 26.62, "t": 5155.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 89, "n": 32, "Lmax": 41288, "kb": 1320.5, "encode_s": 27.37, "ffbs_s": 26.51, "t": 5210.0, "peak_GB": 5.75}
+{"event": "batch", "bi": 90, "n": 32, "Lmax": 41242, "kb": 1319.3, "encode_s": 27.38, "ffbs_s": 26.5, "t": 5264.9, "peak_GB": 5.75}
+{"event": "batch", "bi": 91, "n": 32, "Lmax": 41211, "kb": 1318.2, "encode_s": 27.39, "ffbs_s": 26.51, "t": 5319.9, "peak_GB": 5.75}
+{"event": "batch", "bi": 92, "n": 32, "Lmax": 41176, "kb": 1317.2, "encode_s": 27.39, "ffbs_s": 26.54, "t": 5374.9, "peak_GB": 5.75}
+{"event": "batch", "bi": 93, "n": 32, "Lmax": 41149, "kb": 1316.3, "encode_s": 27.4, "ffbs_s": 26.53, "t": 5429.8, "peak_GB": 5.75}
+{"event": "batch", "bi": 94, "n": 32, "Lmax": 41121, "kb": 1315.3, "encode_s": 27.39, "ffbs_s": 26.51, "t": 5484.8, "peak_GB": 5.75}
+{"event": "batch", "bi": 95, "n": 32, "Lmax": 41082, "kb": 1314.1, "encode_s": 27.37, "ffbs_s": 26.39, "t": 5539.6, "peak_GB": 5.75}
+{"event": "batch", "bi": 96, "n": 32, "Lmax": 41050, "kb": 1313.2, "encode_s": 27.37, "ffbs_s": 26.36, "t": 5594.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 97, "n": 32, "Lmax": 41023, "kb": 1312.3, "encode_s": 27.38, "ffbs_s": 26.36, "t": 5649.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 98, "n": 32, "Lmax": 40993, "kb": 1311.3, "encode_s": 27.37, "ffbs_s": 26.36, "t": 5703.9, "peak_GB": 5.75}
+{"event": "batch", "bi": 99, "n": 32, "Lmax": 40969, "kb": 1310.7, "encode_s": 27.4, "ffbs_s": 26.35, "t": 5758.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 100, "n": 32, "Lmax": 40942, "kb": 1309.6, "encode_s": 27.39, "ffbs_s": 26.31, "t": 5813.4, "peak_GB": 5.75}
+{"event": "batch", "bi": 101, "n": 32, "Lmax": 40911, "kb": 1308.7, "encode_s": 27.42, "ffbs_s": 26.37, "t": 5868.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 102, "n": 32, "Lmax": 40879, "kb": 1307.7, "encode_s": 27.39, "ffbs_s": 26.32, "t": 5923.0, "peak_GB": 5.75}
+{"event": "batch", "bi": 103, "n": 32, "Lmax": 40845, "kb": 1306.7, "encode_s": 27.43, "ffbs_s": 26.35, "t": 5977.8, "peak_GB": 5.75}
+{"event": "batch", "bi": 104, "n": 32, "Lmax": 40819, "kb": 1305.8, "encode_s": 27.39, "ffbs_s": 26.21, "t": 6032.5, "peak_GB": 5.75}
+{"event": "batch", "bi": 105, "n": 32, "Lmax": 40789, "kb": 1305.0, "encode_s": 27.37, "ffbs_s": 26.25, "t": 6087.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 106, "n": 32, "Lmax": 40766, "kb": 1304.0, "encode_s": 27.38, "ffbs_s": 26.18, "t": 6141.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 107, "n": 32, "Lmax": 40736, "kb": 1303.1, "encode_s": 27.41, "ffbs_s": 26.21, "t": 6196.4, "peak_GB": 5.75}
+{"event": "batch", "bi": 108, "n": 32, "Lmax": 40709, "kb": 1302.2, "encode_s": 27.42, "ffbs_s": 26.2, "t": 6251.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 109, "n": 32, "Lmax": 40678, "kb": 1301.2, "encode_s": 27.42, "ffbs_s": 26.14, "t": 6305.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 110, "n": 32, "Lmax": 40651, "kb": 1300.3, "encode_s": 27.47, "ffbs_s": 26.1, "t": 6360.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 111, "n": 32, "Lmax": 40614, "kb": 1299.2, "encode_s": 27.42, "ffbs_s": 26.05, "t": 6414.8, "peak_GB": 5.75}
+{"event": "batch", "bi": 112, "n": 32, "Lmax": 40586, "kb": 1298.4, "encode_s": 27.41, "ffbs_s": 26.06, "t": 6469.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 113, "n": 32, "Lmax": 40562, "kb": 1297.6, "encode_s": 27.39, "ffbs_s": 26.0, "t": 6523.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 114, "n": 32, "Lmax": 40537, "kb": 1296.8, "encode_s": 27.38, "ffbs_s": 26.14, "t": 6578.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 115, "n": 32, "Lmax": 40513, "kb": 1296.0, "encode_s": 27.4, "ffbs_s": 26.07, "t": 6632.8, "peak_GB": 5.75}
+{"event": "batch", "bi": 116, "n": 32, "Lmax": 40486, "kb": 1295.2, "encode_s": 27.39, "ffbs_s": 26.02, "t": 6687.3, "peak_GB": 5.75}
+{"event": "batch", "bi": 117, "n": 32, "Lmax": 40465, "kb": 1294.4, "encode_s": 27.4, "ffbs_s": 25.99, "t": 6741.7, "peak_GB": 5.75}
+{"event": "batch", "bi": 118, "n": 32, "Lmax": 40435, "kb": 1293.5, "encode_s": 27.44, "ffbs_s": 26.0, "t": 6796.2, "peak_GB": 5.75}
+{"event": "batch", "bi": 119, "n": 32, "Lmax": 40410, "kb": 1292.7, "encode_s": 27.43, "ffbs_s": 25.94, "t": 6850.6, "peak_GB": 5.75}
+{"event": "batch", "bi": 120, "n": 32, "Lmax": 40378, "kb": 1291.6, "encode_s": 27.42, "ffbs_s": 25.93, "t": 6905.0, "peak_GB": 5.75}
+{"event": "batch", "bi": 121, "n": 32, "Lmax": 40348, "kb": 1290.8, "encode_s": 27.41, "ffbs_s": 25.95, "t": 6959.4, "peak_GB": 5.75}
+{"event": "batch", "bi": 122, "n": 32, "Lmax": 40321, "kb": 1289.7, "encode_s": 27.42, "ffbs_s": 25.94, "t": 7013.8, "peak_GB": 5.75}
+{"event": "batch", "bi": 123, "n": 32, "Lmax": 40285, "kb": 1288.2, "encode_s": 27.42, "ffbs_s": 25.9, "t": 7068.1, "peak_GB": 5.75}
+{"event": "batch", "bi": 124, "n": 32, "Lmax": 40231, "kb": 1261.4, "encode_s": 29.29, "ffbs_s": 25.86, "t": 7124.3, "peak_GB": 5.75}
+{"completed": true, "model": "/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/outputs/M34-NTV2-SCALEUP/pc2_T2/model_002304.pt", "step": 2304, "K": 64, "batch": 32, "ckpt": 512, "seed": 0, "windows": 4000, "windows_run": 4000, "kb_single_strand": 171626.30000000005, "wall_seconds": 7126.176096307114, "encode_seconds": 3546.3399999999974, "ffbs_seconds": 3448.68, "viterbi_seconds": 762.7969999999966, "extract_seconds": 216.5450000000026, "peak_gpu_alloc_GB": 5.748025894165039}

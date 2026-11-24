@@ -1,0 +1,6 @@
+rows 32 missing 3968
+oracle@K pooled R(K): {1: 0.0, 5: 3.74, 20: 24.43, 64: 35.66}
+gain 35.66 CI [19.408317160359207, 55.42821492048561]  F_SJS 67.0% CI [30.567979903192207, 100.0] (n=6)
+F_class (weighted %): {'absent_no_call': 0.0, 'complex_chain': 0.0, 'endpoint_only': 100.0, 'exon_extra': 100.0, 'exon_missed': 0.0, 'merge': 0.0, 'other_isoform': 100.0, 'single_exon_miss': 34.0, 'single_junction_shift': 67.0}
+consistency: {'M': {'n': 32, 'window_top1_hit': 0.0, 'full_genome_hit': 0.0, 'agree': 100.0}}
+verdict: INCOMPLETE

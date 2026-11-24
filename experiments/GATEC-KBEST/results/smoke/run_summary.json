@@ -1,0 +1,31 @@
+{
+ "completed": true,
+ "model": "/work/home/hhbgroup02/.cache/fontconfig-x2/g12/home/coding-rna-reorg/outputs/M34-NTV2-SCALEUP/pc2_T2/model_002304.pt",
+ "step": 2304,
+ "K": 64,
+ "batch": 9,
+ "ckpt": 512,
+ "seed": 0,
+ "windows": 9,
+ "windows_run": 9,
+ "kb_single_strand": 383.2,
+ "wall_seconds": 65.34211241593584,
+ "encode_seconds": 46.92,
+ "ffbs_seconds": 17.16,
+ "viterbi_seconds": 1.642,
+ "extract_seconds": 0.473,
+ "peak_gpu_alloc_GB": 2.037217140197754,
+ "batches": [
+  {
+   "event": "batch",
+   "bi": 0,
+   "n": 9,
+   "Lmax": 46491,
+   "kb": 383.2,
+   "encode_s": 46.92,
+   "ffbs_s": 17.16,
+   "t": 64.1,
+   "peak_GB": 2.04
+  }
+ ]
+}
