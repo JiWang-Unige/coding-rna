@@ -1,0 +1,11 @@
+proteins 105340 residues 52079329
+`torch_dtype` is deprecated! Use `dtype` instead!
+local s5 20000/156979 370s
+local s5 40000/156979 741s
+local s5 60000/156979 1115s
+local s5 80000/156979 1487s
+local s5 100000/156979 1856s
+local s5 120000/156979 2229s
+local s5 140000/156979 2601s
+local s5 156979/156979 2917s
+MODE local:5 done 2923s

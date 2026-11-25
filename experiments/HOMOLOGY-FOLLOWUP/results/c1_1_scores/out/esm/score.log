@@ -1,0 +1,9 @@
+proteins 105340 residues 52079329
+`torch_dtype` is deprecated! Use `dtype` instead!
+esm 20000/105340 1245s
+esm 40000/105340 2505s
+esm 60000/105340 3772s
+esm 80000/105340 5026s
+esm 100000/105340 6284s
+esm 105340/105340 6624s
+MODE esm done 6654s

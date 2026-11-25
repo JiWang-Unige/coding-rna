@@ -4,3 +4,5 @@ results/g03/psauron/
 results/c1_1_smoke/enum/*.gz
 results/c1_1_smoke/enum/*.tsv
 results/homology/d0_labels_full.tsv
+results/c1_1_scores/out.tgz
+results/c1_1_scores/out/*/*.tsv
