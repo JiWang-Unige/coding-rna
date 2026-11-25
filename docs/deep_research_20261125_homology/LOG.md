@@ -39,3 +39,4 @@
 - 第 3 轮新事实核实：ReRanker/Evigan（BMC Bioinformatics 2008，10.1186/1471-2105-9-433）、NetStart 2.0（BMC Bioinformatics 2025，10.1186/s12859-025-06220-2）、《The promise of AlphaFold for gene structure annotation》（NAR 2026，10.1093/nar/gkag369）、PSAURON（预印本 10.1101/2024.05.15.594385）、Salazar 2020 MLM scoring、Effland & Collins 2021 均已核实。Gemini 引的第三方评测 bioRxiv 2025.12.22.695963 未核实。仓库状态见 `REPOS.md` 与 `notes/_repo_check_20261125.tsv`（facebookresearch/esm 已归档）。
 - **跳过第 4、5 轮**：揭底已在第 2 轮完成；第 3 轮两家对前三项、淘汰项和 4 个分歧的裁决一致（只有 C1/C3 先后不同），没有需要再互评的新事实。
 - 收束：`SYNTHESIS_homology_20261125.md`、`REPOS.md`。
+- 用户决定（12:1x）：接受、批准批次 1、批次 2 与 C6 用 CAU、门槛与 ChatGPT 商议后定稿、C8 作评测框架（记入 SYNTHESIS §9）。第 4 轮门槛定稿提示已发 ChatGPT（同一对话，普通模式）：`discussion/PROMPT_round4_thresholds_EN.txt`。
