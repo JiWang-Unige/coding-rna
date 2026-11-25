@@ -1,0 +1,116 @@
+{
+ "lib": "full",
+ "rule": {
+  "high": "pident>=70.0, qcov>=0.8, tcov>=0.8, E<=1e-05",
+  "none": "no hit with E<=1e-05, qcov>=0.5, tcov>=0.5"
+ },
+ "summary": {
+  "dryas_octopetala": {
+   "n": 21467,
+   "high": 5797,
+   "mid": 14380,
+   "none": 1290,
+   "frac_high": 0.27,
+   "frac_mid": 0.6699,
+   "frac_none": 0.0601,
+   "none_with_weak_hit": 881
+  },
+  "eschscholzia_californica": {
+   "n": 26580,
+   "high": 5964,
+   "mid": 18328,
+   "none": 2288,
+   "frac_high": 0.2244,
+   "frac_mid": 0.6895,
+   "frac_none": 0.0861,
+   "none_with_weak_hit": 1418
+  },
+  "akebia_trifoliata": {
+   "n": 23926,
+   "high": 5821,
+   "mid": 15964,
+   "none": 2141,
+   "frac_high": 0.2433,
+   "frac_mid": 0.6672,
+   "frac_none": 0.0895,
+   "none_with_weak_hit": 1702
+  },
+  "hakea_prostrata": {
+   "n": 23486,
+   "high": 5598,
+   "mid": 16765,
+   "none": 1123,
+   "frac_high": 0.2384,
+   "frac_mid": 0.7138,
+   "frac_none": 0.0478,
+   "none_with_weak_hit": 834
+  },
+  "zizania_latifolia": {
+   "n": 35671,
+   "high": 23088,
+   "mid": 7069,
+   "none": 5514,
+   "frac_high": 0.6472,
+   "frac_mid": 0.1982,
+   "frac_none": 0.1546,
+   "none_with_weak_hit": 3119
+  },
+  "themeda_triandra": {
+   "n": 40992,
+   "high": 10472,
+   "mid": 11794,
+   "none": 18726,
+   "frac_high": 0.2555,
+   "frac_mid": 0.2877,
+   "frac_none": 0.4568,
+   "none_with_weak_hit": 3850
+  },
+  "juncus_effusus": {
+   "n": 17779,
+   "high": 3991,
+   "mid": 13367,
+   "none": 421,
+   "frac_high": 0.2245,
+   "frac_mid": 0.7518,
+   "frac_none": 0.0237,
+   "none_with_weak_hit": 356
+  },
+  "rhynchospora_breviuscula": {
+   "n": 19976,
+   "high": 4496,
+   "mid": 14906,
+   "none": 574,
+   "frac_high": 0.2251,
+   "frac_mid": 0.7462,
+   "frac_none": 0.0287,
+   "none_with_weak_hit": 448
+  },
+  "acorus_gramineus": {
+   "n": 21365,
+   "high": 3734,
+   "mid": 13257,
+   "none": 4374,
+   "frac_high": 0.1748,
+   "frac_mid": 0.6205,
+   "frac_none": 0.2047,
+   "none_with_weak_hit": 2222
+  },
+  "amborella_trichopoda": {
+   "n": 16467,
+   "high": 3278,
+   "mid": 11951,
+   "none": 1238,
+   "frac_high": 0.1991,
+   "frac_mid": 0.7258,
+   "frac_none": 0.0752,
+   "none_with_weak_hit": 888
+  },
+  "ALL": {
+   "n": 247709,
+   "high": 72239,
+   "mid": 137781,
+   "none": 37689,
+   "none_with_weak_hit": 15718
+  }
+ }
+}

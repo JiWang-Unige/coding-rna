@@ -1,0 +1,245 @@
+{
+ "n_rbh_pairs": 32480,
+ "n_pairs_with_intron": 26642,
+ "pooled": {
+  "tol0": {
+   "event": 94.53,
+   "chain": 64.14
+  },
+  "tol2": {
+   "event": 95.96,
+   "chain": 68.62
+  },
+  "n_pairs": 26642,
+  "n_target_introns_in_region": 157271,
+  "frac_target_introns_outside_region": 0.0185,
+  "mean_pident": 75.8
+ },
+ "by_src": {
+  "arabidopsis_thaliana": {
+   "tol0": {
+    "event": 91.77,
+    "chain": 53.17
+   },
+   "tol2": {
+    "event": 93.85,
+    "chain": 59.32
+   },
+   "n_pairs": 10196,
+   "n_target_introns_in_region": 63906,
+   "frac_target_introns_outside_region": 0.0163,
+   "mean_pident": 65.4
+  },
+  "oryza_sativa": {
+   "tol0": {
+    "event": 96.42,
+    "chain": 70.95
+   },
+   "tol2": {
+    "event": 97.41,
+    "chain": 74.38
+   },
+   "n_pairs": 16446,
+   "n_target_introns_in_region": 93365,
+   "frac_target_introns_outside_region": 0.02,
+   "mean_pident": 82.3
+  }
+ },
+ "by_panel": {
+  "dryas_octopetala": {
+   "tol0": {
+    "event": 92.07,
+    "chain": 52.25
+   },
+   "tol2": {
+    "event": 94.19,
+    "chain": 58.96
+   },
+   "n_pairs": 7665,
+   "n_target_introns_in_region": 51166,
+   "frac_target_introns_outside_region": 0.0146,
+   "mean_pident": 65.1
+  },
+  "eschscholzia_californica": {
+   "tol0": {
+    "event": 89.8,
+    "chain": 55.49
+   },
+   "tol2": {
+    "event": 91.47,
+    "chain": 58.54
+   },
+   "n_pairs": 656,
+   "n_target_introns_in_region": 2991,
+   "frac_target_introns_outside_region": 0.0267,
+   "mean_pident": 67.3
+  },
+  "akebia_trifoliata": {
+   "tol0": {
+    "event": 90.86,
+    "chain": 54.83
+   },
+   "tol2": {
+    "event": 92.72,
+    "chain": 59.9
+   },
+   "n_pairs": 1202,
+   "n_target_introns_in_region": 6595,
+   "frac_target_introns_outside_region": 0.023,
+   "mean_pident": 64.7
+  },
+  "hakea_prostrata": {
+   "tol0": {
+    "event": 90.77,
+    "chain": 56.89
+   },
+   "tol2": {
+    "event": 92.99,
+    "chain": 60.94
+   },
+   "n_pairs": 617,
+   "n_target_introns_in_region": 2881,
+   "frac_target_introns_outside_region": 0.029,
+   "mean_pident": 66.6
+  },
+  "zizania_latifolia": {
+   "tol0": {
+    "event": 97.12,
+    "chain": 74.64
+   },
+   "tol2": {
+    "event": 97.95,
+    "chain": 78.1
+   },
+   "n_pairs": 13903,
+   "n_target_introns_in_region": 82437,
+   "frac_target_introns_outside_region": 0.0166,
+   "mean_pident": 84.7
+  },
+  "themeda_triandra": {
+   "tol0": {
+    "event": 93.28,
+    "chain": 55.44
+   },
+   "tol2": {
+    "event": 95.33,
+    "chain": 59.0
+   },
+   "n_pairs": 2051,
+   "n_target_introns_in_region": 9023,
+   "frac_target_introns_outside_region": 0.0386,
+   "mean_pident": 71.3
+  },
+  "juncus_effusus": {
+   "tol0": {
+    "event": 82.35,
+    "chain": 35.21
+   },
+   "tol2": {
+    "event": 86.33,
+    "chain": 39.44
+   },
+   "n_pairs": 142,
+   "n_target_introns_in_region": 629,
+   "frac_target_introns_outside_region": 0.0484,
+   "mean_pident": 61.6
+  },
+  "rhynchospora_breviuscula": {
+   "tol0": {
+    "event": 81.31,
+    "chain": 32.42
+   },
+   "tol2": {
+    "event": 83.39,
+    "chain": 34.25
+   },
+   "n_pairs": 219,
+   "n_target_introns_in_region": 867,
+   "frac_target_introns_outside_region": 0.0627,
+   "mean_pident": 63.8
+  },
+  "acorus_gramineus": {
+   "tol0": {
+    "event": 83.78,
+    "chain": 38.39
+   },
+   "tol2": {
+    "event": 85.5,
+    "chain": 41.07
+   },
+   "n_pairs": 112,
+   "n_target_introns_in_region": 407,
+   "frac_target_introns_outside_region": 0.0874,
+   "mean_pident": 60.9
+  },
+  "amborella_trichopoda": {
+   "tol0": {
+    "event": 81.09,
+    "chain": 42.67
+   },
+   "tol2": {
+    "event": 85.09,
+    "chain": 49.33
+   },
+   "n_pairs": 75,
+   "n_target_introns_in_region": 275,
+   "frac_target_introns_outside_region": 0.0283,
+   "mean_pident": 66.2
+  }
+ },
+ "by_identity": {
+  "ge60": {
+   "tol0": {
+    "event": 96.03,
+    "chain": 69.59
+   },
+   "tol2": {
+    "event": 97.07,
+    "chain": 73.57
+   },
+   "n_pairs": 22257,
+   "n_target_introns_in_region": 138230,
+   "frac_target_introns_outside_region": 0.0138,
+   "mean_pident": 81.1
+  },
+  "40_60": {
+   "tol0": {
+    "event": 85.95,
+    "chain": 40.13
+   },
+   "tol2": {
+    "event": 89.81,
+    "chain": 47.37
+   },
+   "n_pairs": 3730,
+   "n_target_introns_in_region": 17039,
+   "frac_target_introns_outside_region": 0.0415,
+   "mean_pident": 51.9
+  },
+  "lt40": {
+   "tol0": {
+    "event": 63.99,
+    "chain": 15.73
+   },
+   "tol2": {
+    "event": 71.88,
+    "chain": 21.22
+   },
+   "n_pairs": 655,
+   "n_target_introns_in_region": 2002,
+   "frac_target_introns_outside_region": 0.1311,
+   "mean_pident": 34.4
+  }
+ },
+ "bootstrap_ci95_tol0": {
+  "event": [
+   94.37,
+   94.69
+  ],
+  "chain": [
+   63.58,
+   64.72
+  ]
+ },
+ "verdict": "阳性"
+}

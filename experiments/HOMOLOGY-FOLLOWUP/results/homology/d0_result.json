@@ -1,0 +1,921 @@
+{
+ "draws": 2000,
+ "seed": 20261125,
+ "ci": "95% 百分位",
+ "species": {
+  "dryas_octopetala": {
+   "check": {
+    "n_ref": 21467,
+    "tp_t2": 15051,
+    "tp_an": 16084,
+    "n_pred_t2": 21867,
+    "n_pred_an": 22911,
+    "f1_t2": 69.47,
+    "f1_an": 72.49
+   },
+   "n_high": 5797,
+   "n_mid": 14380,
+   "n_none": 1290,
+   "n_blocks": 234,
+   "raw": {
+    "high": {
+     "n": 5797,
+     "recall_t2": 83.82,
+     "recall_an": 87.87
+    },
+    "mid": {
+     "n": 14380,
+     "recall_t2": 68.39,
+     "recall_an": 73.5
+    },
+    "none": {
+     "n": 1290,
+     "recall_t2": 27.67,
+     "recall_an": 32.64
+    }
+   },
+   "strata_used": 31,
+   "frac_high_in_used_strata": 0.997,
+   "frac_none_in_used_strata": 0.999,
+   "balance": {
+    "log_cds": {
+     "smd_raw": 0.536,
+     "smd_matched": -0.096
+    },
+    "log_exon": {
+     "smd_raw": 0.775,
+     "smd_matched": 0.033
+    },
+    "log_span": {
+     "smd_raw": 0.7,
+     "smd_matched": -0.031
+    },
+    "gc": {
+     "smd_raw": -0.145,
+     "smd_matched": 0.37
+    },
+    "repeat": {
+     "smd_raw": -0.487,
+     "smd_matched": -0.672
+    },
+    "log1p_intron": {
+     "smd_raw": 0.352,
+     "smd_matched": 0.082
+    },
+    "single_exon": {
+     "smd_raw": -0.368,
+     "smd_matched": 0.0
+    },
+    "partial": {
+     "smd_raw": 0.0,
+     "smd_matched": 0.0
+    }
+   },
+   "G_cem": {
+    "T2": 59.86,
+    "ANNEVO": 57.16,
+    "d": 2.7
+   },
+   "G_lpm": {
+    "T2": 60.31,
+    "ANNEVO": 55.79,
+    "d": 4.52
+   },
+   "G_raw": {
+    "T2": 56.15,
+    "ANNEVO": 55.23
+   }
+  },
+  "eschscholzia_californica": {
+   "check": {
+    "n_ref": 26580,
+    "tp_t2": 17838,
+    "tp_an": 19411,
+    "n_pred_t2": 25928,
+    "n_pred_an": 27876,
+    "f1_t2": 67.94,
+    "f1_an": 71.29
+   },
+   "n_high": 5964,
+   "n_mid": 18328,
+   "n_none": 2288,
+   "n_blocks": 382,
+   "raw": {
+    "high": {
+     "n": 5964,
+     "recall_t2": 84.71,
+     "recall_an": 90.36
+    },
+    "mid": {
+     "n": 18328,
+     "recall_t2": 66.61,
+     "recall_an": 72.59
+    },
+    "none": {
+     "n": 2288,
+     "recall_t2": 25.22,
+     "recall_an": 31.38
+    }
+   },
+   "strata_used": 35,
+   "frac_high_in_used_strata": 0.998,
+   "frac_none_in_used_strata": 1.0,
+   "balance": {
+    "log_cds": {
+     "smd_raw": 0.336,
+     "smd_matched": -0.143
+    },
+    "log_exon": {
+     "smd_raw": 0.919,
+     "smd_matched": 0.023
+    },
+    "log_span": {
+     "smd_raw": 0.767,
+     "smd_matched": -0.028
+    },
+    "gc": {
+     "smd_raw": -0.234,
+     "smd_matched": 0.227
+    },
+    "repeat": {
+     "smd_raw": -0.709,
+     "smd_matched": -0.777
+    },
+    "log1p_intron": {
+     "smd_raw": 0.56,
+     "smd_matched": 0.066
+    },
+    "single_exon": {
+     "smd_raw": -0.589,
+     "smd_matched": 0.0
+    },
+    "partial": {
+     "smd_raw": 0.0,
+     "smd_matched": 0.0
+    }
+   },
+   "G_cem": {
+    "T2": 64.23,
+    "ANNEVO": 61.52,
+    "d": 2.71
+   },
+   "G_lpm": {
+    "T2": 61.77,
+    "ANNEVO": 58.56,
+    "d": 3.21
+   },
+   "G_raw": {
+    "T2": 59.49,
+    "ANNEVO": 58.98
+   }
+  },
+  "akebia_trifoliata": {
+   "check": {
+    "n_ref": 23926,
+    "tp_t2": 13244,
+    "tp_an": 16642,
+    "n_pred_t2": 25593,
+    "n_pred_an": 25337,
+    "f1_t2": 53.49,
+    "f1_an": 67.56
+   },
+   "n_high": 5821,
+   "n_mid": 15964,
+   "n_none": 2141,
+   "n_blocks": 612,
+   "raw": {
+    "high": {
+     "n": 5821,
+     "recall_t2": 64.59,
+     "recall_an": 84.21
+    },
+    "mid": {
+     "n": 15964,
+     "recall_t2": 57.69,
+     "recall_an": 70.73
+    },
+    "none": {
+     "n": 2141,
+     "recall_t2": 12.8,
+     "recall_an": 20.97
+    }
+   },
+   "strata_used": 35,
+   "frac_high_in_used_strata": 0.999,
+   "frac_none_in_used_strata": 1.0,
+   "balance": {
+    "log_cds": {
+     "smd_raw": 0.782,
+     "smd_matched": -0.065
+    },
+    "log_exon": {
+     "smd_raw": 0.759,
+     "smd_matched": -0.02
+    },
+    "log_span": {
+     "smd_raw": 0.893,
+     "smd_matched": 0.025
+    },
+    "gc": {
+     "smd_raw": -0.086,
+     "smd_matched": 0.252
+    },
+    "repeat": {
+     "smd_raw": 0.137,
+     "smd_matched": 0.016
+    },
+    "log1p_intron": {
+     "smd_raw": 0.277,
+     "smd_matched": 0.087
+    },
+    "single_exon": {
+     "smd_raw": -0.205,
+     "smd_matched": 0.0
+    },
+    "partial": {
+     "smd_raw": 0.0,
+     "smd_matched": 0.0
+    }
+   },
+   "G_cem": {
+    "T2": 65.19,
+    "ANNEVO": 68.48,
+    "d": -3.29
+   },
+   "G_lpm": {
+    "T2": 65.05,
+    "ANNEVO": 67.01,
+    "d": -1.96
+   },
+   "G_raw": {
+    "T2": 51.79,
+    "ANNEVO": 63.24
+   }
+  },
+  "hakea_prostrata": {
+   "check": {
+    "n_ref": 23486,
+    "tp_t2": 12978,
+    "tp_an": 16682,
+    "n_pred_t2": 29457,
+    "n_pred_an": 27164,
+    "f1_t2": 49.03,
+    "f1_an": 65.87
+   },
+   "n_high": 5598,
+   "n_mid": 16765,
+   "n_none": 1123,
+   "n_blocks": 669,
+   "raw": {
+    "high": {
+     "n": 5598,
+     "recall_t2": 60.97,
+     "recall_an": 83.21
+    },
+    "mid": {
+     "n": 16765,
+     "recall_t2": 55.45,
+     "recall_an": 69.45
+    },
+    "none": {
+     "n": 1123,
+     "recall_t2": 23.95,
+     "recall_an": 33.84
+    }
+   },
+   "strata_used": 34,
+   "frac_high_in_used_strata": 0.999,
+   "frac_none_in_used_strata": 1.0,
+   "balance": {
+    "log_cds": {
+     "smd_raw": 0.485,
+     "smd_matched": -0.14
+    },
+    "log_exon": {
+     "smd_raw": 0.894,
+     "smd_matched": 0.047
+    },
+    "log_span": {
+     "smd_raw": 0.802,
+     "smd_matched": -0.029
+    },
+    "gc": {
+     "smd_raw": -0.277,
+     "smd_matched": 0.4
+    },
+    "repeat": {
+     "smd_raw": -0.263,
+     "smd_matched": -0.574
+    },
+    "log1p_intron": {
+     "smd_raw": 0.525,
+     "smd_matched": 0.041
+    },
+    "single_exon": {
+     "smd_raw": -0.536,
+     "smd_matched": 0.0
+    },
+    "partial": {
+     "smd_raw": 0.021,
+     "smd_matched": 0.009
+    }
+   },
+   "G_cem": {
+    "T2": 51.27,
+    "ANNEVO": 54.3,
+    "d": -3.03
+   },
+   "G_lpm": {
+    "T2": 51.3,
+    "ANNEVO": 51.63,
+    "d": -0.33
+   },
+   "G_raw": {
+    "T2": 37.02,
+    "ANNEVO": 49.37
+   }
+  },
+  "zizania_latifolia": {
+   "check": {
+    "n_ref": 35671,
+    "tp_t2": 18767,
+    "tp_an": 20792,
+    "n_pred_t2": 30626,
+    "n_pred_an": 32709,
+    "f1_t2": 56.61,
+    "f1_an": 60.81
+   },
+   "n_high": 23088,
+   "n_mid": 7069,
+   "n_none": 5514,
+   "n_blocks": 545,
+   "raw": {
+    "high": {
+     "n": 23088,
+     "recall_t2": 72.9,
+     "recall_an": 78.76
+    },
+    "mid": {
+     "n": 7069,
+     "recall_t2": 25.6,
+     "recall_an": 32.41
+    },
+    "none": {
+     "n": 5514,
+     "recall_t2": 2.3,
+     "recall_an": 5.73
+    }
+   },
+   "strata_used": 31,
+   "frac_high_in_used_strata": 0.997,
+   "frac_none_in_used_strata": 1.0,
+   "balance": {
+    "log_cds": {
+     "smd_raw": 1.44,
+     "smd_matched": 0.203
+    },
+    "log_exon": {
+     "smd_raw": 0.809,
+     "smd_matched": 0.049
+    },
+    "log_span": {
+     "smd_raw": 1.098,
+     "smd_matched": 0.064
+    },
+    "gc": {
+     "smd_raw": -0.231,
+     "smd_matched": 0.423
+    },
+    "repeat": {
+     "smd_raw": -0.211,
+     "smd_matched": 0.055
+    },
+    "log1p_intron": {
+     "smd_raw": 0.366,
+     "smd_matched": -0.077
+    },
+    "single_exon": {
+     "smd_raw": -0.525,
+     "smd_matched": 0.0
+    },
+    "partial": {
+     "smd_raw": 0.0,
+     "smd_matched": 0.0
+    }
+   },
+   "G_cem": {
+    "T2": 70.14,
+    "ANNEVO": 77.6,
+    "d": -7.46
+   },
+   "G_lpm": {
+    "T2": 74.65,
+    "ANNEVO": 75.88,
+    "d": -1.23
+   },
+   "G_raw": {
+    "T2": 70.6,
+    "ANNEVO": 73.03
+   }
+  },
+  "themeda_triandra": {
+   "check": {
+    "n_ref": 40992,
+    "tp_t2": 12305,
+    "tp_an": 14601,
+    "n_pred_t2": 29182,
+    "n_pred_an": 40192,
+    "f1_t2": 35.07,
+    "f1_an": 35.97
+   },
+   "n_high": 10472,
+   "n_mid": 11794,
+   "n_none": 18726,
+   "n_blocks": 742,
+   "raw": {
+    "high": {
+     "n": 10472,
+     "recall_t2": 72.67,
+     "recall_an": 76.52
+    },
+    "mid": {
+     "n": 11794,
+     "recall_t2": 37.76,
+     "recall_an": 48.82
+    },
+    "none": {
+     "n": 18726,
+     "recall_t2": 1.29,
+     "recall_an": 4.43
+    }
+   },
+   "strata_used": 27,
+   "frac_high_in_used_strata": 0.999,
+   "frac_none_in_used_strata": 0.997,
+   "balance": {
+    "log_cds": {
+     "smd_raw": 1.12,
+     "smd_matched": 0.093
+    },
+    "log_exon": {
+     "smd_raw": 1.214,
+     "smd_matched": 0.022
+    },
+    "log_span": {
+     "smd_raw": 1.345,
+     "smd_matched": 0.101
+    },
+    "gc": {
+     "smd_raw": -0.818,
+     "smd_matched": 0.184
+    },
+    "repeat": {
+     "smd_raw": -0.933,
+     "smd_matched": -0.873
+    },
+    "log1p_intron": {
+     "smd_raw": 0.799,
+     "smd_matched": 0.023
+    },
+    "single_exon": {
+     "smd_raw": -0.791,
+     "smd_matched": 0.0
+    },
+    "partial": {
+     "smd_raw": 0.0,
+     "smd_matched": 0.0
+    }
+   },
+   "G_cem": {
+    "T2": 77.86,
+    "ANNEVO": 79.73,
+    "d": -1.87
+   },
+   "G_lpm": {
+    "T2": 75.36,
+    "ANNEVO": 72.06,
+    "d": 3.3
+   },
+   "G_raw": {
+    "T2": 71.38,
+    "ANNEVO": 72.09
+   }
+  },
+  "juncus_effusus": {
+   "check": {
+    "n_ref": 17779,
+    "tp_t2": 12131,
+    "tp_an": 12966,
+    "n_pred_t2": 20094,
+    "n_pred_an": 22260,
+    "f1_t2": 64.06,
+    "f1_an": 64.77
+   },
+   "n_high": 3991,
+   "n_mid": 13367,
+   "n_none": 421,
+   "n_blocks": 248,
+   "raw": {
+    "high": {
+     "n": 3991,
+     "recall_t2": 79.3,
+     "recall_an": 82.36
+    },
+    "mid": {
+     "n": 13367,
+     "recall_t2": 66.28,
+     "recall_an": 71.55
+    },
+    "none": {
+     "n": 421,
+     "recall_t2": 25.42,
+     "recall_an": 27.32
+    }
+   },
+   "strata_used": 28,
+   "frac_high_in_used_strata": 0.947,
+   "frac_none_in_used_strata": 1.0,
+   "balance": {
+    "log_cds": {
+     "smd_raw": 1.026,
+     "smd_matched": 0.029
+    },
+    "log_exon": {
+     "smd_raw": 1.341,
+     "smd_matched": 0.101
+    },
+    "log_span": {
+     "smd_raw": 1.348,
+     "smd_matched": 0.094
+    },
+    "gc": {
+     "smd_raw": -0.524,
+     "smd_matched": 0.47
+    },
+    "repeat": {
+     "smd_raw": 0.564,
+     "smd_matched": -0.317
+    },
+    "log1p_intron": {
+     "smd_raw": 0.987,
+     "smd_matched": 0.023
+    },
+    "single_exon": {
+     "smd_raw": -1.168,
+     "smd_matched": 0.0
+    },
+    "partial": {
+     "smd_raw": 0.0,
+     "smd_matched": 0.0
+    }
+   },
+   "G_cem": {
+    "T2": 55.49,
+    "ANNEVO": 54.09,
+    "d": 1.4
+   },
+   "G_lpm": {
+    "T2": 61.25,
+    "ANNEVO": 59.01,
+    "d": 2.24
+   },
+   "G_raw": {
+    "T2": 53.88,
+    "ANNEVO": 55.04
+   }
+  },
+  "rhynchospora_breviuscula": {
+   "check": {
+    "n_ref": 19976,
+    "tp_t2": 12716,
+    "tp_an": 13731,
+    "n_pred_t2": 21744,
+    "n_pred_an": 25449,
+    "f1_t2": 60.96,
+    "f1_an": 60.46
+   },
+   "n_high": 4496,
+   "n_mid": 14906,
+   "n_none": 574,
+   "n_blocks": 372,
+   "raw": {
+    "high": {
+     "n": 4496,
+     "recall_t2": 76.47,
+     "recall_an": 78.49
+    },
+    "mid": {
+     "n": 14906,
+     "recall_t2": 61.65,
+     "recall_an": 67.66
+    },
+    "none": {
+     "n": 574,
+     "recall_t2": 15.33,
+     "recall_an": 20.38
+    }
+   },
+   "strata_used": 30,
+   "frac_high_in_used_strata": 0.969,
+   "frac_none_in_used_strata": 1.0,
+   "balance": {
+    "log_cds": {
+     "smd_raw": 0.835,
+     "smd_matched": 0.004
+    },
+    "log_exon": {
+     "smd_raw": 1.386,
+     "smd_matched": 0.099
+    },
+    "log_span": {
+     "smd_raw": 1.346,
+     "smd_matched": 0.122
+    },
+    "gc": {
+     "smd_raw": -0.657,
+     "smd_matched": 0.588
+    },
+    "repeat": {
+     "smd_raw": -0.336,
+     "smd_matched": -0.734
+    },
+    "log1p_intron": {
+     "smd_raw": 1.156,
+     "smd_matched": 0.103
+    },
+    "single_exon": {
+     "smd_raw": -1.24,
+     "smd_matched": 0.0
+    },
+    "partial": {
+     "smd_raw": 0.0,
+     "smd_matched": 0.0
+    }
+   },
+   "G_cem": {
+    "T2": 64.31,
+    "ANNEVO": 61.27,
+    "d": 3.04
+   },
+   "G_lpm": {
+    "T2": 63.99,
+    "ANNEVO": 60.46,
+    "d": 3.54
+   },
+   "G_raw": {
+    "T2": 61.14,
+    "ANNEVO": 58.11
+   }
+  },
+  "acorus_gramineus": {
+   "check": {
+    "n_ref": 21365,
+    "tp_t2": 8450,
+    "tp_an": 9126,
+    "n_pred_t2": 19984,
+    "n_pred_an": 20347,
+    "f1_t2": 40.87,
+    "f1_an": 43.76
+   },
+   "n_high": 3734,
+   "n_mid": 13257,
+   "n_none": 4374,
+   "n_blocks": 294,
+   "raw": {
+    "high": {
+     "n": 3734,
+     "recall_t2": 60.26,
+     "recall_an": 66.07
+    },
+    "mid": {
+     "n": 13257,
+     "recall_t2": 44.35,
+     "recall_an": 47.73
+    },
+    "none": {
+     "n": 4374,
+     "recall_t2": 7.32,
+     "recall_an": 7.57
+    }
+   },
+   "strata_used": 30,
+   "frac_high_in_used_strata": 0.994,
+   "frac_none_in_used_strata": 0.999,
+   "balance": {
+    "log_cds": {
+     "smd_raw": 1.252,
+     "smd_matched": 0.19
+    },
+    "log_exon": {
+     "smd_raw": 1.252,
+     "smd_matched": 0.046
+    },
+    "log_span": {
+     "smd_raw": 1.126,
+     "smd_matched": 0.057
+    },
+    "gc": {
+     "smd_raw": -0.536,
+     "smd_matched": 0.579
+    },
+    "repeat": {
+     "smd_raw": -0.115,
+     "smd_matched": -0.431
+    },
+    "log1p_intron": {
+     "smd_raw": 0.761,
+     "smd_matched": -0.051
+    },
+    "single_exon": {
+     "smd_raw": -0.931,
+     "smd_matched": 0.0
+    },
+    "partial": {
+     "smd_raw": 0.0,
+     "smd_matched": 0.0
+    }
+   },
+   "G_cem": {
+    "T2": 66.24,
+    "ANNEVO": 70.53,
+    "d": -4.29
+   },
+   "G_lpm": {
+    "T2": 58.06,
+    "ANNEVO": 61.86,
+    "d": -3.8
+   },
+   "G_raw": {
+    "T2": 52.94,
+    "ANNEVO": 58.5
+   }
+  },
+  "amborella_trichopoda": {
+   "check": {
+    "n_ref": 16467,
+    "tp_t2": 7055,
+    "tp_an": 10645,
+    "n_pred_t2": 19793,
+    "n_pred_an": 18207,
+    "f1_t2": 38.91,
+    "f1_an": 61.4
+   },
+   "n_high": 3278,
+   "n_mid": 11951,
+   "n_none": 1238,
+   "n_blocks": 697,
+   "raw": {
+    "high": {
+     "n": 3278,
+     "recall_t2": 45.45,
+     "recall_an": 75.26
+    },
+    "mid": {
+     "n": 11951,
+     "recall_t2": 44.15,
+     "recall_an": 65.02
+    },
+    "none": {
+     "n": 1238,
+     "recall_t2": 23.34,
+     "recall_an": 32.88
+    }
+   },
+   "strata_used": 35,
+   "frac_high_in_used_strata": 0.981,
+   "frac_none_in_used_strata": 1.0,
+   "balance": {
+    "log_cds": {
+     "smd_raw": 0.482,
+     "smd_matched": -0.103
+    },
+    "log_exon": {
+     "smd_raw": 0.931,
+     "smd_matched": 0.041
+    },
+    "log_span": {
+     "smd_raw": 0.86,
+     "smd_matched": 0.018
+    },
+    "gc": {
+     "smd_raw": -0.36,
+     "smd_matched": 0.247
+    },
+    "repeat": {
+     "smd_raw": -0.076,
+     "smd_matched": -0.349
+    },
+    "log1p_intron": {
+     "smd_raw": 0.446,
+     "smd_matched": 0.048
+    },
+    "single_exon": {
+     "smd_raw": -0.488,
+     "smd_matched": 0.0
+    },
+    "partial": {
+     "smd_raw": 0.0,
+     "smd_matched": 0.0
+    }
+   },
+   "G_cem": {
+    "T2": 40.74,
+    "ANNEVO": 50.1,
+    "d": -9.36
+   },
+   "G_lpm": {
+    "T2": 39.39,
+    "ANNEVO": 50.65,
+    "d": -11.26
+   },
+   "G_raw": {
+    "T2": 22.11,
+    "ANNEVO": 42.38
+   }
+  }
+ },
+ "cem": {
+  "D_point": -2.45,
+  "D_ci95": [
+   -3.37,
+   -0.67
+  ],
+  "mean_of_boot": -2.04,
+  "verdict": "既非阳性也非等价：不确定",
+  "per_species_d": {
+   "dryas_octopetala": 2.7,
+   "eschscholzia_californica": 2.71,
+   "akebia_trifoliata": -3.29,
+   "hakea_prostrata": -3.03,
+   "zizania_latifolia": -7.46,
+   "themeda_triandra": -1.87,
+   "juncus_effusus": 1.4,
+   "rhynchospora_breviuscula": 3.04,
+   "acorus_gramineus": -4.29,
+   "amborella_trichopoda": -9.36
+  },
+  "sensitivity_species_ge50": {
+   "species": [
+    "dryas_octopetala",
+    "eschscholzia_californica",
+    "akebia_trifoliata",
+    "hakea_prostrata",
+    "zizania_latifolia",
+    "themeda_triandra",
+    "juncus_effusus",
+    "rhynchospora_breviuscula",
+    "acorus_gramineus",
+    "amborella_trichopoda"
+   ],
+   "D_point": -2.45,
+   "D_ci95": [
+    -3.37,
+    -0.67
+   ]
+  },
+  "G_T2_median": 64.27,
+  "G_ANNEVO_median": 61.4
+ },
+ "lpm": {
+  "D_point": 0.96,
+  "D_ci95": [
+   -0.87,
+   2.35
+  ],
+  "mean_of_boot": 0.8,
+  "verdict": "CI 完全落在 [-3,+3]：等价（无实际差异）",
+  "per_species_d": {
+   "dryas_octopetala": 4.52,
+   "eschscholzia_californica": 3.21,
+   "akebia_trifoliata": -1.96,
+   "hakea_prostrata": -0.33,
+   "zizania_latifolia": -1.23,
+   "themeda_triandra": 3.3,
+   "juncus_effusus": 2.24,
+   "rhynchospora_breviuscula": 3.54,
+   "acorus_gramineus": -3.8,
+   "amborella_trichopoda": -11.26
+  },
+  "sensitivity_species_ge50": {
+   "species": [
+    "dryas_octopetala",
+    "eschscholzia_californica",
+    "akebia_trifoliata",
+    "hakea_prostrata",
+    "zizania_latifolia",
+    "themeda_triandra",
+    "juncus_effusus",
+    "rhynchospora_breviuscula",
+    "acorus_gramineus",
+    "amborella_trichopoda"
+   ],
+   "D_point": 0.96,
+   "D_ci95": [
+    -0.87,
+    2.35
+   ]
+  },
+  "G_T2_median": 61.51,
+  "G_ANNEVO_median": 59.73
+ }
+}

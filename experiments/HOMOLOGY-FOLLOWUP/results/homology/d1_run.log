@@ -1,0 +1,29 @@
+{
+ "n_rbh_pairs": 32480,
+ "n_pairs_with_intron": 26642,
+ "pooled": {
+  "tol0": {
+   "event": 94.53,
+   "chain": 64.14
+  },
+  "tol2": {
+   "event": 95.96,
+   "chain": 68.62
+  },
+  "n_pairs": 26642,
+  "n_target_introns_in_region": 157271,
+  "frac_target_introns_outside_region": 0.0185,
+  "mean_pident": 75.8
+ },
+ "bootstrap_ci95_tol0": {
+  "event": [
+   94.37,
+   94.69
+  ],
+  "chain": [
+   63.58,
+   64.72
+  ]
+ },
+ "verdict": "阳性"
+}
