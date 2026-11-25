@@ -1,3 +1,5 @@
 results/dev_full/full.tgz
 results/dev_full/full/res/
 results/g03/psauron/
+results/c1_1_smoke/enum/*.gz
+results/c1_1_smoke/enum/*.tsv

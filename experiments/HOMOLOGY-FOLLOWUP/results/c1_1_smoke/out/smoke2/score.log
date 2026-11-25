@@ -1,0 +1,10 @@
+proteins 400 residues 209842
+`torch_dtype` is deprecated! Use `dtype` instead!
+local s51 300/300 51s
+MODE local:51 done 57s
+local s11 300/300 12s
+MODE local:11 done 13s
+local s5 300/300 6s
+MODE local:5 done 6s
+local s3 300/300 4s
+MODE local:3 done 4s

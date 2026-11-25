@@ -1,0 +1,24 @@
+{
+ "n_candidates": 107581,
+ "n_unique_protein": 105340,
+ "n_unique_cds_note": "\u89c1 g03 PSAURON\uff1a105,987 \u6761\u552f\u4e00 CDS",
+ "len_mean": 494.39271881526486,
+ "len_median": 422.0,
+ "len_pcts": {
+  "1": 66.0,
+  "5": 122.0,
+  "25": 273.0,
+  "50": 422.0,
+  "75": 623.0,
+  "90": 940.0,
+  "95": 1128.0,
+  "99": 1591.6100000000006,
+  "100": 2755.0
+ },
+ "n_gt1022": 7652,
+ "residues_total": 52079329,
+ "residues_gt1022": 10042099,
+ "n_local_pairs": 90122,
+ "n_local_tasks": 156979,
+ "n_local_unique_cand_prot": 89966
+}
