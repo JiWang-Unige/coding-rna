@@ -1,0 +1,18 @@
+{
+ "arabidopsis_thaliana": {
+  "seqid": "NC_003074.8",
+  "contig_len": 23459830,
+  "n_ref_cds96": 5424,
+  "n_windows_lt10kb": 5410,
+  "n_blocks": 23,
+  "bp_single_strand": 226093968
+ },
+ "oryza_sativa": {
+  "seqid": "NC_089041.1",
+  "contig_len": 29936421,
+  "n_ref_cds96": 2291,
+  "n_windows_lt10kb": 2220,
+  "n_blocks": 29,
+  "bp_single_strand": 94651705
+ }
+}

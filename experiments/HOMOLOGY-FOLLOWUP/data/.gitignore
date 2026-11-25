@@ -1,0 +1,3 @@
+*.gz
+*.pkl
+dev_windows_manifest*.json

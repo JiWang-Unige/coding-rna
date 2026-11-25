@@ -1,0 +1,125 @@
+{
+ "panel": {
+  "dryas_octopetala": {
+   "n_ref_records": 21467,
+   "n_unique_chain_ge96": 21467,
+   "n_genes": 21467,
+   "frac_translation_in_official_faa": 0.9952,
+   "frac_internal_stop": 0.0,
+   "frac_starts_M": 1.0,
+   "official_faa": "/home/ji/coding-rna/data/panel/raw/GCF_963921425.1_drDryOcto1.1/GCF_963921425.1_drDryOcto1.1_protein.faa.gz",
+   "official_faa_sha256": "eb02790bc825efaacdbbeb6834b7addab2631e98d711a814f00a5f6977859517",
+   "genome": "/home/ji/coding-rna/outputs/PANEL-P6/genomes/dryas_octopetala.nuclear.upper.fa",
+   "out_faa_sha256": "ca9e27f3adedd0bcdfa6d6139a6c3f45ff6df837d9bc284906ed878fa1542337"
+  },
+  "eschscholzia_californica": {
+   "n_ref_records": 26580,
+   "n_unique_chain_ge96": 26580,
+   "n_genes": 26580,
+   "frac_translation_in_official_faa": 0.9992,
+   "frac_internal_stop": 0.0,
+   "frac_starts_M": 1.0,
+   "official_faa": "/home/ji/coding-rna/data/panel/raw/GCF_041429995.1_dmEscCali1.0.p/GCF_041429995.1_dmEscCali1.0.p_protein.faa.gz",
+   "official_faa_sha256": "c5c98ae9a1df915ff32e717247ea1cb57c147b2d58c125c90263ba269e3a0a3c",
+   "genome": "/home/ji/coding-rna/outputs/PANEL-P6/genomes/eschscholzia_californica.nuclear.upper.fa",
+   "out_faa_sha256": "31e148113865040c2dbdf3bfafe6b2116f4005e550aa5aab091cf9de2203a664"
+  },
+  "akebia_trifoliata": {
+   "n_ref_records": 23926,
+   "n_unique_chain_ge96": 23926,
+   "n_genes": 23926,
+   "frac_translation_in_official_faa": 0.9853,
+   "frac_internal_stop": 0.0,
+   "frac_starts_M": 1.0,
+   "official_faa": "/home/ji/coding-rna/data/panel/raw/GCF_017979445.1_ASM1797944v1/GCF_017979445.1_ASM1797944v1_protein.faa.gz",
+   "official_faa_sha256": "4d725c692ff9cb620794a2c02de393c0821027ad5969859907700bff06838027",
+   "genome": "/home/ji/coding-rna/outputs/PANEL-P6/genomes/akebia_trifoliata.nuclear.upper.fa",
+   "out_faa_sha256": "f8925ecced6ada91ed42409fce69c4d72b4f48a40f603dbf7afe6f78513de1e7"
+  },
+  "hakea_prostrata": {
+   "n_ref_records": 23486,
+   "n_unique_chain_ge96": 23486,
+   "n_genes": 23486,
+   "frac_translation_in_official_faa": 0.9892,
+   "frac_internal_stop": 0.0,
+   "frac_starts_M": 1.0,
+   "official_faa": "/home/ji/coding-rna/data/panel/raw/GCF_041222555.1_UWA_Hpros_2/GCF_041222555.1_UWA_Hpros_2_protein.faa.gz",
+   "official_faa_sha256": "bf706763e6e578b45f6e9c2002871212054787b2dc8c0ae1202a237d82c252fc",
+   "genome": "/home/ji/coding-rna/outputs/PANEL-P6/genomes/hakea_prostrata.nuclear.upper.fa",
+   "out_faa_sha256": "a24c18990e8e9e9562e1929085d543e0a3500fe11940d4a22466369ff1628b77"
+  },
+  "zizania_latifolia": {
+   "n_ref_records": 35671,
+   "n_unique_chain_ge96": 35671,
+   "n_genes": 35671,
+   "frac_translation_in_official_faa": 1.0,
+   "frac_internal_stop": 0.0,
+   "frac_starts_M": 1.0,
+   "official_faa": "/home/ji/coding-rna/data/panel/raw/GCA_048537475.1_ASM4853747v1/GCA_048537475.1_ASM4853747v1_protein.faa.gz",
+   "official_faa_sha256": "6b17bc63db6be1d85c3775e3a0dcc6c72b262bb1c9c20bbc545a458d9b0894a6",
+   "genome": "/home/ji/coding-rna/outputs/PANEL-P6/genomes/zizania_latifolia.nuclear.upper.fa",
+   "out_faa_sha256": "66c4f7662a31648b087a0a2ab441ccf39b2ff4e666efcd62280e1396524cfa3d"
+  },
+  "themeda_triandra": {
+   "n_ref_records": 41205,
+   "n_unique_chain_ge96": 40992,
+   "n_genes": 40992,
+   "frac_translation_in_official_faa": 1.0,
+   "frac_internal_stop": 0.0,
+   "frac_starts_M": 1.0,
+   "official_faa": "/home/ji/coding-rna/data/panel/raw/GCA_057662145.1_ThtriWBW_v1.0/GCA_057662145.1_ThtriWBW_v1.0_protein.faa.gz",
+   "official_faa_sha256": "5806a2b1155960eb2f7dbb0db2bbfd07e01cb28b41d3a6866ca6d4f5e922e047",
+   "genome": "/home/ji/coding-rna/outputs/PANEL-P6/genomes/themeda_triandra.nuclear.upper.fa",
+   "out_faa_sha256": "d423383910e3c1be055763ad07a2d5d7e8df27ce9258cd753a0b01a1b16fc73e"
+  },
+  "juncus_effusus": {
+   "n_ref_records": 17779,
+   "n_unique_chain_ge96": 17779,
+   "n_genes": 17779,
+   "frac_translation_in_official_faa": 1.0,
+   "frac_internal_stop": 0.0,
+   "frac_starts_M": 1.0,
+   "official_faa": "/home/ji/coding-rna/data/panel/raw/GCA_027726005.1_MPIPZ_junEff1m_1/GCA_027726005.1_MPIPZ_junEff1m_1_protein.faa.gz",
+   "official_faa_sha256": "fe0da46c5cb674e7096a84af9f64a5eb4d89cf39e98348d366a3e13c5db0dd59",
+   "genome": "/home/ji/coding-rna/outputs/PANEL-P6/genomes/juncus_effusus.nuclear.upper.fa",
+   "out_faa_sha256": "02c075e2d579170a9c27fbc85d4f5ce2cd7de0e902acfa4c9b66611d4f6e639a"
+  },
+  "rhynchospora_breviuscula": {
+   "n_ref_records": 19976,
+   "n_unique_chain_ge96": 19976,
+   "n_genes": 19976,
+   "frac_translation_in_official_faa": 1.0,
+   "frac_internal_stop": 0.0,
+   "frac_starts_M": 1.0,
+   "official_faa": "/home/ji/coding-rna/data/panel/raw/GCA_027562975.1_MPIPZ_rhyBre1m_1.0/GCA_027562975.1_MPIPZ_rhyBre1m_1.0_protein.faa.gz",
+   "official_faa_sha256": "8335bb479c2f059d50ff32ff050f6277f5b3073789d193bd360491888d1a7893",
+   "genome": "/home/ji/coding-rna/outputs/PANEL-P6/genomes/rhynchospora_breviuscula.nuclear.upper.fa",
+   "out_faa_sha256": "fecfc9359d5e684e4d95f88fea241815bbceed154c25016a17db85ad3d31abdd"
+  },
+  "acorus_gramineus": {
+   "n_ref_records": 21365,
+   "n_unique_chain_ge96": 21365,
+   "n_genes": 21365,
+   "frac_translation_in_official_faa": 1.0,
+   "frac_internal_stop": 0.0,
+   "frac_starts_M": 1.0,
+   "official_faa": "/home/ji/coding-rna/data/panel/raw/GCA_030737835.1_ASM3073783v1/GCA_030737835.1_ASM3073783v1_protein.faa.gz",
+   "official_faa_sha256": "2c5094a7a2fc864191c088aa2550c27d5b24ca35c45317ef8d720e26f63aa2ca",
+   "genome": "/home/ji/coding-rna/outputs/PANEL-P6/genomes/acorus_gramineus.nuclear.upper.fa",
+   "out_faa_sha256": "9b5bc705ab7fe7bd77cbde5fa14e123658a5de84d683c65a4cb3fe75e831b083"
+  },
+  "amborella_trichopoda": {
+   "n_ref_records": 16467,
+   "n_unique_chain_ge96": 16467,
+   "n_genes": 16467,
+   "frac_translation_in_official_faa": 0.9961,
+   "frac_internal_stop": 0.0,
+   "frac_starts_M": 1.0,
+   "official_faa": "/home/ji/coding-rna/data/panel/raw/GCF_054954075.1_AtrichopodaSantaCruz75HAP2_v2.0/GCF_054954075.1_AtrichopodaSantaCruz75HAP2_v2.0_protein.faa.gz",
+   "official_faa_sha256": "24afb9852fa012221b282b5dde728ac7c811a065257c699b217ebe1e54011647",
+   "genome": "/home/ji/coding-rna/outputs/PANEL-P6/genomes/amborella_trichopoda.nuclear.upper.fa",
+   "out_faa_sha256": "56c441105bf8e227343faf71a9e486c4bc690d1660ae5faef205845a6a0600d6"
+  }
+ },
+ "train": {}
+}

@@ -1,0 +1,4 @@
+JobID|JobName|Partition|State|Elapsed|AllocTRES|TotalCPU|MaxRSS
+5992685|qc_d1|ChaoBaiHe|COMPLETED|00:03:32|billing=10,cpu=10,gres/gpu=1,node=1|03:38.239|
+5992685.batch|batch||COMPLETED|00:03:32|cpu=10,gres/gpu=1,mem=0,node=1|03:38.238|5022512K
+5992685.extern|extern||COMPLETED|00:03:32|billing=10,cpu=10,gres/gpu=1,node=1|00:00:00|0
