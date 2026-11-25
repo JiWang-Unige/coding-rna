@@ -44,6 +44,7 @@ T2 的错误大多是局部的（关卡 A：完美长内含子 oracle 只让 ≥
 
 ### 3.3 三类 hint（都带链）
 - **CDS hint**：miniprothint 选出的代表性比对（`miniprot.gtf`，GALBA 中改名为 `miniprot_representatives.gtf`）里的全部 CDS 区间。
+  - **更正（2026-11-25，CPU 冒烟后、任何 hint 解析和解码之前）**：括号里的文件名写错了。miniprothint 07cc5abe 同时写出 `miniprot.gtf`（全部比对转成 GTF，拟南芥冒烟 332,229 个转录本）和 `miniprot_representatives.gtf`（代表性比对，225,564 个）。按本条的规则原意（"代表性比对"），CDS hint 取 `miniprot_representatives.gtf`。规则本身不变。
 - **内含子 hint**：`hc.gff`（严格阈值）与 `miniprothint.gff`（宽松阈值）中全部 intron 特征的并集（GALBA 给 AUGUSTUS 的内含子 hint 即这两者）。
 - **剪接支持**：每个内含子 hint 两端的剪接位点：上游外显子末碱基（供体）、下游外显子首碱基（受体），方向按 hint 所在链定。
 - start / stop hint 不用。
