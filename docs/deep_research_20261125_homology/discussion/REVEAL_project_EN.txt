@@ -1,0 +1,25 @@
+OUR ACTUAL PROJECT (revealed now; judge the homology-at-training idea against these specifics)
+
+SYSTEM ("T2")
+- Backbone: PlantCAD2-Small (RC-equivariant Mamba2, 8,192-bp hard context) + LoRA; per-base features mean-pooled to 6-bp tokens; encoder windows 8,192 bp, stride 6,144. Each base sees at most ~±4 kb.
+- Output layer: exact full-gene-grammar CRF (19,078 states: stage x exons-used x pending codon; 15 emission roles), trained with the partition function on 24,576-bp regions; unknown positions can be marginalised (partial labels). Exact decoding; strands decoded separately. Trained on 2 plant species only (Arabidopsis thaliana, rice).
+- Inference sees only the target genome sequence.
+
+RESULTS (exact CDS-chain F1 on CDS-assessable primary transcripts, >=96 bp; independent 10-species plant panel, none in training)
+- Panel medians: T2 55.05; Helixer 42.10; Tiberius 59.25; ANNEVO 63.08; Carbon-A (filtered) 67.65. T2 vs Tiberius 5 wins / 5 losses; vs ANNEVO 1/9.
+- Among genes Carbon-A gets right and T2 misses: gene split 23%, single splice-junction shift 23%, single missed exon 12%.
+- Gate A (long-range context diagnosis, done): a perfect "long-intron oracle" (forbid intergenic state inside reference introns >4 kb) raised recall of >=10 kb genes by only +7.5 pts (95% CI 5.8-9.4) -> NO-GO for a long-range head. Long-gene failures are mostly LOCAL errors (splice sites, exons), not lack of context.
+- Gate C (K-best coverage, done): sampling 64 structures from the exact CRF (FFBS) contains the correct gene 68.3% vs 56.4% for top-1 Viterbi (+11.8 pts, CI 10.7-12.9; local windows on genes <10 kb); 59% of single-junction-shift errors are fixed somewhere in the 64 samples -> GO for gene-level risk training / reranking.
+- Gate B (RUNNING now, protocol frozen before any result): inference-time homology upper bound. miniprot alignments of proteins from 4 RefSeq relatives per target (target species and its whole genus excluded), scored with miniprothint exactly as in GALBA; CDS / intron / splice-site hints are added as log-potentials to the CRF at decoding only (no retraining, one weight tuned on Arabidopsis+rice). GO if panel-median F1 gain >= +5 AND >=10 kb recall gain >= +20; NO-GO if median gain < +2 (then the whole comparative / evidence-assisted direction is dropped). GALBA itself is run on the same panel with the same proteins as the non-ML baseline.
+
+ALREADY TRIED / RULED OUT (do not re-propose without a new angle)
+- Scaling training from 2 to 10 plant species: no gain (-0.96 F1 on DEV).
+- Self-training / protein-seeded adaptation to the target genome (7 arms) and test-time adaptation: all 1.5-7.7 pts below zero-shot.
+- Mixture intron-length states (non-geometric durations): no effect.
+- Long-range head / longer context only: ruled out by Gate A.
+- MoE, attention residuals, dynamic tokenisation: ruled out (architecture review 2026-11-24).
+- Three backbones with the same head (NT-v2, PlantCAD2, GENERanno-derived): the pretrained representation dominates; PlantCAD2+LoRA best.
+
+CLOSEST NEIGHBOUR: GeneCAD (PlantCAD2 team, same backbone family, 8,192-bp windows, per-base classifier + Viterbi + ORF repair + "hybrid" decoder + ReelProtein refinement with ProtT5). We have installed it but not yet scored it on the panel. An architecture comparison of GeneCAD / ANNEVO / Tiberius / T2 is attached separately.
+
+COMPUTE: a few 24-48 GB GPUs; small paid budget; no large pre-training runs (re-pre-training a gLM from scratch is out of scope).

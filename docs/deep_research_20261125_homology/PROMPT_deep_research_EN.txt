@@ -1,0 +1,40 @@
+Please research this from scratch. Do not use saved memories, earlier conversations, project files or any connector; use the public web and the literature only. Write the report in Simplified Chinese, keep English technical terms, tool names and paper titles in English. Do not ask me clarifying questions; make reasonable assumptions and state them.
+
+Background (deliberately minimal): we are a small computational-biology group working on ab initio (de novo) eukaryotic gene structure annotation, mainly plants, with a genomic language model (gLM) encoder fine-tuned with LoRA and an exact gene-grammar CRF decoder. We have GPUs and know gLMs well. At inference time the model sees only the target genome sequence. It is fine to conclude that the area is saturated or that the idea does not work.
+
+The question: can orthology / paralogy / gene-family structure be used AT TRAINING OR PRE-TRAINING TIME (not, or not only, as an inference-time hint) to make a de novo gene-structure predictor generalise more stably to new species? The intuition: genes in the same family or orthogroup share an "essential" structure (exon-intron architecture, splice-site context, coding signal) while differing in sequence, intron length, and species-specific details. Can a model be trained, or pre-trained, on such groups so that it learns what is conserved and transfers ("diffuses") it to unseen genomes, while still predicting from the target sequence alone at inference?
+
+Please cover, with named works and verifiable citations (mark preprints):
+
+1. Comparative / homology-based gene predictors and what they teach us
+   - TWINSCAN, N-SCAN, CONTRAST, AUGUSTUS-CGP (comparative gene prediction), CESAR / CESAR 2.0, TOGA, GeMoMa, miniprot / GALBA, BRAKER-type evidence pipelines, and any recent deep-learning comparative annotators.
+   - What accuracy gain did comparative information give over single-genome ab initio, under which truth set and evaluation (gene-level vs exon-level), and does that gain survive when only the target sequence is available at test time?
+
+2. Homology-aware training of single-sequence models
+   - Ortholog / family-level contrastive learning or consistency regularisation (e.g. predictions on aligned orthologous positions should agree); multi-view or cross-species consistency losses in genomics.
+   - Training on aligned ortholog pairs / orthogroups with structure labels; gene-family-balanced sampling or reweighting; curriculum by evolutionary distance.
+   - "Privileged information" / learning-using-privileged-information (LUPI) / teacher-student distillation where the teacher sees homologs or an MSA and the student sees only the target sequence. Who has done this for DNA, RNA or protein tasks, and did the student keep the gain?
+
+3. Homology-group-based pre-training
+   - Alignment-aware or phylogeny-aware DNA language models: GPN-MSA, PhyloGPN, Caduceus-style or other models trained with multiple-species alignments or phylogenetic objectives; whether any of them has been used for gene-structure annotation and with what result.
+   - Protein language models and family information (MSA Transformer, ESM family, family-held-out evaluations, protein-family-aware pre-training), and whether protein-level family knowledge has been transferred to DNA-level exon/intron prediction.
+   - Is pre-training on orthogroups (rather than on whole genomes) a real gap or already done?
+
+4. Evaluation hygiene: gene-family / homology leakage
+   - Family-held-out or orthogroup-held-out splits for gene annotators (e.g. the way Tiberius, Helixer, ANNEVO, GeneCAD, SegmentNT or others handle homology between train and test). How large is the measured gap between random-gene and family-held-out evaluation in genomics or protein tasks?
+   - How should one test whether a homology-aware training method improves generalisation rather than memorising families?
+
+5. Cross-domain inspiration (please give 3–5): structurally similar problems in other fields where "train on groups of related-but-different instances, predict on a single instance" worked. Examples to consider (not limited to): multi-view / co-training, domain generalisation with grouped domains, cross-lingual transfer with parallel corpora (training on translations, testing monolingual), speaker-invariant training in speech, consistency regularisation in semi-supervised vision, knowledge distillation from multimodal teachers to unimodal students. For each: what corresponds to what, what was validated, what must change to apply it to gene structure.
+
+6. Code repositories (GitHub / GitLab / Hugging Face / Zenodo): existing implementations, alignment/orthology datasets usable for training (e.g. orthogroups from OrthoFinder / OrthoDB / PLAZA / Ensembl Compara, plant multiple-genome alignments), maintenance status, and open issues that reveal unsolved problems.
+
+7. Ranking. Give 2–3 concrete project ideas, ranked. For each:
+   - core hypothesis;
+   - why it has not been done yet (name the closest work);
+   - minimal experiment and a falsifiable go / no-go threshold set against the strongest simple baseline (including a non-ML baseline);
+   - truth source and the split (how to avoid family leakage);
+   - expected size of gain and which error types it should fix (e.g. single splice-site shifts, missed exons, gene splitting/fusion);
+   - collision risk (name groups likely working on it).
+   Also list directions that are NOT worth doing, with reasons.
+
+Requirements: be direct and critical; every number must have a source; distinguish clearly between (a) using homology only at inference time, (b) using homology only at training / pre-training time with single-sequence inference, and (c) both.

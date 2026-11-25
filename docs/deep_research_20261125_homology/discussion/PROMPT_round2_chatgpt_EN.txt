@@ -1,0 +1,66 @@
+Round 2 (cross-review). We now also reveal our actual project, because two of our existing results bear directly on the proposals.
+
+OTHER REVIEWER'S KEY POINTS (Gemini Deep Research, round 1; compressed)
+- Ranking: (1) comparative-teacher -> single-sequence-student LUPI distillation: teacher = AUGUSTUS-CGP on aligned regions or BRAKER3 / Tiberius-evidence local boundary posteriors, distilled into the gLM+LoRA+CRF student via per-base marginals and CRF emission/transition distributions; closest work Contact-Distil (AAAI-22) and GeneCAD. (2) Orthogroup-anchored MSA, PhyloGPN-style LoRA continued pre-training of PlantCAD2 (F81 substitution likelihood, mixed with ordinary MLM), then CRF fine-tuning; go if exon/CDS F1 +1.5 or transcript F1 +2.0. (3) Homology-consistency-guided training-label cleaning / reweighting on top of GeneCAD's MMLR filtering (drop or down-weight annotations that conflict with multiple orthologs); go if +1.5 transcript F1 and orphan-gene recall not hurt.
+- Not worth doing: contrastive alignment of ortholog hidden states (erases species-specific codon / GC signals ab initio relies on); training only on chopped orthogroup fragments (loses intergenic negatives); scaling to many uncleaned public annotations (Helixer Lepidoptera fine-tune made BUSCO worse); expecting training-time homology to solve very long introns.
+- Claims: no published 'deep-learning AUGUSTUS-CGP'; no orthogroup-held-out evaluation exists for any deep annotator; Tiberius 2026 audit: Helixer had 17/33 test species in train/val, ANNEVO 2/33, Tiberius 0; GeneCAD +~9% transcript F1 over Helixer / BRAKER3 with only 5 curated species; Contact-Distil student beats AlphaFold2 by 13.3% on CAMEO-L.
+
+OUR ACTUAL PROJECT (revealed now; judge the homology-at-training idea against these specifics)
+
+SYSTEM ("T2")
+- Backbone: PlantCAD2-Small (RC-equivariant Mamba2, 8,192-bp hard context) + LoRA; per-base features mean-pooled to 6-bp tokens; encoder windows 8,192 bp, stride 6,144. Each base sees at most ~±4 kb.
+- Output layer: exact full-gene-grammar CRF (19,078 states: stage x exons-used x pending codon; 15 emission roles), trained with the partition function on 24,576-bp regions; unknown positions can be marginalised (partial labels). Exact decoding; strands decoded separately. Trained on 2 plant species only (Arabidopsis thaliana, rice).
+- Inference sees only the target genome sequence.
+
+RESULTS (exact CDS-chain F1 on CDS-assessable primary transcripts, >=96 bp; independent 10-species plant panel, none in training)
+- Panel medians: T2 55.05; Helixer 42.10; Tiberius 59.25; ANNEVO 63.08; Carbon-A (filtered) 67.65. T2 vs Tiberius 5 wins / 5 losses; vs ANNEVO 1/9.
+- Among genes Carbon-A gets right and T2 misses: gene split 23%, single splice-junction shift 23%, single missed exon 12%.
+- Gate A (long-range context diagnosis, done): a perfect "long-intron oracle" (forbid intergenic state inside reference introns >4 kb) raised recall of >=10 kb genes by only +7.5 pts (95% CI 5.8-9.4) -> NO-GO for a long-range head. Long-gene failures are mostly LOCAL errors (splice sites, exons), not lack of context.
+- Gate C (K-best coverage, done): sampling 64 structures from the exact CRF (FFBS) contains the correct gene 68.3% vs 56.4% for top-1 Viterbi (+11.8 pts, CI 10.7-12.9; local windows on genes <10 kb); 59% of single-junction-shift errors are fixed somewhere in the 64 samples -> GO for gene-level risk training / reranking.
+- Gate B (RUNNING now, protocol frozen before any result): inference-time homology upper bound. miniprot alignments of proteins from 4 RefSeq relatives per target (target species and its whole genus excluded), scored with miniprothint exactly as in GALBA; CDS / intron / splice-site hints are added as log-potentials to the CRF at decoding only (no retraining, one weight tuned on Arabidopsis+rice). GO if panel-median F1 gain >= +5 AND >=10 kb recall gain >= +20; NO-GO if median gain < +2 (then the whole comparative / evidence-assisted direction is dropped). GALBA itself is run on the same panel with the same proteins as the non-ML baseline.
+
+ALREADY TRIED / RULED OUT (do not re-propose without a new angle)
+- Scaling training from 2 to 10 plant species: no gain (-0.96 F1 on DEV).
+- Self-training / protein-seeded adaptation to the target genome (7 arms) and test-time adaptation: all 1.5-7.7 pts below zero-shot.
+- Mixture intron-length states (non-geometric durations): no effect.
+- Long-range head / longer context only: ruled out by Gate A.
+- MoE, attention residuals, dynamic tokenisation: ruled out (architecture review 2026-11-24).
+- Three backbones with the same head (NT-v2, PlantCAD2, GENERanno-derived): the pretrained representation dominates; PlantCAD2+LoRA best.
+
+CLOSEST NEIGHBOUR: GeneCAD (PlantCAD2 team, same backbone family, 8,192-bp windows, per-base classifier + Viterbi + ORF repair + "hybrid" decoder + ReelProtein refinement with ProtT5). We have installed it but not yet scored it on the panel. An architecture comparison of GeneCAD / ANNEVO / Tiberius / T2 is given below.
+
+COMPUTE: a few 24-48 GB GPUs; small paid budget; no large pre-training runs (re-pre-training a gLM from scratch is out of scope).
+
+ARCHITECTURE COMPARISON (our own reading of papers + code; GeneCAD repo commit f641abd / v0.6.1, ANNEVO v2.3.3, Tiberius v1 paper + 2026 multi-clade preprint)
+| item | GeneCAD | ANNEVO | Tiberius | our T2 |
+| encoder | PlantCAD2 (paper: frozen Small/Large; public code: 200M base fine-tuned) + 8-layer ModernBERT head | CNN tower (32 bp/token) + 6-layer Transformer + 8-expert top-2 MoE + deconv upsampling | 3 Conv1D + 2 BiLSTM (~8M params) | PlantCAD2-Small + LoRA, 6-bp pooled tokens |
+| nominal input / effective context | 8,192-bp windows, stride 4,096, keep central half (>=2 kb each side) | plants 40,960 bp (30,720 + 2x5,120 flanks) | trained on 9,999 bp; inference tiles 200 kb (angiosperms) to ~1 Mb, LSTM state spans the tile | 8,192-bp windows, stride 6,144 (~±4 kb) |
+| training region | 8,192 bp | 40,960 bp | 9,999 bp | 24,576 bp |
+| per-base head | 17 classes (CDS/intron/UTR x BILU + outside), collapsed to 5 before decoding | 15 classes | 15 classes | 15 roles, no UTR |
+| structured layer | fixed 5-state linear-chain Viterbi (transition matrix from label counts, not trained; does not read DNA, so CDS are not guaranteed ORFs) | ~50-state HMM, no trained transitions | differentiable 15-state HMM, fixed parameters | exact full-gene-grammar CRF (19,078 states; reads ATG / GT-AG / no in-frame stop; trained end-to-end with partition function) |
+| post-processing | ORF repair (move start/stop <=300 nt); "hybrid" decoder: rescue partial genes with local frame-aware re-decoding, and merge same-strand neighbours <=20 kb by forbidding intergenic in the gap and re-decoding; ReelProtein refinement (ProtT5-XL mean embedding + LOCO XGBoost ensemble, score >=0.5) | gene-level probability filter (>=0.5; >=0.75 for CDS <300 bp or single-exon) | drop genes with in-frame stops | none; gene-level CRF posterior used as confidence |
+| training data | paper: 5 MMLR-curated species (Arabidopsis, soybean, barley, rice, poplar); model card: 8 angiosperms | longest transcript per gene; plant species count unverified | v2 angiosperm model: 44 species | Arabidopsis + rice |
+| loss | per-base CE | focal + Dice + MoE balance | CCE + 2 x exon F1-loss | CRF NLL with partial-label marginalisation |
+| panel median exact CDS-chain F1 | not yet run | 63.08 | 59.25 | 55.05 (56.12 with frozen posterior threshold) |
+
+Our reading of what transfers to T2:
+- GeneCAD's ORF repair and frame-aware rescue fix GeneCAD's own problem (non-ORF paths); T2's grammar already guarantees ORFs. Not useful.
+- ReelProtein, as shipped, changed nothing on our test chromosome (default filter_unmerged=False; merge condition never fires for complete ORFs). But its SCORER (protein-LM plausibility) could rerank T2's K-best candidates. Risk: mean-pooled ProtT5 may not distinguish in-frame 3/6-nt splice shifts (1-2 residues).
+- GeneCAD's neighbour merge cannot be copied verbatim (T2 has no UTR, so "feasible merge" is always feasible and would fuse everything). A scored version: merge only if CRF posterior P(no intergenic in gap) >= p0. Upper bound from our Gate A "full-span oracle" A1: panel median +3.72 F1 (split errors 635 -> 0, fusions 8 -> 71). FFBS samples almost never contain the unsplit gene (split recoverable 2.5% in list@64), so this is complementary to reranking.
+- ANNEVO's stratified acceptance threshold (stricter for short / single-exon genes): cheap, CPU-only, addresses T2's low precision (53.4).
+- Long windows / MoE / Tiberius long tiles: blocked by Gate A NO-GO.
+
+
+THE MODERATOR'S CHALLENGE (please answer it directly)
+Two of our existing results look like direct counter-evidence to the top proposals:
+(i) Scaling supervised training from 2 to 10 plant species gave no gain (-0.96 F1). Seeing more labelled genes of the same families in more species did not help.
+(ii) Self-training and protein-evidence-seeded adaptation on the target genome were 1.5-7.7 pts WORSE than zero-shot (protein-evidence arm -5.8 / -7.7).
+A consistency loss between two LABELLED orthologs is largely redundant with the supervised labels; it only adds information on UNLABELLED genomes, which is the setting that failed in (ii). Distilling a comparative teacher on unlabelled genomes is structurally the same as (ii). The moderator also suggests a bridge both reports missed: protein language models already encode family knowledge learned at pre-training time and need only the target-derived protein at inference (paradigm b); reranking T2's K-best CRF candidates (Gate C) with a protein-LM plausibility score would be the cheapest test of 'family knowledge -> single-sequence gene structure'.
+
+ROUND 2 QUESTIONS (answer in Simplified Chinese, keep English terms; be direct; no clarifying questions; you may search to check facts)
+1. Point by point: agree / disagree with the other reviewer's ranking and claims, with reasons; flag factual errors with sources; say what you missed in round 1.
+2. Now that you see our real system and results: does training-time homology still have a plausible mechanism for T2, given (i) and (ii)? Which variant survives (soft-posterior distillation on LABELLED training species only; consistency as an invariance regulariser; homology-based label cleaning / marking uncertain genes as unknown via our partial-label marginalisation; protein-LM reranking; orthogroup pre-training)? Kill the ones that do not survive.
+3. Relationship to Gate B (inference-time homology hints, running): for each possible Gate B outcome (GO >= +5 median; middle +2 to +5; NO-GO < +2), what should happen to each training-time homology direction? Write it as a decision table.
+4. Cheapest decisive diagnostics BEFORE any training (CPU or a few GPU hours). Comment on the moderator's two: D0 = stratify T2's panel recall by whether the reference gene has a detectable homolog in the Arabidopsis/rice training set (if recall is much higher on 'seen-family' genes, family memory is already exploited; if equal, family knowledge is not transferred); D1 = project intron positions/phases of the Arabidopsis/rice ortholog onto 1:1 panel orthologs and measure how often the projected structure equals the truth (direct measurement of how conserved 'essential gene structure' is between distant plants). Propose better ones if you have them; give a falsifiable threshold for each.
+5. GeneCAD / ANNEVO / Tiberius components (table above): which ones would you port to T2, which error type each fixes (gene split, single-junction shift, missed exon, false-positive genes), minimal experiment and threshold; and do any of them interact with the homology idea (e.g. the protein-LM scorer)?
+6. Updated ranking (top 3) across BOTH topics (training-time homology and borrowed architecture components), each with minimal experiment, hard-coded go / no-go threshold against the strongest simple baseline, rough cost, and collision risk; plus 3 open questions that would most change the direction.
