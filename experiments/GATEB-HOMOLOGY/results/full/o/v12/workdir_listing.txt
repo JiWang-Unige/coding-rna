@@ -1,0 +1,17 @@
+total 3966008
+drwx------ 2 hhbgroup02 hhbgroup       4096 Nov 25 17:41 .
+drwx------ 9 hhbgroup02 hhbgroup       4096 Nov 25 17:40 ..
+-rw------- 1 hhbgroup02 hhbgroup          0 Nov 25 17:37 .done_aln
+-rw------- 1 hhbgroup02 hhbgroup          0 Nov 25 17:41 .done_hint
+-rw------- 1 hhbgroup02 hhbgroup          0 Nov 25 17:40 .done_scorer
+-rw------- 1 hhbgroup02 hhbgroup 1037463826 Nov 25 17:27 genome.mpi
+-rw------- 1 hhbgroup02 hhbgroup   19887656 Nov 25 17:40 hc.gff
+-rw------- 1 hhbgroup02 hhbgroup          0 Nov 25 17:40 highAlIntrons.gff
+-rw------- 1 hhbgroup02 hhbgroup 1813464002 Nov 25 17:37 miniprot.aln
+-rw------- 1 hhbgroup02 hhbgroup  320420766 Nov 25 17:40 miniprot.gff
+-rw------- 1 hhbgroup02 hhbgroup  269020205 Nov 25 17:41 miniprot.gtf
+-rw------- 1 hhbgroup02 hhbgroup   24645533 Nov 25 17:40 miniprothint.gff
+-rw------- 1 hhbgroup02 hhbgroup  268993965 Nov 25 17:40 miniprot_representatives.gff
+-rw------- 1 hhbgroup02 hhbgroup  221980414 Nov 25 17:41 miniprot_representatives.gtf
+-rw------- 1 hhbgroup02 hhbgroup   46448754 Nov 25 17:41 miniprot_trainingGenes.gff
+-rw------- 1 hhbgroup02 hhbgroup   38834966 Nov 25 17:41 miniprot_trainingGenes.gtf

@@ -1,0 +1,18 @@
+DEV F1 by w: {'w0': 72.95, 'w0.01': 72.65, 'w0.03': 67.7, 'w0.1': 63.51, 'w0.3': 59.04, 'w1': 53.91, 'w3': 49.37}  w* = 0.01
+blocks species 10  long species 10 (1500)  missing 0
+  mean_F1_gain_H_genbank               0.80  95% CI [0.17, 1.43]
+  mean_F1_gain_H_refseq                3.07  95% CI [2.09, 4.22]
+  mean_F1_gain_S_genbank              -0.25  95% CI [-0.57, 0.03]
+  mean_F1_gain_S_refseq               -0.73  95% CI [-1.35, -0.15]
+  median_F1_H                         57.52  95% CI [56.01, 59.27]
+  median_F1_S                         54.57  95% CI [53.71, 55.34]
+  median_F1_T2                        55.05  95% CI [55.05, 55.05]
+  median_F1_gain_H                     2.47  95% CI [0.95, 4.22]
+  median_F1_gain_S                    -0.48  95% CI [-1.34, 0.29]
+  n_species_F1_improved_H              9.00  95% CI [6.00, 10.00]
+  n_species_F1_improved_S              0.00  95% CI [0.00, 4.00]
+  recall10_gain_H                     12.24  95% CI [9.87, 14.63]
+  recall10_gain_S                      1.29  95% CI [0.45, 2.24]
+  verdict MIDDLE
+  consistency {"block_F1_sampled_cores": {"T2": 56.385824139083915, "H": 57.71103226338807, "S": 55.994686150780474, "full": 56.91805474177618}, "block_F1_T2_minus_full": -0.5322306026922661, "long_hit_rate": {"T2": 24.666666666666668, "H": 32.93333333333333, "S": 25.333333333333332, "full": 23.866666666666667}, "long_T2_minus_full": 0.8000000000000007, "window_effect_flag": false}
+  long categories {"T2": {"split": 466, "hit": 370, "complex_chain": 256, "single_junction_shift": 127, "exon_missed": 103, "absent_no_call": 102, "exon_extra": 35, "other_isoform": 23, "endpoint_only": 11, "merge": 7}, "H": {"hit": 494, "complex_chain": 338, "split": 250, "single_junction_shift": 138, "exon_extra": 80, "exon_missed": 72, "absent_no_call": 70, "other_isoform": 29, "merge": 15, "endpoint_only": 14}, "S": {"split": 456, "hit": 380, "complex_chain": 263, "single_junction_shift": 123, "exon_missed": 95, "absent_no_call": 91, "exon_extra": 42, "other_isoform": 26, "merge": 13, "endpoint_only": 11}}

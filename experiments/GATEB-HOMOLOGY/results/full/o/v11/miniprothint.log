@@ -1,0 +1,6 @@
+warning: Coverage appears to be high, --ignoreCoverage flag will be ignored 
+Traceback (most recent call last):
+  File "/work/home/hhbgroup02/.cache/fontconfig-x2/g14/home/coding-rna-reorg/experiments/GATEB-HOMOLOGY/scripts/gateb_hints.py", line 18, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+hints {'C': 197577, 'I': 115664}

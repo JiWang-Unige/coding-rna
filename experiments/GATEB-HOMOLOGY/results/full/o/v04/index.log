@@ -1,0 +1,8 @@
+[M::mp_ntseq_read@3.437*0.98] read 712398667 bases in 334 contigs
+[M::mp_idx_build@3.437*0.98] 5565960 blocks
+[M::mp_idx_build@5.105*4.62] collected syncmers
+[M::mp_idx_build@6.818*3.71] 306795831 kmer-block pairs
+[M::mp_idx_print_stat] 2345962 distinct k-mers; mean occ of infrequent k-mers: 130.51; 22 frequent k-mers accounting for 615643 occurrences
+[M::main] Version: 0.18-r281
+[M::main] CMD: miniprot -t16 -d /work/home/hhbgroup02/.cache/fontconfig-x2/g14/tmp/c04/genome.mpi /work/home/hhbgroup02/.cache/fontconfig-x2/g14/d/v04.fa.gz
+[M::main] Real time: 7.280 sec; CPU: 25.488 sec; Peak RSS: 7.209 GB

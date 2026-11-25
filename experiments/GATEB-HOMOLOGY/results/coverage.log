@@ -1,0 +1,12 @@
+dryas_octopetala {"n": 21467, "any_cds": 85.23314855359389, "cds_bp": 84.17900122522025, "intron_exact": 84.84330257715558, "all_introns": 66.00305412589786, "n_multi": 17681, "n_introns": 100576}
+eschscholzia_californica {"n": 26580, "any_cds": 72.53950338600451, "cds_bp": 70.73401980742325, "intron_exact": 72.0313975941886, "all_introns": 49.342902414018084, "n_multi": 21458, "n_introns": 119627}
+akebia_trifoliata {"n": 23926, "any_cds": 73.6604530636128, "cds_bp": 73.8424058014022, "intron_exact": 72.55906428558635, "all_introns": 48.10082355877215, "n_multi": 20035, "n_introns": 111658}
+hakea_prostrata {"n": 23486, "any_cds": 81.01847909392829, "cds_bp": 81.0782067713773, "intron_exact": 82.70381116125797, "all_introns": 61.98435822726576, "n_multi": 19563, "n_introns": 111672}
+zizania_latifolia {"n": 35671, "any_cds": 70.27557399568276, "cds_bp": 73.80645729737819, "intron_exact": 69.61306183160374, "all_introns": 49.36783515794906, "n_multi": 27129, "n_introns": 145217}
+themeda_triandra {"n": 40992, "any_cds": 46.45784543325527, "cds_bp": 57.72934465815059, "intron_exact": 70.59408566503116, "all_introns": 43.48493355792626, "n_multi": 26715, "n_introns": 105574}
+juncus_effusus {"n": 17779, "any_cds": 84.88666404184713, "cds_bp": 84.03540883627647, "intron_exact": 81.53861564659921, "all_introns": 55.2037085400888, "n_multi": 15316, "n_introns": 89847}
+rhynchospora_breviuscula {"n": 19976, "any_cds": 82.66920304365239, "cds_bp": 80.43522914590322, "intron_exact": 83.46035778554038, "all_introns": 61.37097738963991, "n_multi": 16718, "n_introns": 94470}
+acorus_gramineus {"n": 21365, "any_cds": 67.68546688509244, "cds_bp": 73.92242787914071, "intron_exact": 66.53038140236359, "all_introns": 32.957641813227646, "n_multi": 16148, "n_introns": 84871}
+amborella_trichopoda {"n": 16467, "any_cds": 80.59148600230765, "cds_bp": 80.59961615115499, "intron_exact": 76.66240179841921, "all_introns": 42.77532081490611, "n_multi": 13793, "n_introns": 83629}
+dev arabidopsis_thaliana {"n": 4277, "any_cds": 86.41571194762685, "cds_bp": 91.18432729908082, "intron_exact": 88.07290745000884, "all_introns": 70.0625, "n_multi": 3200, "n_introns": 16953}
+dev oryza_sativa {"n": 1601, "any_cds": 71.01811367895066, "cds_bp": 71.07434282584884, "intron_exact": 72.94782319707544, "all_introns": 49.78687127024723, "n_multi": 1173, "n_introns": 6018}

@@ -1,0 +1,92 @@
+{
+ "dryas_octopetala": {
+  "tp": 15051,
+  "n_pred": 21867,
+  "n_ref": 21467,
+  "F1": 69.46508515253612,
+  "N_gt4kb": 491,
+  "n_span10": 718,
+  "N_gt4kb_span10": 244
+ },
+ "eschscholzia_californica": {
+  "tp": 17838,
+  "n_pred": 25928,
+  "n_ref": 26580,
+  "F1": 67.94393235316524,
+  "N_gt4kb": 827,
+  "n_span10": 983,
+  "N_gt4kb_span10": 410
+ },
+ "akebia_trifoliata": {
+  "tp": 13244,
+  "n_pred": 25593,
+  "n_ref": 23926,
+  "F1": 53.49057937357378,
+  "N_gt4kb": 3825,
+  "n_span10": 3672,
+  "N_gt4kb_span10": 2602
+ },
+ "hakea_prostrata": {
+  "tp": 12978,
+  "n_pred": 29457,
+  "n_ref": 23486,
+  "F1": 49.02631131594356,
+  "N_gt4kb": 5385,
+  "n_span10": 4925,
+  "N_gt4kb_span10": 4289
+ },
+ "zizania_latifolia": {
+  "tp": 18767,
+  "n_pred": 30626,
+  "n_ref": 35671,
+  "F1": 56.614929785661495,
+  "N_gt4kb": 1460,
+  "n_span10": 1438,
+  "N_gt4kb_span10": 872
+ },
+ "themeda_triandra": {
+  "tp": 12305,
+  "n_pred": 29182,
+  "n_ref": 41205,
+  "F1": 34.9638427550542,
+  "N_gt4kb": 875,
+  "n_span10": 665,
+  "N_gt4kb_span10": 383
+ },
+ "juncus_effusus": {
+  "tp": 12131,
+  "n_pred": 20094,
+  "n_ref": 17779,
+  "F1": 64.06146859240091,
+  "N_gt4kb": 234,
+  "n_span10": 249,
+  "N_gt4kb_span10": 111
+ },
+ "rhynchospora_breviuscula": {
+  "tp": 12716,
+  "n_pred": 21744,
+  "n_ref": 19976,
+  "F1": 60.95877277085331,
+  "N_gt4kb": 734,
+  "n_span10": 768,
+  "N_gt4kb_span10": 452
+ },
+ "acorus_gramineus": {
+  "tp": 8450,
+  "n_pred": 19984,
+  "n_ref": 21365,
+  "F1": 40.87160511741517,
+  "N_gt4kb": 1726,
+  "n_span10": 1860,
+  "N_gt4kb_span10": 993
+ },
+ "amborella_trichopoda": {
+  "tp": 7055,
+  "n_pred": 19793,
+  "n_ref": 16467,
+  "F1": 38.91340319911748,
+  "N_gt4kb": 5956,
+  "n_span10": 5460,
+  "N_gt4kb_span10": 4717
+ }
+}

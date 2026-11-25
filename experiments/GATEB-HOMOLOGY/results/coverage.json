@@ -1,0 +1,244 @@
+{
+ "dryas_octopetala": {
+  "all": {
+   "n": 21467,
+   "any_cds": 85.23314855359389,
+   "cds_bp": 84.17900122522025,
+   "intron_exact": 84.84330257715558,
+   "all_introns": 66.00305412589786,
+   "n_multi": 17681,
+   "n_introns": 100576
+  },
+  "span10": {
+   "n": 718,
+   "any_cds": 88.3008356545961,
+   "cds_bp": 89.35326175237633,
+   "intron_exact": 89.97002349509843,
+   "all_introns": 54.87465181058496,
+   "n_multi": 718,
+   "n_introns": 12343
+  }
+ },
+ "eschscholzia_californica": {
+  "all": {
+   "n": 26580,
+   "any_cds": 72.53950338600451,
+   "cds_bp": 70.73401980742325,
+   "intron_exact": 72.0313975941886,
+   "all_introns": 49.342902414018084,
+   "n_multi": 21458,
+   "n_introns": 119627
+  },
+  "span10": {
+   "n": 983,
+   "any_cds": 82.90946083418108,
+   "cds_bp": 80.44553837407399,
+   "intron_exact": 79.12989817957421,
+   "all_introns": 38.555442522889116,
+   "n_multi": 983,
+   "n_introns": 16205
+  }
+ },
+ "akebia_trifoliata": {
+  "all": {
+   "n": 23926,
+   "any_cds": 73.6604530636128,
+   "cds_bp": 73.8424058014022,
+   "intron_exact": 72.55906428558635,
+   "all_introns": 48.10082355877215,
+   "n_multi": 20035,
+   "n_introns": 111658
+  },
+  "span10": {
+   "n": 3672,
+   "any_cds": 85.32135076252723,
+   "cds_bp": 82.74288567700144,
+   "intron_exact": 80.36690947440708,
+   "all_introns": 48.910675381263616,
+   "n_multi": 3672,
+   "n_introns": 40773
+  }
+ },
+ "hakea_prostrata": {
+  "all": {
+   "n": 23486,
+   "any_cds": 81.01847909392829,
+   "cds_bp": 81.0782067713773,
+   "intron_exact": 82.70381116125797,
+   "all_introns": 61.98435822726576,
+   "n_multi": 19563,
+   "n_introns": 111672
+  },
+  "span10": {
+   "n": 4925,
+   "any_cds": 91.71573604060913,
+   "cds_bp": 90.46307946346406,
+   "intron_exact": 89.41347020334601,
+   "all_introns": 65.92893401015229,
+   "n_multi": 4925,
+   "n_introns": 51046
+  }
+ },
+ "zizania_latifolia": {
+  "all": {
+   "n": 35671,
+   "any_cds": 70.27557399568276,
+   "cds_bp": 73.80645729737819,
+   "intron_exact": 69.61306183160374,
+   "all_introns": 49.36783515794906,
+   "n_multi": 27129,
+   "n_introns": 145217
+  },
+  "span10": {
+   "n": 1438,
+   "any_cds": 76.00834492350486,
+   "cds_bp": 75.09082989534531,
+   "intron_exact": 72.60267672354321,
+   "all_introns": 42.35048678720445,
+   "n_multi": 1438,
+   "n_introns": 21743
+  }
+ },
+ "themeda_triandra": {
+  "all": {
+   "n": 40992,
+   "any_cds": 46.45784543325527,
+   "cds_bp": 57.72934465815059,
+   "intron_exact": 70.59408566503116,
+   "all_introns": 43.48493355792626,
+   "n_multi": 26715,
+   "n_introns": 105574
+  },
+  "span10": {
+   "n": 665,
+   "any_cds": 84.06015037593986,
+   "cds_bp": 85.82455591316362,
+   "intron_exact": 86.21002723696157,
+   "all_introns": 51.72932330827068,
+   "n_multi": 665,
+   "n_introns": 9913
+  }
+ },
+ "juncus_effusus": {
+  "all": {
+   "n": 17779,
+   "any_cds": 84.88666404184713,
+   "cds_bp": 84.03540883627647,
+   "intron_exact": 81.53861564659921,
+   "all_introns": 55.2037085400888,
+   "n_multi": 15316,
+   "n_introns": 89847
+  },
+  "span10": {
+   "n": 249,
+   "any_cds": 86.74698795180723,
+   "cds_bp": 88.88740313022338,
+   "intron_exact": 83.82168271243198,
+   "all_introns": 22.08835341365462,
+   "n_multi": 249,
+   "n_introns": 4778
+  }
+ },
+ "rhynchospora_breviuscula": {
+  "all": {
+   "n": 19976,
+   "any_cds": 82.66920304365239,
+   "cds_bp": 80.43522914590322,
+   "intron_exact": 83.46035778554038,
+   "all_introns": 61.37097738963991,
+   "n_multi": 16718,
+   "n_introns": 94470
+  },
+  "span10": {
+   "n": 768,
+   "any_cds": 87.76041666666667,
+   "cds_bp": 85.03431817328857,
+   "intron_exact": 84.80036297640653,
+   "all_introns": 37.109375,
+   "n_multi": 768,
+   "n_introns": 11020
+  }
+ },
+ "acorus_gramineus": {
+  "all": {
+   "n": 21365,
+   "any_cds": 67.68546688509244,
+   "cds_bp": 73.92242787914071,
+   "intron_exact": 66.53038140236359,
+   "all_introns": 32.957641813227646,
+   "n_multi": 16148,
+   "n_introns": 84871
+  },
+  "span10": {
+   "n": 1860,
+   "any_cds": 82.84946236559139,
+   "cds_bp": 83.68753520956034,
+   "intron_exact": 71.9520697167756,
+   "all_introns": 20.376344086021504,
+   "n_multi": 1860,
+   "n_introns": 22950
+  }
+ },
+ "amborella_trichopoda": {
+  "all": {
+   "n": 16467,
+   "any_cds": 80.59148600230765,
+   "cds_bp": 80.59961615115499,
+   "intron_exact": 76.66240179841921,
+   "all_introns": 42.77532081490611,
+   "n_multi": 13793,
+   "n_introns": 83629
+  },
+  "span10": {
+   "n": 5460,
+   "any_cds": 90.0,
+   "cds_bp": 87.65427734104307,
+   "intron_exact": 80.80897549453793,
+   "all_introns": 39.35897435897436,
+   "n_multi": 5460,
+   "n_introns": 50805
+  }
+ },
+ "panel_pooled": {
+  "all": {
+   "n": 247709,
+   "any_cds": 71.72932755773913,
+   "cds_bp": 74.97400193166655,
+   "intron_exact": 75.74691469439168,
+   "all_introns": 50.86864450338206,
+   "n_multi": 194556,
+   "n_introns": 1047141
+  },
+  "span10": {
+   "n": 20738,
+   "any_cds": 87.26010222779439,
+   "cds_bp": 85.4089578677384,
+   "intron_exact": 81.79123754015299,
+   "all_introns": 46.470247854180734,
+   "n_multi": 20738,
+   "n_introns": 241576
+  }
+ },
+ "dev_arabidopsis_thaliana": {
+  "all": {
+   "n": 4277,
+   "any_cds": 86.41571194762685,
+   "cds_bp": 91.18432729908082,
+   "intron_exact": 88.07290745000884,
+   "all_introns": 70.0625,
+   "n_multi": 3200,
+   "n_introns": 16953
+  }
+ },
+ "dev_oryza_sativa": {
+  "all": {
+   "n": 1601,
+   "any_cds": 71.01811367895066,
+   "cds_bp": 71.07434282584884,
+   "intron_exact": 72.94782319707544,
+   "all_introns": 49.78687127024723,
+   "n_multi": 1173,
+   "n_introns": 6018
+  }
+ }
+}

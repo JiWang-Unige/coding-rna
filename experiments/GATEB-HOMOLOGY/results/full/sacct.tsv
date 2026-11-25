@@ -1,0 +1,15 @@
+5980560|idx_s1|LiuLiHe|16|billing=16,cpu=16,node=1|FAILED|828
+5980589|idx_s1|LiuLiHe|16|billing=16,cpu=16,node=1|COMPLETED|9
+5980590|qc_s1|ChaoBaiHe|16|billing=16,cpu=16,gres/gpu=1,node=1|COMPLETED|261
+5988225|idx_01|LiuLiHe|16|billing=16,cpu=16,node=1|COMPLETED|498
+5988226|idx_02|LiuLiHe|16|billing=16,cpu=16,node=1|COMPLETED|940
+5988227|idx_03|LiuLiHe|16|billing=16,cpu=16,node=1|COMPLETED|1043
+5988228|idx_04|LiuLiHe|16|billing=16,cpu=16,node=1|COMPLETED|776
+5988229|idx_05|LiuLiHe|16|billing=16,cpu=16,node=1|COMPLETED|981
+5988230|idx_06|LiuLiHe|16|billing=16,cpu=16,node=1|COMPLETED|844
+5988231|idx_07|LiuLiHe|16|billing=16,cpu=16,node=1|COMPLETED|738
+5988232|idx_08|LiuLiHe|16|billing=16,cpu=16,node=1|COMPLETED|867
+5988233|idx_09|LiuLiHe|16|billing=16,cpu=16,node=1|COMPLETED|758
+5988234|idx_10|LiuLiHe|16|billing=16,cpu=16,node=1|COMPLETED|1222
+5988235|idx_12|LiuLiHe|16|billing=16,cpu=16,node=1|COMPLETED|825
+5988450|qc_f|ChaoBaiHe|16|billing=16,cpu=16,gres/gpu=1,node=1|COMPLETED|5514

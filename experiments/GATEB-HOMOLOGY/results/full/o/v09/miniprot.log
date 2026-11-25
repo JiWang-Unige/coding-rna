@@ -1,0 +1,47 @@
+[M::mp_idx_restore@0.243*0.15] loaded the index
+[M::mp_mapopt_set_max_intron] set max intron size to 71873
+[M::mp_idx_print_stat] 2290472 distinct k-mers; mean occ of infrequent k-mers: 77.34; 4 frequent k-mers accounting for 106616 occurrences
+[M::worker_pipeline::9.198*14.40] mapped 4399 sequences
+[M::worker_pipeline::18.035*14.87] mapped 4270 sequences
+[M::worker_pipeline::26.350*14.87] mapped 4221 sequences
+[M::worker_pipeline::34.466*15.02] mapped 4305 sequences
+[M::worker_pipeline::43.683*15.18] mapped 3827 sequences
+[M::worker_pipeline::53.857*15.22] mapped 3784 sequences
+[M::worker_pipeline::62.655*15.26] mapped 3754 sequences
+[M::worker_pipeline::72.092*15.31] mapped 3658 sequences
+[M::worker_pipeline::81.558*15.23] mapped 3788 sequences
+[M::worker_pipeline::92.026*15.21] mapped 3608 sequences
+[M::worker_pipeline::100.739*15.21] mapped 3411 sequences
+[M::worker_pipeline::110.645*15.15] mapped 3405 sequences
+[M::worker_pipeline::133.623*15.21] mapped 4238 sequences
+[M::worker_pipeline::155.587*15.27] mapped 4191 sequences
+[M::worker_pipeline::167.652*15.29] mapped 4135 sequences
+[M::worker_pipeline::180.642*15.32] mapped 4127 sequences
+[M::worker_pipeline::195.166*15.36] mapped 4370 sequences
+[M::worker_pipeline::209.305*15.38] mapped 4501 sequences
+[M::worker_pipeline::222.297*15.40] mapped 4205 sequences
+[M::worker_pipeline::235.282*15.41] mapped 4346 sequences
+[M::worker_pipeline::249.607*15.41] mapped 4686 sequences
+[M::worker_pipeline::268.258*15.41] mapped 5296 sequences
+[M::worker_pipeline::287.160*15.41] mapped 5474 sequences
+[M::worker_pipeline::304.404*15.41] mapped 4924 sequences
+[M::worker_pipeline::328.681*15.40] mapped 5080 sequences
+[M::worker_pipeline::351.235*15.40] mapped 5269 sequences
+[M::worker_pipeline::372.054*15.40] mapped 4875 sequences
+[M::worker_pipeline::384.864*15.41] mapped 4375 sequences
+[M::worker_pipeline::395.426*15.40] mapped 4225 sequences
+[M::worker_pipeline::406.012*15.41] mapped 4266 sequences
+[M::worker_pipeline::416.587*15.41] mapped 4489 sequences
+[M::worker_pipeline::427.006*15.41] mapped 4213 sequences
+[M::worker_pipeline::445.930*15.41] mapped 4267 sequences
+[M::worker_pipeline::466.479*15.42] mapped 3963 sequences
+[M::worker_pipeline::482.535*15.43] mapped 4172 sequences
+[M::worker_pipeline::499.529*15.44] mapped 3964 sequences
+[M::worker_pipeline::515.544*15.43] mapped 4145 sequences
+[M::worker_pipeline::530.236*15.44] mapped 4139 sequences
+[M::worker_pipeline::542.307*15.43] mapped 4317 sequences
+[M::worker_pipeline::554.901*15.44] mapped 4273 sequences
+[M::worker_pipeline::564.758*15.44] mapped 3430 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: miniprot -I -ut16 --outn=1 --aln /work/home/hhbgroup02/.cache/fontconfig-x2/g14/tmp/c09/genome.mpi /work/home/hhbgroup02/.cache/fontconfig-x2/g14/p/p09.faa.gz
+[M::main] Real time: 564.770 sec; CPU: 8718.592 sec; Peak RSS: 5.477 GB
