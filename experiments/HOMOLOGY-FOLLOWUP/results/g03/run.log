@@ -1,0 +1,35 @@
+DEV built 7338 4385 1470 1483 25s
+DEV select {"MBR:chain_map": 73.61, "MBR:junction": 73.81, "MBR:gene_event": 73.27, "P0": 73.74, "P1": 73.67, "P2": 73.67, "viterbi": 70.68, "oracle64": 81.9, "n": 1470}
+MBR best junction B* MBR:junction
+{
+ "B_star": "MBR:junction",
+ "mbr": "MBR:junction",
+ "c2_1": {
+  "R_viterbi": 56.431334840133765,
+  "R_mbr": 58.64041000832705,
+  "gain": 2.209075168193287,
+  "gain_ci": [
+   1.5538404686061293,
+   2.877808949160902
+  ],
+  "H_gain": -0.45944020155894805,
+  "H_gain_ci": [
+   -1.0218680615699522,
+   0.07057830092117941
+  ],
+  "verdict": "GO"
+ },
+ "c1_0b": {
+  "R_oracle": 68.2496684598473,
+  "R_bstar": 58.64041000832705,
+  "gain_oracle_over_bstar": 9.609258451520247,
+  "ci": [
+   8.717960664578309,
+   10.592884883971946
+  ],
+  "passed": true,
+  "g09_label": "GO"
+ }
+}
+done 133s
+ok
