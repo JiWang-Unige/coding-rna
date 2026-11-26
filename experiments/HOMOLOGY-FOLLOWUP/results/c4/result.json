@@ -1,0 +1,65 @@
+{
+ "module": "C4",
+ "decision": "NO-GO",
+ "thresholds": {
+  "short_single": -1.400270636077039,
+  "short_multi": -0.8025775921123568,
+  "long_single": -1.602063410449773,
+  "long_multi": -1.1249857586517464
+ },
+ "fallback": {
+  "short_single": true,
+  "short_multi": false,
+  "long_single": false,
+  "long_multi": false
+ },
+ "dev": {
+  "n_cand": {
+   "short_single": 63,
+   "short_multi": 165,
+   "long_single": 1568,
+   "long_multi": 5070
+  },
+  "F1_unfiltered": 73.86597231739071,
+  "F1_global": 74.79333053103545,
+  "F1_c4": 75.07098239636571,
+  "recall_global": 69.0734989648033,
+  "recall_c4": 68.4265010351967
+ },
+ "panel": {
+  "median_dF1": 0.16583782783867917,
+  "CI95": [
+   0.10238763022107325,
+   0.23212141128322025
+  ],
+  "pooled": {
+   "F1_global": 56.12145494367272,
+   "F1_c4": 56.44540444116104,
+   "recall_global": 51.47062382523536,
+   "recall_c4": 50.54170263227951,
+   "precision_global": 61.69626409967558,
+   "precision_c4": 63.910721663155854,
+   "dRecall": -0.9289211929558476
+  },
+  "n_species_not_worse": 9
+ },
+ "verdict": {
+  "effect_ge_0p75": false,
+  "ci_lower_gt_0": true,
+  "recall_guard_ok": false,
+  "decision": "NO-GO"
+ },
+ "cau": {
+  "jobs": {
+   "smoke": 6002995,
+   "encode": 6003007,
+   "posterior": [
+    6003046,
+    6003047,
+    6003048,
+    6003049
+   ]
+  },
+  "est_cost_cny": 1.1
+ }
+}

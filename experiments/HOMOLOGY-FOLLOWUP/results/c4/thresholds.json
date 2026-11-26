@@ -1,0 +1,106 @@
+{
+ "objective": "pooled DEV exact-chain F1 = 200*TP/(pred+ref), Dinkelbach; thresholds at observed log_p values; fallback < 100 candidates -> global",
+ "global_thr": -1.400270636077039,
+ "thresholds": {
+  "short_single": -1.400270636077039,
+  "short_multi": -0.8025775921123568,
+  "long_single": -1.602063410449773,
+  "long_multi": -1.1249857586517464
+ },
+ "fallback": {
+  "short_single": true,
+  "short_multi": false,
+  "long_single": false,
+  "long_multi": false
+ },
+ "n_cand": {
+  "short_single": 63,
+  "short_multi": 165,
+  "long_single": 1568,
+  "long_multi": 5070
+ },
+ "n_ref": 7728,
+ "per_seq": {
+  "NC_003074.8": {
+   "n_ref": 5437,
+   "n_cand": 4919,
+   "hits": 3903
+  },
+  "NC_089041.1": {
+   "n_ref": 2291,
+   "n_cand": 1947,
+   "hits": 1487
+  }
+ },
+ "hits_by_stratum": {
+  "short_single": 45,
+  "short_multi": 121,
+  "long_single": 1337,
+  "long_multi": 3887
+ },
+ "F1_unfiltered": 73.86597231739071,
+ "F1_global_frozen": 74.79333053103545,
+ "F1_c4_fit": 75.07098239636571,
+ "recall_global": 69.0734989648033,
+ "recall_c4": 68.4265010351967,
+ "kept_frac_global": 0.9533935333527527,
+ "kept_frac_c4": 0.9263035246140402,
+ "fit_history": [
+  74.79333053103545,
+  75.07098239636571
+ ],
+ "per_stratum": {
+  "short_single": {
+   "n": 63,
+   "hits": 45,
+   "precision": 71.42857142857143,
+   "kept_global": 63,
+   "kept_c4": 63,
+   "hits_kept_global": 45,
+   "hits_kept_c4": 45
+  },
+  "short_multi": {
+   "n": 165,
+   "hits": 121,
+   "precision": 73.33333333333333,
+   "kept_global": 154,
+   "kept_c4": 140,
+   "hits_kept_global": 120,
+   "hits_kept_c4": 117
+  },
+  "long_single": {
+   "n": 1568,
+   "hits": 1337,
+   "precision": 85.26785714285714,
+   "kept_global": 1546,
+   "kept_c4": 1549,
+   "hits_kept_global": 1331,
+   "hits_kept_c4": 1333
+  },
+  "long_multi": {
+   "n": 5070,
+   "hits": 3887,
+   "precision": 76.66666666666667,
+   "kept_global": 4783,
+   "kept_c4": 4608,
+   "hits_kept_global": 3842,
+   "hits_kept_c4": 3793
+  }
+ },
+ "per_species": {
+  "NC_003074.8": {
+   "F1_unfiltered": 75.3765932792584,
+   "F1_global": 76.20357634112793,
+   "F1_c4": 76.5115354017502
+  },
+  "NC_089041.1": {
+   "F1_unfiltered": 70.17461066540821,
+   "F1_global": 71.2890625,
+   "F1_c4": 71.47817460317461
+  }
+ },
+ "diag_global_refit": {
+  "thr": -1.1268219310586574,
+  "F1": 75.04615821616248
+ }
+}

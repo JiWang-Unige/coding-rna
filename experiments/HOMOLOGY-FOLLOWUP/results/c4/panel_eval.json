@@ -1,0 +1,147 @@
+{
+ "thresholds": {
+  "short_single": -1.400270636077039,
+  "short_multi": -0.8025775921123568,
+  "long_single": -1.602063410449773,
+  "long_multi": -1.1249857586517464
+ },
+ "per_species": {
+  "dryas_octopetala": {
+   "n_ref": 21467,
+   "F1_global": 71.15518524743679,
+   "F1_c4": 71.34477196069805,
+   "dF1": 0.18958671326126364,
+   "recall_global": 69.02222015186099,
+   "recall_c4": 67.98807471933665,
+   "kept_global": 20180,
+   "kept_c4": 19447,
+   "n_blocks": 234
+  },
+  "eschscholzia_californica": {
+   "n_ref": 26580,
+   "F1_global": 69.24140109781621,
+   "F1_c4": 69.30732803595794,
+   "dF1": 0.0659269381417289,
+   "recall_global": 65.96689240030098,
+   "recall_c4": 64.97366440933033,
+   "kept_global": 24066,
+   "kept_c4": 23256,
+   "n_blocks": 382
+  },
+  "akebia_trifoliata": {
+   "n_ref": 23926,
+   "F1_global": 58.50058090530104,
+   "F1_c4": 59.21556647004912,
+   "dF1": 0.7149855647480763,
+   "recall_global": 53.66546852796122,
+   "recall_c4": 52.65819610465602,
+   "kept_global": 19971,
+   "kept_c4": 18627,
+   "n_blocks": 612
+  },
+  "hakea_prostrata": {
+   "n_ref": 23486,
+   "F1_global": 56.70522320621724,
+   "F1_c4": 57.676426426426424,
+   "dF1": 0.9712032202091834,
+   "recall_global": 53.43608958528485,
+   "recall_c4": 52.33756280337222,
+   "kept_global": 20778,
+   "kept_c4": 19138,
+   "n_blocks": 669
+  },
+  "zizania_latifolia": {
+   "n_ref": 35671,
+   "F1_global": 58.33834087099529,
+   "F1_c4": 58.43207428543793,
+   "dF1": 0.09373341444263872,
+   "recall_global": 51.71147430685991,
+   "recall_c4": 50.80597684393485,
+   "kept_global": 27567,
+   "kept_c4": 26360,
+   "n_blocks": 545
+  },
+  "themeda_triandra": {
+   "n_ref": 41205,
+   "F1_global": 35.92953590270947,
+   "F1_c4": 35.86127413068863,
+   "dF1": -0.06826177202083983,
+   "recall_global": 29.253731343283583,
+   "recall_c4": 28.695546656959106,
+   "kept_global": 25893,
+   "kept_c4": 24738,
+   "n_blocks": 742
+  },
+  "juncus_effusus": {
+   "n_ref": 17779,
+   "F1_global": 65.3527940408455,
+   "F1_c4": 65.41102609378065,
+   "dF1": 0.05823205293515343,
+   "recall_global": 66.8654030035435,
+   "recall_c4": 65.63361268912762,
+   "kept_global": 18602,
+   "kept_c4": 17900,
+   "n_blocks": 248
+  },
+  "rhynchospora_breviuscula": {
+   "n_ref": 19976,
+   "F1_global": 62.50125162711525,
+   "F1_c4": 62.64334056953135,
+   "dF1": 0.1420889424160947,
+   "recall_global": 62.49499399279135,
+   "recall_c4": 61.393672406888264,
+   "kept_global": 19972,
+   "kept_c4": 19179,
+   "n_blocks": 372
+  },
+  "acorus_gramineus": {
+   "n_ref": 21365,
+   "F1_global": 42.77292237679061,
+   "F1_c4": 42.98477479382533,
+   "dF1": 0.21185241703472002,
+   "recall_global": 38.712848116077694,
+   "recall_c4": 38.05757079335361,
+   "kept_global": 17309,
+   "kept_c4": 16467,
+   "n_blocks": 294
+  },
+  "amborella_trichopoda": {
+   "n_ref": 16467,
+   "F1_global": 46.42955801104972,
+   "F1_c4": 47.68748176247447,
+   "dF1": 1.257923751424748,
+   "recall_global": 40.82710876298051,
+   "recall_c4": 39.69757697212607,
+   "kept_global": 12493,
+   "kept_c4": 10949,
+   "n_blocks": 697
+  }
+ },
+ "pooled": {
+  "F1_global": 56.12145494367272,
+  "F1_c4": 56.44540444116104,
+  "recall_global": 51.47062382523536,
+  "recall_c4": 50.54170263227951,
+  "precision_global": 61.69626409967558,
+  "precision_c4": 63.910721663155854,
+  "dRecall": -0.9289211929558476
+ },
+ "median_dF1": 0.16583782783867917,
+ "n_species_not_worse": 9,
+ "bootstrap": {
+  "draws": 2000,
+  "seed": 20261125,
+  "block_bp": 1000000,
+  "CI95": [
+   0.10238763022107325,
+   0.23212141128322025
+  ],
+  "mean": 0.16553691933680736
+ },
+ "verdict": {
+  "effect_ge_0p75": false,
+  "ci_lower_gt_0": true,
+  "recall_guard_ok": false,
+  "decision": "NO-GO"
+ }
+}
