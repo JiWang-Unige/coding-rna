@@ -1,0 +1,160 @@
+{
+ "params": {
+  "max_shift": 30,
+  "min_intron": 20,
+  "min_exon": 3,
+  "donors": [
+   "GT",
+   "GC"
+  ],
+  "acceptor": "AG"
+ },
+ "stats": {
+  "cand_shifts": 3364500,
+  "rej_motif": 3146293,
+  "rej_frame": 141445,
+  "rej_orf": 9232,
+  "no_competitor": 19503,
+  "rej_annotated": 650,
+  "rej_geometry": 1383,
+  "dup_across_isoforms": 10,
+  "skipped_true_noncanonical": 113
+ },
+ "n_groups": 36562,
+ "subsets": {
+  "fit": {
+   "groups": 22005,
+   "genes": 3234,
+   "windows": 3234,
+   "pairs": 39484,
+   "by_species": {
+    "arabidopsis_thaliana": 15819,
+    "oryza_sativa": 6186
+   },
+   "by_role": {
+    "donor": 12438,
+    "acceptor": 9567
+   },
+   "competitors_per_group": {
+    "1": 11208,
+    "2": 6386,
+    "3": 2829,
+    "4": 1102,
+    "5": 335,
+    "6": 102,
+    "7": 27,
+    "8": 13,
+    "9": 2,
+    "11": 1
+   },
+   "abs_offset_pairs": {
+    "3": 1850,
+    "6": 3813,
+    "9": 4011,
+    "12": 4105,
+    "15": 4047,
+    "18": 4271,
+    "21": 4424,
+    "24": 4196,
+    "27": 4443,
+    "30": 4324
+   },
+   "groups_with_3nt": 1823,
+   "groups_3nt_only": 586,
+   "donors_3nt": 935,
+   "acceptors_3nt": 888
+  },
+  "select": {
+   "groups": 7075,
+   "genes": 1041,
+   "windows": 1041,
+   "pairs": 12590,
+   "by_species": {
+    "arabidopsis_thaliana": 5257,
+    "oryza_sativa": 1818
+   },
+   "by_role": {
+    "donor": 4095,
+    "acceptor": 2980
+   },
+   "competitors_per_group": {
+    "1": 3594,
+    "2": 2110,
+    "3": 898,
+    "4": 341,
+    "5": 90,
+    "6": 29,
+    "7": 10,
+    "8": 3
+   },
+   "abs_offset_pairs": {
+    "3": 589,
+    "6": 1267,
+    "9": 1258,
+    "12": 1266,
+    "15": 1329,
+    "18": 1367,
+    "21": 1412,
+    "24": 1379,
+    "27": 1345,
+    "30": 1378
+   },
+   "groups_with_3nt": 588,
+   "groups_3nt_only": 175,
+   "donors_3nt": 323,
+   "acceptors_3nt": 265
+  },
+  "gate": {
+   "groups": 7482,
+   "genes": 1108,
+   "windows": 1108,
+   "pairs": 13406,
+   "by_species": {
+    "arabidopsis_thaliana": 5603,
+    "oryza_sativa": 1879
+   },
+   "by_role": {
+    "donor": 4314,
+    "acceptor": 3168
+   },
+   "competitors_per_group": {
+    "1": 3831,
+    "2": 2146,
+    "3": 987,
+    "4": 342,
+    "5": 121,
+    "6": 41,
+    "7": 9,
+    "8": 5
+   },
+   "abs_offset_pairs": {
+    "3": 596,
+    "6": 1310,
+    "9": 1372,
+    "12": 1463,
+    "15": 1348,
+    "18": 1447,
+    "21": 1485,
+    "24": 1454,
+    "27": 1492,
+    "30": 1439
+   },
+   "groups_with_3nt": 590,
+   "groups_3nt_only": 200,
+   "donors_3nt": 302,
+   "acceptors_3nt": 288
+  }
+ },
+ "overall_abs_offset_pairs": {
+  "3": 3035,
+  "6": 6390,
+  "9": 6641,
+  "12": 6834,
+  "15": 6724,
+  "18": 7085,
+  "21": 7321,
+  "24": 7029,
+  "27": 7280,
+  "30": 7141
+ }
+}

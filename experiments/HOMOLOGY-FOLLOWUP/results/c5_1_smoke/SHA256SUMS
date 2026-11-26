@@ -1,0 +1,6 @@
+c57988573e033a45c30b83239efc0061d8a55ffa52c20c5179fc6b8dfe3eb0a5  ../../scripts/c5_1_common.py
+be73b8293e403897d4291c95e773a765acb391b76868b36213002ccd20a29c05  ../../scripts/c5_1_extract.py
+32fe288d82ce82c8d2362c6d8b6f2e211b2f1d6c747898fd4dd69f5de474f883  ../../scripts/c5_1_groups.py
+72e470f8046159bf6e59d6dccf0d24b69e44e65b8e5ac1e0369aeef2493c2eb7  ../../scripts/c5_1_probe.py
+b39e46e7a62f0e1e298c3587a44b4f8ecec38b7ab12ee681e64e30fba2c6e130  ../../scripts/c5_1_reduce.py
+b2ef2d6ec55216847456bba19addcaaa8225ee7a3173e8336c7b2fc920d4a8bd  ../c5_1/groups.json.gz

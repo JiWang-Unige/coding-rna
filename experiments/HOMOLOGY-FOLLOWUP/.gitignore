@@ -6,3 +6,5 @@ results/c1_1_smoke/enum/*.tsv
 results/homology/d0_labels_full.tsv
 results/c1_1_scores/out.tgz
 results/c1_1_scores/out/*/*.tsv
+results/c5_1_smoke/out/
+results/c5_1/features.npz
