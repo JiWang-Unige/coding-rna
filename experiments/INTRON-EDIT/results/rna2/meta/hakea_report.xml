@@ -1,0 +1,1313 @@
+<?xml version="1.0"?>
+<AnnotationReports>
+  <BuildInfo>
+  <Taxid>1136207</Taxid>
+  <ScientificName>Hakea prostrata</ScientificName>
+  <FreezeDate>Oct 1 2026</FreezeDate>
+  <FreezeDateId>20261001</FreezeDateId>
+  <AssemblyForReport>GCF_041222555.1</AssemblyForReport>
+  <FullAnnotationName>GCF_041222555.1-RS_2026_10</FullAnnotationName>
+  <AnnotationName>RS_2026_10</AnnotationName>
+  <IdLoadDate>Oct 2 2026</IdLoadDate>
+  <SoftwareMajorVersion>10</SoftwareMajorVersion>
+  <SoftwareMinorVersion>6</SoftwareMinorVersion>
+  <MaskingSoftware>rfam_rrna,windowmasker</MaskingSoftware>
+  <FtpSite>ftp://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1136207/GCF_041222555.1-RS_2026_10</FtpSite>
+</BuildInfo>
+  <BUSCOAnalysis>
+  <BUSCOVersion>5.7.1</BUSCOVersion>
+  <BUSCOLineage>embryophyta_odb10</BUSCOLineage>
+  <BUSCOGroups_Count>1614</BUSCOGroups_Count>
+  <CurrentAssembly AnnotationRelease="RS_2026_10">
+    <BUSCOScores Accession="GCF_041222555.1" Organism="Hakea prostrata" Taxid="1136207">
+      <Complete>98.6</Complete>
+      <Single_copy>90.9</Single_copy>
+      <Duplicated>7.7</Duplicated>
+      <Fragmented>0.7</Fragmented>
+      <Missing>0.7</Missing>
+    </BUSCOScores>
+  </CurrentAssembly>
+  <Comparison>
+    <BUSCOScores Accession="GCF_041429995.1" Organism="Eschscholzia californica" Taxid="3467" AnnotationRelease="RS_2026_07" Category="high scoring for lineage">
+      <Complete>99.1</Complete>
+      <Single_copy>93.4</Single_copy>
+      <Duplicated>5.7</Duplicated>
+      <Fragmented>0.4</Fragmented>
+      <Missing>0.6</Missing>
+    </BUSCOScores>
+    <BUSCOScores Accession="GCF_055504915.1" Organism="Nelumbo nucifera" Taxid="4432" AnnotationRelease="RS_2026_09" Category="high scoring for lineage">
+      <Complete>98.9</Complete>
+      <Single_copy>94.1</Single_copy>
+      <Duplicated>4.8</Duplicated>
+      <Fragmented>0.3</Fragmented>
+      <Missing>0.7</Missing>
+    </BUSCOScores>
+    <BUSCOScores Accession="GCF_017979445.1" Organism="Akebia trifoliata" Taxid="155132" AnnotationRelease="RS_2026_07" Category="median scoring for lineage">
+      <Complete>97.8</Complete>
+      <Single_copy>92.9</Single_copy>
+      <Duplicated>4.9</Duplicated>
+      <Fragmented>0.7</Fragmented>
+      <Missing>1.4</Missing>
+    </BUSCOScores>
+  </Comparison>
+</BUSCOAnalysis>
+  <AssembliesReport target_set_accession="GCF_061340915.1">
+  <FullAssembly>
+    <Name>UWA_Hpros_2</Name>
+    <Accession>GCF_041222555.1</Accession>
+    <IsReference>Yes</IsReference>
+    <SubmitterOrganization>Finnegan Lab, School of Biological Sciences, University of Western Australia</SubmitterOrganization>
+    <SubmitterDate>02-18-2025</SubmitterDate>
+    <AssemblyContents>
+      <Chromosomes>11</Chromosomes>
+      <UnplacedScaffolds/>
+    </AssemblyContents>
+    <Units>
+      <AssemblyUnit>
+        <Name>Primary Assembly</Name>
+        <Accession>GCF_041222575.1</Accession>
+        <IsPrimary>Yes</IsPrimary>
+        <Type>HaploidUnit</Type>
+      </AssemblyUnit>
+    </Units>
+  </FullAssembly>
+</AssembliesReport>
+  <AnnotationComparisonStats QueryAnnotationId="100">
+  <AssemblyPair QueryAssembly="UWA_Hpros_2" TargetAssembly="" QueryAccession="GCF_041222555.1" TargetAccession="">
+    <CountsByFeatureType feature_type="gene">
+      <Counts category="Current-novel">31843</Counts>
+    </CountsByFeatureType>
+    <CountsByFeatureType feature_type="all coding transcript/protein">
+      <Counts category="Current-novel">34200</Counts>
+    </CountsByFeatureType>
+    <CountsByFeatureType feature_type="known coding transcript/protein"/>
+    <CountsByFeatureType feature_type="model coding transcript/protein">
+      <Counts category="Current-novel">34200</Counts>
+    </CountsByFeatureType>
+    <CountsByFeatureType feature_type="all non-coding transcripts">
+      <Counts category="Current-novel">5806</Counts>
+    </CountsByFeatureType>
+    <CountsByFeatureType feature_type="known non-coding transcripts"/>
+    <CountsByFeatureType feature_type="model non-coding transcripts">
+      <Counts category="Current-novel">5806</Counts>
+    </CountsByFeatureType>
+  </AssemblyPair>
+</AnnotationComparisonStats>
+  <FeatureCounts>
+  <OverallCounts>
+    <Counts feature_type="genes">
+      <Total>31843</Total>
+      <Subcount subtype="other">0</Subcount>
+      <Subcount subtype="non-transcribed pseudo">3222</Subcount>
+      <Subcount subtype="transcribed pseudo">871</Subcount>
+      <Subcount subtype="has variants">6137</Subcount>
+      <Subcount subtype="partial">118</Subcount>
+      <Subcount subtype="Ig TCR segment">0</Subcount>
+      <Subcount subtype="non coding">3562</Subcount>
+      <Subcount subtype="protein coding">24188</Subcount>
+      <Subcount subtype="major correction">834</Subcount>
+      <Subcount subtype="minor correction">38</Subcount>
+      <Subcount subtype="premature stop">99</Subcount>
+      <Subcount subtype="has frameshifts">767</Subcount>
+      <Subcount subtype="with orthologs to Arabidopsis thaliana">6108</Subcount>
+    </Counts>
+    <Counts feature_type="mRNAs">
+      <Total>34200</Total>
+      <Subcount subtype="exon &lt;= 3nt">7</Subcount>
+      <Subcount subtype="partial">128</Subcount>
+      <Subcount subtype="correction">826</Subcount>
+      <Subcount subtype="model RefSeq">34200</Subcount>
+      <Subcount subtype="known RefSeq">0</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">30445</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">2998</Subcount>
+      <Subcount subtype="has gaps">59</Subcount>
+      <Subcount subtype="model RefSeq with correction">826</Subcount>
+    </Counts>
+    <Counts feature_type="non-coding RNAs">
+      <Total>6007</Total>
+      <Subcount subtype="exon &lt;= 3nt">0</Subcount>
+      <Subcount subtype="partial">7</Subcount>
+      <Subcount subtype="correction">6</Subcount>
+      <Subcount subtype="model RefSeq">4821</Subcount>
+      <Subcount subtype="known RefSeq">0</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">3363</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">0</Subcount>
+      <Subcount subtype="has gaps">6</Subcount>
+    </Counts>
+    <Counts feature_type="pseudo transcripts">
+      <Total>985</Total>
+      <Subcount subtype="exon &lt;= 3nt">0</Subcount>
+      <Subcount subtype="partial">0</Subcount>
+      <Subcount subtype="correction">3</Subcount>
+      <Subcount subtype="model RefSeq">985</Subcount>
+      <Subcount subtype="known RefSeq">0</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">814</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">0</Subcount>
+      <Subcount subtype="has gaps">3</Subcount>
+    </Counts>
+    <Counts feature_type="CDSs">
+      <Total>34200</Total>
+      <Subcount subtype="exon &lt;= 3nt">393</Subcount>
+      <Subcount subtype="partial">121</Subcount>
+      <Subcount subtype="correction">819</Subcount>
+      <Subcount subtype="model RefSeq">34200</Subcount>
+      <Subcount subtype="known RefSeq">0</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">30445</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">3060</Subcount>
+      <Subcount subtype="model RefSeq with correction">819</Subcount>
+      <Subcount subtype="major correction">834</Subcount>
+      <Subcount subtype="minor correction">51</Subcount>
+      <Subcount subtype="premature stop">99</Subcount>
+      <Subcount subtype="has frameshifts">767</Subcount>
+    </Counts>
+  </OverallCounts>
+  <AssemblyCounts Accession="GCF_041222555.1" Type="full assembly">
+    <Counts feature_type="genes">
+      <Total>31843</Total>
+      <Subcount subtype="other">0</Subcount>
+      <Subcount subtype="non-transcribed pseudo">3222</Subcount>
+      <Subcount subtype="transcribed pseudo">871</Subcount>
+      <Subcount subtype="has variants">6137</Subcount>
+      <Subcount subtype="partial">118</Subcount>
+      <Subcount subtype="Ig TCR segment">0</Subcount>
+      <Subcount subtype="non coding">3562</Subcount>
+      <Subcount subtype="protein coding">24188</Subcount>
+      <Subcount subtype="multiply placed">0</Subcount>
+      <Subcount subtype="major correction">834</Subcount>
+      <Subcount subtype="minor correction">38</Subcount>
+      <Subcount subtype="premature stop">99</Subcount>
+      <Subcount subtype="has frameshifts">767</Subcount>
+      <Subcount subtype="with orthologs to Arabidopsis thaliana">6108</Subcount>
+    </Counts>
+    <Counts feature_type="mRNAs">
+      <Total>34200</Total>
+      <Subcount subtype="exon &lt;= 3nt">7</Subcount>
+      <Subcount subtype="partial">128</Subcount>
+      <Subcount subtype="correction">826</Subcount>
+      <Subcount subtype="model RefSeq">34200</Subcount>
+      <Subcount subtype="known RefSeq">0</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">30445</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">2998</Subcount>
+      <Subcount subtype="multiply placed">0</Subcount>
+      <Subcount subtype="has gaps">59</Subcount>
+      <Subcount subtype="model RefSeq with correction">826</Subcount>
+    </Counts>
+    <Counts feature_type="non-coding RNAs">
+      <Total>6007</Total>
+      <Subcount subtype="exon &lt;= 3nt">0</Subcount>
+      <Subcount subtype="partial">7</Subcount>
+      <Subcount subtype="correction">6</Subcount>
+      <Subcount subtype="model RefSeq">4821</Subcount>
+      <Subcount subtype="known RefSeq">0</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">3363</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">0</Subcount>
+      <Subcount subtype="multiply placed">0</Subcount>
+      <Subcount subtype="has gaps">6</Subcount>
+    </Counts>
+    <Counts feature_type="pseudo transcripts">
+      <Total>985</Total>
+      <Subcount subtype="exon &lt;= 3nt">0</Subcount>
+      <Subcount subtype="partial">0</Subcount>
+      <Subcount subtype="correction">3</Subcount>
+      <Subcount subtype="model RefSeq">985</Subcount>
+      <Subcount subtype="known RefSeq">0</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">814</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">0</Subcount>
+      <Subcount subtype="multiply placed">0</Subcount>
+      <Subcount subtype="has gaps">3</Subcount>
+    </Counts>
+    <Counts feature_type="CDSs">
+      <Total>34200</Total>
+      <Subcount subtype="exon &lt;= 3nt">393</Subcount>
+      <Subcount subtype="partial">121</Subcount>
+      <Subcount subtype="correction">819</Subcount>
+      <Subcount subtype="model RefSeq">34200</Subcount>
+      <Subcount subtype="known RefSeq">0</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">30445</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">3060</Subcount>
+      <Subcount subtype="model RefSeq with correction">819</Subcount>
+      <Subcount subtype="major correction">834</Subcount>
+      <Subcount subtype="minor correction">51</Subcount>
+      <Subcount subtype="premature stop">99</Subcount>
+      <Subcount subtype="has frameshifts">767</Subcount>
+    </Counts>
+  </AssemblyCounts>
+  <AssemblyCounts Accession="GCF_041222575.1" Type="assembly unit">
+    <Counts feature_type="genes">
+      <Total>31843</Total>
+      <Subcount subtype="other">0</Subcount>
+      <Subcount subtype="non-transcribed pseudo">3222</Subcount>
+      <Subcount subtype="transcribed pseudo">871</Subcount>
+      <Subcount subtype="has variants">6137</Subcount>
+      <Subcount subtype="partial">118</Subcount>
+      <Subcount subtype="Ig TCR segment">0</Subcount>
+      <Subcount subtype="non coding">3562</Subcount>
+      <Subcount subtype="protein coding">24188</Subcount>
+      <Subcount subtype="major correction">834</Subcount>
+      <Subcount subtype="minor correction">38</Subcount>
+      <Subcount subtype="premature stop">99</Subcount>
+      <Subcount subtype="has frameshifts">767</Subcount>
+      <Subcount subtype="with orthologs to Arabidopsis thaliana">6108</Subcount>
+    </Counts>
+    <Counts feature_type="mRNAs">
+      <Total>34200</Total>
+      <Subcount subtype="exon &lt;= 3nt">7</Subcount>
+      <Subcount subtype="partial">128</Subcount>
+      <Subcount subtype="correction">826</Subcount>
+      <Subcount subtype="model RefSeq">34200</Subcount>
+      <Subcount subtype="known RefSeq">0</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">30445</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">2998</Subcount>
+      <Subcount subtype="has gaps">59</Subcount>
+      <Subcount subtype="model RefSeq with correction">826</Subcount>
+    </Counts>
+    <Counts feature_type="non-coding RNAs">
+      <Total>6007</Total>
+      <Subcount subtype="exon &lt;= 3nt">0</Subcount>
+      <Subcount subtype="partial">7</Subcount>
+      <Subcount subtype="correction">6</Subcount>
+      <Subcount subtype="model RefSeq">4821</Subcount>
+      <Subcount subtype="known RefSeq">0</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">3363</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">0</Subcount>
+      <Subcount subtype="has gaps">6</Subcount>
+    </Counts>
+    <Counts feature_type="pseudo transcripts">
+      <Total>985</Total>
+      <Subcount subtype="exon &lt;= 3nt">0</Subcount>
+      <Subcount subtype="partial">0</Subcount>
+      <Subcount subtype="correction">3</Subcount>
+      <Subcount subtype="model RefSeq">985</Subcount>
+      <Subcount subtype="known RefSeq">0</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">814</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">0</Subcount>
+      <Subcount subtype="has gaps">3</Subcount>
+    </Counts>
+    <Counts feature_type="CDSs">
+      <Total>34200</Total>
+      <Subcount subtype="exon &lt;= 3nt">393</Subcount>
+      <Subcount subtype="partial">121</Subcount>
+      <Subcount subtype="correction">819</Subcount>
+      <Subcount subtype="model RefSeq">34200</Subcount>
+      <Subcount subtype="known RefSeq">0</Subcount>
+      <Subcount subtype="known RefSeq with correction">0</Subcount>
+      <Subcount subtype="fully supported">30445</Subcount>
+      <Subcount subtype="ab initio &gt; 5%">3060</Subcount>
+      <Subcount subtype="model RefSeq with correction">819</Subcount>
+      <Subcount subtype="major correction">834</Subcount>
+      <Subcount subtype="minor correction">51</Subcount>
+      <Subcount subtype="premature stop">99</Subcount>
+      <Subcount subtype="has frameshifts">767</Subcount>
+    </Counts>
+  </AssemblyCounts>
+</FeatureCounts>
+  <FeatureStats>
+  <OverallStats>
+    <TranscriptsPerGene>
+      <Min>1</Min>
+      <Max>32</Max>
+      <Mean>1.46894</Mean>
+      <Median>1</Median>
+    </TranscriptsPerGene>
+    <ExonsPerTranscript>
+      <Min>1</Min>
+      <Max>80</Max>
+      <Mean>6.64565</Mean>
+      <Median>5</Median>
+    </ExonsPerTranscript>
+    <LengthStats category="All transcripts">
+      <Count>40207</Count>
+      <Min>63</Min>
+      <Max>43112</Max>
+      <Mean>2241.67</Mean>
+      <Median>1919</Median>
+    </LengthStats>
+    <LengthStats category="CDSs">
+      <Count>34200</Count>
+      <Min>114</Min>
+      <Max>16440</Max>
+      <Mean>1486.07</Mean>
+      <Median>1236</Median>
+    </LengthStats>
+    <LengthStats category="Genes">
+      <Count>27750</Count>
+      <Min>63</Min>
+      <Max>173507</Max>
+      <Mean>8358.5</Mean>
+      <Median>3823</Median>
+    </LengthStats>
+    <LengthStats category="RNase_MRP_RNA">
+      <Count>5</Count>
+      <Min>207</Min>
+      <Max>222</Max>
+      <Mean>213.6</Mean>
+      <Median>213</Median>
+    </LengthStats>
+    <LengthStats category="SRP_RNA">
+      <Count>78</Count>
+      <Min>292</Min>
+      <Max>315</Max>
+      <Mean>302.987</Mean>
+      <Median>303</Median>
+    </LengthStats>
+    <LengthStats category="Single-exon transcripts">
+      <Count>3304</Count>
+      <Min>228</Min>
+      <Max>18687</Max>
+      <Mean>1437.35</Mean>
+      <Median>1158</Median>
+    </LengthStats>
+    <LengthStats category="Single-exon transcripts in coding models">
+      <Count>3304</Count>
+      <Min>228</Min>
+      <Max>18687</Max>
+      <Mean>1437.35</Mean>
+      <Median>1158</Median>
+    </LengthStats>
+    <LengthStats category="lncRNA">
+      <Count>1706</Count>
+      <Min>107</Min>
+      <Max>43112</Max>
+      <Mean>2880.85</Mean>
+      <Median>1734</Median>
+    </LengthStats>
+    <LengthStats category="mRNA">
+      <Count>34200</Count>
+      <Min>175</Min>
+      <Max>19711</Max>
+      <Mean>2314.08</Mean>
+      <Median>1994</Median>
+    </LengthStats>
+    <LengthStats category="misc_RNA">
+      <Count>1658</Count>
+      <Min>134</Min>
+      <Max>18807</Max>
+      <Mean>3480.94</Mean>
+      <Median>2939</Median>
+    </LengthStats>
+    <LengthStats category="rRNA">
+      <Count>113</Count>
+      <Min>117</Min>
+      <Max>3291</Max>
+      <Mean>422.991</Mean>
+      <Median>119</Median>
+    </LengthStats>
+    <LengthStats category="snRNA">
+      <Count>226</Count>
+      <Min>98</Min>
+      <Max>199</Max>
+      <Mean>141.752</Mean>
+      <Median>143</Median>
+    </LengthStats>
+    <LengthStats category="snoRNA">
+      <Count>1035</Count>
+      <Min>63</Min>
+      <Max>257</Max>
+      <Mean>106.852</Mean>
+      <Median>107</Median>
+    </LengthStats>
+    <LengthStats category="tRNA">
+      <Count>1186</Count>
+      <Min>71</Min>
+      <Max>87</Max>
+      <Mean>74.3533</Mean>
+      <Median>73</Median>
+    </LengthStats>
+  </OverallStats>
+  <AssemblyStats Accession="GCF_041222555.1" Type="full assembly">
+    <TranscriptsPerGene>
+      <Min>1</Min>
+      <Max>32</Max>
+      <Mean>1.46894</Mean>
+      <Median>1</Median>
+    </TranscriptsPerGene>
+    <ExonsPerTranscript>
+      <Min>1</Min>
+      <Max>80</Max>
+      <Mean>6.64565</Mean>
+      <Median>5</Median>
+    </ExonsPerTranscript>
+    <LengthStats category="All exons">
+      <Count>166682</Count>
+      <Min>1</Min>
+      <Max>28553</Max>
+      <Mean>378.037</Mean>
+      <Median>169</Median>
+    </LengthStats>
+    <LengthStats category="All introns">
+      <Count>136002</Count>
+      <Min>30</Min>
+      <Max>95006</Max>
+      <Mean>1488.29</Mean>
+      <Median>248</Median>
+    </LengthStats>
+    <LengthStats category="All transcripts">
+      <Count>40207</Count>
+      <Min>63</Min>
+      <Max>43112</Max>
+      <Mean>2241.67</Mean>
+      <Median>1919</Median>
+    </LengthStats>
+    <LengthStats category="CDSs">
+      <Count>34200</Count>
+      <Min>114</Min>
+      <Max>16440</Max>
+      <Mean>1486.07</Mean>
+      <Median>1236</Median>
+    </LengthStats>
+    <LengthStats category="Exons in coding models">
+      <Count>159407</Count>
+      <Min>1</Min>
+      <Max>18687</Max>
+      <Mean>365.872</Mean>
+      <Median>167</Median>
+    </LengthStats>
+    <LengthStats category="Exons in non-coding models">
+      <Count>12555</Count>
+      <Min>11</Min>
+      <Max>28553</Max>
+      <Mean>486.366</Mean>
+      <Median>176</Median>
+    </LengthStats>
+    <LengthStats category="Genes">
+      <Count>27750</Count>
+      <Min>63</Min>
+      <Max>173507</Max>
+      <Mean>8358.5</Mean>
+      <Median>3823</Median>
+    </LengthStats>
+    <LengthStats category="Introns in coding models">
+      <Count>130958</Count>
+      <Min>30</Min>
+      <Max>95006</Max>
+      <Mean>1463.71</Mean>
+      <Median>245</Median>
+    </LengthStats>
+    <LengthStats category="Introns in non-coding models">
+      <Count>10137</Count>
+      <Min>30</Min>
+      <Max>80649</Max>
+      <Mean>1901.54</Mean>
+      <Median>346</Median>
+    </LengthStats>
+    <LengthStats category="RNase_MRP_RNA">
+      <Count>5</Count>
+      <Min>207</Min>
+      <Max>222</Max>
+      <Mean>213.6</Mean>
+      <Median>213</Median>
+    </LengthStats>
+    <LengthStats category="SRP_RNA">
+      <Count>78</Count>
+      <Min>292</Min>
+      <Max>315</Max>
+      <Mean>302.987</Mean>
+      <Median>303</Median>
+    </LengthStats>
+    <LengthStats category="Single-exon transcripts">
+      <Count>3304</Count>
+      <Min>228</Min>
+      <Max>18687</Max>
+      <Mean>1437.35</Mean>
+      <Median>1158</Median>
+    </LengthStats>
+    <LengthStats category="Single-exon transcripts in coding models">
+      <Count>3304</Count>
+      <Min>228</Min>
+      <Max>18687</Max>
+      <Mean>1437.35</Mean>
+      <Median>1158</Median>
+    </LengthStats>
+    <LengthStats category="lncRNA">
+      <Count>1706</Count>
+      <Min>107</Min>
+      <Max>43112</Max>
+      <Mean>2880.85</Mean>
+      <Median>1734</Median>
+    </LengthStats>
+    <LengthStats category="mRNA">
+      <Count>34200</Count>
+      <Min>175</Min>
+      <Max>19711</Max>
+      <Mean>2314.08</Mean>
+      <Median>1994</Median>
+    </LengthStats>
+    <LengthStats category="misc_RNA">
+      <Count>1658</Count>
+      <Min>134</Min>
+      <Max>18807</Max>
+      <Mean>3480.94</Mean>
+      <Median>2939</Median>
+    </LengthStats>
+    <LengthStats category="rRNA">
+      <Count>113</Count>
+      <Min>117</Min>
+      <Max>3291</Max>
+      <Mean>422.991</Mean>
+      <Median>119</Median>
+    </LengthStats>
+    <LengthStats category="snRNA">
+      <Count>226</Count>
+      <Min>98</Min>
+      <Max>199</Max>
+      <Mean>141.752</Mean>
+      <Median>143</Median>
+    </LengthStats>
+    <LengthStats category="snoRNA">
+      <Count>1035</Count>
+      <Min>63</Min>
+      <Max>257</Max>
+      <Mean>106.852</Mean>
+      <Median>107</Median>
+    </LengthStats>
+    <LengthStats category="tRNA">
+      <Count>1186</Count>
+      <Min>71</Min>
+      <Max>87</Max>
+      <Mean>74.3533</Mean>
+      <Median>73</Median>
+    </LengthStats>
+  </AssemblyStats>
+  <AssemblyStats Accession="GCF_041222575.1" Type="assembly unit">
+    <TranscriptsPerGene>
+      <Min>1</Min>
+      <Max>32</Max>
+      <Mean>1.46894</Mean>
+      <Median>1</Median>
+    </TranscriptsPerGene>
+    <ExonsPerTranscript>
+      <Min>1</Min>
+      <Max>80</Max>
+      <Mean>6.64565</Mean>
+      <Median>5</Median>
+    </ExonsPerTranscript>
+    <LengthStats category="All exons">
+      <Count>166682</Count>
+      <Min>1</Min>
+      <Max>28553</Max>
+      <Mean>378.037</Mean>
+      <Median>169</Median>
+    </LengthStats>
+    <LengthStats category="All introns">
+      <Count>136002</Count>
+      <Min>30</Min>
+      <Max>95006</Max>
+      <Mean>1488.29</Mean>
+      <Median>248</Median>
+    </LengthStats>
+    <LengthStats category="All transcripts">
+      <Count>40207</Count>
+      <Min>63</Min>
+      <Max>43112</Max>
+      <Mean>2241.67</Mean>
+      <Median>1919</Median>
+    </LengthStats>
+    <LengthStats category="CDSs">
+      <Count>34200</Count>
+      <Min>114</Min>
+      <Max>16440</Max>
+      <Mean>1486.07</Mean>
+      <Median>1236</Median>
+    </LengthStats>
+    <LengthStats category="Exons in coding models">
+      <Count>159407</Count>
+      <Min>1</Min>
+      <Max>18687</Max>
+      <Mean>365.872</Mean>
+      <Median>167</Median>
+    </LengthStats>
+    <LengthStats category="Exons in non-coding models">
+      <Count>12555</Count>
+      <Min>11</Min>
+      <Max>28553</Max>
+      <Mean>486.366</Mean>
+      <Median>176</Median>
+    </LengthStats>
+    <LengthStats category="Genes">
+      <Count>27750</Count>
+      <Min>63</Min>
+      <Max>173507</Max>
+      <Mean>8358.5</Mean>
+      <Median>3823</Median>
+    </LengthStats>
+    <LengthStats category="Introns in coding models">
+      <Count>130958</Count>
+      <Min>30</Min>
+      <Max>95006</Max>
+      <Mean>1463.71</Mean>
+      <Median>245</Median>
+    </LengthStats>
+    <LengthStats category="Introns in non-coding models">
+      <Count>10137</Count>
+      <Min>30</Min>
+      <Max>80649</Max>
+      <Mean>1901.54</Mean>
+      <Median>346</Median>
+    </LengthStats>
+    <LengthStats category="RNase_MRP_RNA">
+      <Count>5</Count>
+      <Min>207</Min>
+      <Max>222</Max>
+      <Mean>213.6</Mean>
+      <Median>213</Median>
+    </LengthStats>
+    <LengthStats category="SRP_RNA">
+      <Count>78</Count>
+      <Min>292</Min>
+      <Max>315</Max>
+      <Mean>302.987</Mean>
+      <Median>303</Median>
+    </LengthStats>
+    <LengthStats category="Single-exon transcripts">
+      <Count>3304</Count>
+      <Min>228</Min>
+      <Max>18687</Max>
+      <Mean>1437.35</Mean>
+      <Median>1158</Median>
+    </LengthStats>
+    <LengthStats category="Single-exon transcripts in coding models">
+      <Count>3304</Count>
+      <Min>228</Min>
+      <Max>18687</Max>
+      <Mean>1437.35</Mean>
+      <Median>1158</Median>
+    </LengthStats>
+    <LengthStats category="lncRNA">
+      <Count>1706</Count>
+      <Min>107</Min>
+      <Max>43112</Max>
+      <Mean>2880.85</Mean>
+      <Median>1734</Median>
+    </LengthStats>
+    <LengthStats category="mRNA">
+      <Count>34200</Count>
+      <Min>175</Min>
+      <Max>19711</Max>
+      <Mean>2314.08</Mean>
+      <Median>1994</Median>
+    </LengthStats>
+    <LengthStats category="misc_RNA">
+      <Count>1658</Count>
+      <Min>134</Min>
+      <Max>18807</Max>
+      <Mean>3480.94</Mean>
+      <Median>2939</Median>
+    </LengthStats>
+    <LengthStats category="rRNA">
+      <Count>113</Count>
+      <Min>117</Min>
+      <Max>3291</Max>
+      <Mean>422.991</Mean>
+      <Median>119</Median>
+    </LengthStats>
+    <LengthStats category="snRNA">
+      <Count>226</Count>
+      <Min>98</Min>
+      <Max>199</Max>
+      <Mean>141.752</Mean>
+      <Median>143</Median>
+    </LengthStats>
+    <LengthStats category="snoRNA">
+      <Count>1035</Count>
+      <Min>63</Min>
+      <Max>257</Max>
+      <Mean>106.852</Mean>
+      <Median>107</Median>
+    </LengthStats>
+    <LengthStats category="tRNA">
+      <Count>1186</Count>
+      <Min>71</Min>
+      <Max>87</Max>
+      <Mean>74.3533</Mean>
+      <Median>73</Median>
+    </LengthStats>
+  </AssemblyStats>
+</FeatureStats>
+  <MaskingPercentagesReport target_set_accession="GCF_061340915.1">
+  <MaskingPercentages Name="UWA_Hpros_2" Accession="GCF_041222555.1">
+    <WindowMasker>40.4599</WindowMasker>
+  </MaskingPercentages>
+</MaskingPercentagesReport>
+  <ProteinAlignStats>
+  <AssemblyStats accession="GCF_041222575.1">
+    <CategoryStats Species="Same-species" Taxid="1136207" Category="GenBank">
+      <TotalSequences>11</TotalSequences>
+      <AlignedByProSplign>11</AlignedByProSplign>
+      <PassedToGnomon>11</PassedToGnomon>
+      <MeanPctIdentity>82.13</MeanPctIdentity>
+      <MeanPctCoverage>92.76</MeanPctCoverage>
+    </CategoryStats>
+    <CategoryStats Species="Proteales" Taxid="232378" Category="GenBank">
+      <TotalSequences>861</TotalSequences>
+      <AlignedByProSplign>856</AlignedByProSplign>
+      <PassedToGnomon>856</PassedToGnomon>
+      <MeanPctIdentity>72.57</MeanPctIdentity>
+      <MeanPctCoverage>86.47</MeanPctCoverage>
+    </CategoryStats>
+    <CategoryStats Species="Proteales" Taxid="232378" Category="high-quality model RefSeq (XP_)">
+      <TotalSequences>45438</TotalSequences>
+      <AlignedByProSplign>45295</AlignedByProSplign>
+      <PassedToGnomon>45295</PassedToGnomon>
+      <MeanPctIdentity>72.71</MeanPctIdentity>
+      <MeanPctCoverage>86.19</MeanPctCoverage>
+    </CategoryStats>
+    <CategoryStats Species="Buxales" Taxid="280577" Category="GenBank">
+      <TotalSequences>120</TotalSequences>
+      <AlignedByProSplign>116</AlignedByProSplign>
+      <PassedToGnomon>116</PassedToGnomon>
+      <MeanPctIdentity>71.31</MeanPctIdentity>
+      <MeanPctCoverage>84.24</MeanPctCoverage>
+    </CategoryStats>
+    <CategoryStats Species="Arabidopsis thaliana" Taxid="3702" Category="known RefSeq (NP_)">
+      <TotalSequences>48147</TotalSequences>
+      <AlignedByProSplign>41957</AlignedByProSplign>
+      <PassedToGnomon>41957</PassedToGnomon>
+      <MeanPctIdentity>66.6</MeanPctIdentity>
+      <MeanPctCoverage>72.4</MeanPctCoverage>
+    </CategoryStats>
+    <CategoryStats Species="Trochodendrales" Taxid="400839" Category="GenBank">
+      <TotalSequences>20</TotalSequences>
+      <AlignedByProSplign>20</AlignedByProSplign>
+      <PassedToGnomon>20</PassedToGnomon>
+      <MeanPctIdentity>71.73</MeanPctIdentity>
+      <MeanPctCoverage>77.01</MeanPctCoverage>
+    </CategoryStats>
+    <CategoryStats Species="Ranunculales" Taxid="41768" Category="GenBank">
+      <TotalSequences>2309</TotalSequences>
+      <AlignedByProSplign>2282</AlignedByProSplign>
+      <PassedToGnomon>2282</PassedToGnomon>
+      <MeanPctIdentity>67.29</MeanPctIdentity>
+      <MeanPctCoverage>78.28</MeanPctCoverage>
+    </CategoryStats>
+  </AssemblyStats>
+</ProteinAlignStats>
+  <RefSeqAlignReport target_set_accession="GCF_061340915.1">
+  <FullAssembly>
+    <Name>UWA_Hpros_2</Name>
+    <Accession>GCF_041222555.1</Accession>
+    <IsReference>Yes</IsReference>
+    <NumParSeqs>0</NumParSeqs>
+    <NumSeqsFromEntrez>0</NumSeqsFromEntrez>
+  </FullAssembly>
+</RefSeqAlignReport>
+  <RnaseqAlignReport>
+  <AssemblyUnit accession="GCF_041222575.1">
+    <SampleStats sample="SAMEA104170195" project="ERP023948" experiment="ERX2099208">
+      <SampleName>young roots (Hakea prostrata, SAMEA104170195)</SampleName>
+      <NumReads>28034778</NumReads>
+      <AlignedReadsPct>90</AlignedReadsPct>
+      <SplicedReadPct>17</SplicedReadPct>
+      <IntronCount>108445</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMEA104170196" project="ERP023948" experiment="ERX2099209">
+      <SampleName>young leaves (Hakea prostrata, SAMEA104170196)</SampleName>
+      <NumReads>27209346</NumReads>
+      <AlignedReadsPct>92</AlignedReadsPct>
+      <SplicedReadPct>17</SplicedReadPct>
+      <IntronCount>115293</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562459" project="SRP405755" experiment="SRX18115369">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562459)</SampleName>
+      <NumReads>24809346</NumReads>
+      <AlignedReadsPct>85</AlignedReadsPct>
+      <SplicedReadPct>4</SplicedReadPct>
+      <IntronCount>87476</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562460" project="SRP405755" experiment="SRX18115368">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562460)</SampleName>
+      <NumReads>34061338</NumReads>
+      <AlignedReadsPct>84</AlignedReadsPct>
+      <SplicedReadPct>3</SplicedReadPct>
+      <IntronCount>85442</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562461" project="SRP405755" experiment="SRX18115367">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562461)</SampleName>
+      <NumReads>41320278</NumReads>
+      <AlignedReadsPct>83</AlignedReadsPct>
+      <SplicedReadPct>3</SplicedReadPct>
+      <IntronCount>87951</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562462" project="SRP405755" experiment="SRX18115366">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562462)</SampleName>
+      <NumReads>12379434</NumReads>
+      <AlignedReadsPct>85</AlignedReadsPct>
+      <SplicedReadPct>5</SplicedReadPct>
+      <IntronCount>79790</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562463" project="SRP405755" experiment="SRX18115365">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562463)</SampleName>
+      <NumReads>26872848</NumReads>
+      <AlignedReadsPct>84</AlignedReadsPct>
+      <SplicedReadPct>4</SplicedReadPct>
+      <IntronCount>86928</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562464" project="SRP405755" experiment="SRX18115364">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562464)</SampleName>
+      <NumReads>21165410</NumReads>
+      <AlignedReadsPct>83</AlignedReadsPct>
+      <SplicedReadPct>5</SplicedReadPct>
+      <IntronCount>89762</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562465" project="SRP405755" experiment="SRX18115363">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562465)</SampleName>
+      <NumReads>30614820</NumReads>
+      <AlignedReadsPct>85</AlignedReadsPct>
+      <SplicedReadPct>7</SplicedReadPct>
+      <IntronCount>106206</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562466" project="SRP405755" experiment="SRX18115362">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562466)</SampleName>
+      <NumReads>30261222</NumReads>
+      <AlignedReadsPct>86</AlignedReadsPct>
+      <SplicedReadPct>8</SplicedReadPct>
+      <IntronCount>107431</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562467" project="SRP405755" experiment="SRX18115361">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562467)</SampleName>
+      <NumReads>32513716</NumReads>
+      <AlignedReadsPct>84</AlignedReadsPct>
+      <SplicedReadPct>9</SplicedReadPct>
+      <IntronCount>110739</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562468" project="SRP405755" experiment="SRX18115360">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562468)</SampleName>
+      <NumReads>22729690</NumReads>
+      <AlignedReadsPct>87</AlignedReadsPct>
+      <SplicedReadPct>10</SplicedReadPct>
+      <IntronCount>110839</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562469" project="SRP405755" experiment="SRX18115359">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562469)</SampleName>
+      <NumReads>29001844</NumReads>
+      <AlignedReadsPct>86</AlignedReadsPct>
+      <SplicedReadPct>11</SplicedReadPct>
+      <IntronCount>116205</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562470" project="SRP405755" experiment="SRX18115358">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562470)</SampleName>
+      <NumReads>55150536</NumReads>
+      <AlignedReadsPct>86</AlignedReadsPct>
+      <SplicedReadPct>10</SplicedReadPct>
+      <IntronCount>121288</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562471" project="SRP405755" experiment="SRX18115357">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562471)</SampleName>
+      <NumReads>26321874</NumReads>
+      <AlignedReadsPct>85</AlignedReadsPct>
+      <SplicedReadPct>12</SplicedReadPct>
+      <IntronCount>117141</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562472" project="SRP405755" experiment="SRX18115356">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562472)</SampleName>
+      <NumReads>25967932</NumReads>
+      <AlignedReadsPct>82</AlignedReadsPct>
+      <SplicedReadPct>13</SplicedReadPct>
+      <IntronCount>117009</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562473" project="SRP405755" experiment="SRX18115355">
+      <SampleName>Wild leaf (Hakea prostrata, SAMN31562473)</SampleName>
+      <NumReads>21048934</NumReads>
+      <AlignedReadsPct>81</AlignedReadsPct>
+      <SplicedReadPct>13</SplicedReadPct>
+      <IntronCount>113838</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562474" project="SRP405755" experiment="SRX18115354">
+      <SampleName>Mature leaf (Hakea prostrata, SAMN31562474)</SampleName>
+      <NumReads>59233822</NumReads>
+      <AlignedReadsPct>69</AlignedReadsPct>
+      <SplicedReadPct>18</SplicedReadPct>
+      <IntronCount>84992</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562475" project="SRP405755" experiment="SRX18115353">
+      <SampleName>Mature leaf (Hakea prostrata, SAMN31562475)</SampleName>
+      <NumReads>59669870</NumReads>
+      <AlignedReadsPct>70</AlignedReadsPct>
+      <SplicedReadPct>19</SplicedReadPct>
+      <IntronCount>90567</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562476" project="SRP405755" experiment="SRX18115352">
+      <SampleName>Mature leaf (Hakea prostrata, SAMN31562476)</SampleName>
+      <NumReads>63030974</NumReads>
+      <AlignedReadsPct>77</AlignedReadsPct>
+      <SplicedReadPct>20</SplicedReadPct>
+      <IntronCount>96564</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562477" project="SRP405755" experiment="SRX18115351">
+      <SampleName>White root (Hakea prostrata, SAMN31562477)</SampleName>
+      <NumReads>37901610</NumReads>
+      <AlignedReadsPct>74</AlignedReadsPct>
+      <SplicedReadPct>15</SplicedReadPct>
+      <IntronCount>120142</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562478" project="SRP405755" experiment="SRX18115350">
+      <SampleName>White root (Hakea prostrata, SAMN31562478)</SampleName>
+      <NumReads>42158264</NumReads>
+      <AlignedReadsPct>79</AlignedReadsPct>
+      <SplicedReadPct>16</SplicedReadPct>
+      <IntronCount>119633</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562479" project="SRP405755" experiment="SRX18115349">
+      <SampleName>White root (Hakea prostrata, SAMN31562479)</SampleName>
+      <NumReads>48739688</NumReads>
+      <AlignedReadsPct>70</AlignedReadsPct>
+      <SplicedReadPct>14</SplicedReadPct>
+      <IntronCount>122854</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562480" project="SRP405755" experiment="SRX18115348">
+      <SampleName>Cluster root (Hakea prostrata, SAMN31562480)</SampleName>
+      <NumReads>38986508</NumReads>
+      <AlignedReadsPct>66</AlignedReadsPct>
+      <SplicedReadPct>13</SplicedReadPct>
+      <IntronCount>105203</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562481" project="SRP405755" experiment="SRX18115347">
+      <SampleName>Cluster root (Hakea prostrata, SAMN31562481)</SampleName>
+      <NumReads>37400974</NumReads>
+      <AlignedReadsPct>75</AlignedReadsPct>
+      <SplicedReadPct>16</SplicedReadPct>
+      <IntronCount>113164</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562482" project="SRP405755" experiment="SRX18115346">
+      <SampleName>Cluster root (Hakea prostrata, SAMN31562482)</SampleName>
+      <NumReads>33312772</NumReads>
+      <AlignedReadsPct>79</AlignedReadsPct>
+      <SplicedReadPct>16</SplicedReadPct>
+      <IntronCount>116379</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562483" project="SRP405755" experiment="SRX18115345">
+      <SampleName>Cluster root (Hakea prostrata, SAMN31562483)</SampleName>
+      <NumReads>34573182</NumReads>
+      <AlignedReadsPct>79</AlignedReadsPct>
+      <SplicedReadPct>15</SplicedReadPct>
+      <IntronCount>119542</IntronCount>
+    </SampleStats>
+    <SampleStats sample="SAMN31562484" project="SRP405755" experiment="SRX18115344">
+      <SampleName>Cluster root (Hakea prostrata, SAMN31562484)</SampleName>
+      <NumReads>37758404</NumReads>
+      <AlignedReadsPct>80</AlignedReadsPct>
+      <SplicedReadPct>18</SplicedReadPct>
+      <IntronCount>121523</IntronCount>
+    </SampleStats>
+    <SampleStats sample="multiple">
+      <SampleName>Aggregate of all aligned samples</SampleName>
+      <NumReads>982229414</NumReads>
+      <AlignedReadsPct>80</AlignedReadsPct>
+      <SplicedReadPct>12</SplicedReadPct>
+      <IntronCount>149506</IntronCount>
+      <Consensus5thPercentileIntronStats>
+        <MinimalSupport>223</MinimalSupport>
+        <IntronCount>78435</IntronCount>
+        <IntronsLost>88</IntronsLost>
+        <PercentageLost>0.11</PercentageLost>
+      </Consensus5thPercentileIntronStats>
+    </SampleStats>
+    <RunStats run="ERR2040151" sample="SAMEA104170195" project="ERP023948" experiment="ERX2099208">
+      <NumReads>28034778</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>90</AlignedReadsPct>
+      <SplicedReadPct>17</SplicedReadPct>
+    </RunStats>
+    <RunStats run="ERR2040152" sample="SAMEA104170196" project="ERP023948" experiment="ERX2099209">
+      <NumReads>27209346</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>92</AlignedReadsPct>
+      <SplicedReadPct>17</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135859" sample="SAMN31562459" project="SRP405755" experiment="SRX18115369">
+      <NumReads>24809346</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>85</AlignedReadsPct>
+      <SplicedReadPct>4</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135860" sample="SAMN31562460" project="SRP405755" experiment="SRX18115368">
+      <NumReads>34061338</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>84</AlignedReadsPct>
+      <SplicedReadPct>3</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135861" sample="SAMN31562461" project="SRP405755" experiment="SRX18115367">
+      <NumReads>41320278</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>83</AlignedReadsPct>
+      <SplicedReadPct>3</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135862" sample="SAMN31562462" project="SRP405755" experiment="SRX18115366">
+      <NumReads>12379434</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>85</AlignedReadsPct>
+      <SplicedReadPct>5</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135863" sample="SAMN31562463" project="SRP405755" experiment="SRX18115365">
+      <NumReads>26872848</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>84</AlignedReadsPct>
+      <SplicedReadPct>4</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135864" sample="SAMN31562464" project="SRP405755" experiment="SRX18115364">
+      <NumReads>21165410</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>83</AlignedReadsPct>
+      <SplicedReadPct>5</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135865" sample="SAMN31562465" project="SRP405755" experiment="SRX18115363">
+      <NumReads>30614820</NumReads>
+      <Stranded>Yes</Stranded>
+      <AlignedReadsPct>85</AlignedReadsPct>
+      <SplicedReadPct>7</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135866" sample="SAMN31562466" project="SRP405755" experiment="SRX18115362">
+      <NumReads>30261222</NumReads>
+      <Stranded>Yes</Stranded>
+      <AlignedReadsPct>86</AlignedReadsPct>
+      <SplicedReadPct>8</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135867" sample="SAMN31562467" project="SRP405755" experiment="SRX18115361">
+      <NumReads>32513716</NumReads>
+      <Stranded>Yes</Stranded>
+      <AlignedReadsPct>84</AlignedReadsPct>
+      <SplicedReadPct>9</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135868" sample="SAMN31562468" project="SRP405755" experiment="SRX18115360">
+      <NumReads>22729690</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>87</AlignedReadsPct>
+      <SplicedReadPct>10</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135869" sample="SAMN31562469" project="SRP405755" experiment="SRX18115359">
+      <NumReads>29001844</NumReads>
+      <Stranded>Yes</Stranded>
+      <AlignedReadsPct>86</AlignedReadsPct>
+      <SplicedReadPct>11</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135870" sample="SAMN31562470" project="SRP405755" experiment="SRX18115358">
+      <NumReads>55150536</NumReads>
+      <Stranded>Yes</Stranded>
+      <AlignedReadsPct>86</AlignedReadsPct>
+      <SplicedReadPct>10</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135871" sample="SAMN31562471" project="SRP405755" experiment="SRX18115357">
+      <NumReads>26321874</NumReads>
+      <Stranded>Yes</Stranded>
+      <AlignedReadsPct>85</AlignedReadsPct>
+      <SplicedReadPct>12</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135872" sample="SAMN31562472" project="SRP405755" experiment="SRX18115356">
+      <NumReads>25967932</NumReads>
+      <Stranded>Yes</Stranded>
+      <AlignedReadsPct>82</AlignedReadsPct>
+      <SplicedReadPct>13</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135873" sample="SAMN31562473" project="SRP405755" experiment="SRX18115355">
+      <NumReads>21048934</NumReads>
+      <Stranded>Yes</Stranded>
+      <AlignedReadsPct>81</AlignedReadsPct>
+      <SplicedReadPct>13</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135874" sample="SAMN31562474" project="SRP405755" experiment="SRX18115354">
+      <NumReads>59233822</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>69</AlignedReadsPct>
+      <SplicedReadPct>18</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135875" sample="SAMN31562475" project="SRP405755" experiment="SRX18115353">
+      <NumReads>59669870</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>70</AlignedReadsPct>
+      <SplicedReadPct>19</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135876" sample="SAMN31562476" project="SRP405755" experiment="SRX18115352">
+      <NumReads>63030974</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>77</AlignedReadsPct>
+      <SplicedReadPct>20</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135877" sample="SAMN31562477" project="SRP405755" experiment="SRX18115351">
+      <NumReads>37901610</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>74</AlignedReadsPct>
+      <SplicedReadPct>15</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135878" sample="SAMN31562478" project="SRP405755" experiment="SRX18115350">
+      <NumReads>42158264</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>79</AlignedReadsPct>
+      <SplicedReadPct>16</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135879" sample="SAMN31562479" project="SRP405755" experiment="SRX18115349">
+      <NumReads>48739688</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>70</AlignedReadsPct>
+      <SplicedReadPct>14</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135880" sample="SAMN31562480" project="SRP405755" experiment="SRX18115348">
+      <NumReads>38986508</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>66</AlignedReadsPct>
+      <SplicedReadPct>13</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135881" sample="SAMN31562481" project="SRP405755" experiment="SRX18115347">
+      <NumReads>37400974</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>75</AlignedReadsPct>
+      <SplicedReadPct>16</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135882" sample="SAMN31562482" project="SRP405755" experiment="SRX18115346">
+      <NumReads>33312772</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>79</AlignedReadsPct>
+      <SplicedReadPct>16</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135883" sample="SAMN31562483" project="SRP405755" experiment="SRX18115345">
+      <NumReads>34573182</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>79</AlignedReadsPct>
+      <SplicedReadPct>15</SplicedReadPct>
+    </RunStats>
+    <RunStats run="SRR22135884" sample="SAMN31562484" project="SRP405755" experiment="SRX18115344">
+      <NumReads>37758404</NumReads>
+      <Stranded>No</Stranded>
+      <AlignedReadsPct>80</AlignedReadsPct>
+      <SplicedReadPct>18</SplicedReadPct>
+    </RunStats>
+  </AssemblyUnit>
+</RnaseqAlignReport>
+  <ProteinCoverageStats>
+  <OrganismStats organism="Hakea prostrata" target_source="Arabidopsis thaliana known RefSeq proteins">
+  <Stats AssemblyUnit="GCF_041222575.1" FullAssembly="GCF_041222555.1" FullAssemblyName="UWA_Hpros_2" AnnotRelId="RS_2026_10">
+    <Stat stat="Gene Count">24188</Stat>
+    <Stat stat="Total Align Lengths">10508999</Stat>
+    <Stat stat="Total Top5000 Align Lengths">4617460</Stat>
+    <Stat stat="Mean Query Coverage">88.4637</Stat>
+    <Stat stat="Median Query Coverage">93.6782</Stat>
+    <Stat stat="Mean Subject Coverage">86.3503</Stat>
+    <Stat stat="Median Subject Coverage">93.9297</Stat>
+    <CoverageCounts row="query" from="50">22572</CoverageCounts>
+    <CoverageCounts row="subject" from="50">21684</CoverageCounts>
+    <CoverageCounts row="query" from="60">22090</CoverageCounts>
+    <CoverageCounts row="subject" from="60">21104</CoverageCounts>
+    <CoverageCounts row="query" from="70">21262</CoverageCounts>
+    <CoverageCounts row="subject" from="70">20275</CoverageCounts>
+    <CoverageCounts row="query" from="80">19374</CoverageCounts>
+    <CoverageCounts row="subject" from="80">18766</CoverageCounts>
+    <CoverageCounts row="query" from="90">14968</CoverageCounts>
+    <CoverageCounts row="subject" from="90">14885</CoverageCounts>
+    <CoverageCounts row="query" from="95">10107</CoverageCounts>
+    <CoverageCounts row="subject" from="95">10498</CoverageCounts>
+    <CoverageCounts row="query" from="98">5045</CoverageCounts>
+    <CoverageCounts row="subject" from="98">5151</CoverageCounts>
+    <CoverageCounts row="query" from="100">1136</CoverageCounts>
+    <CoverageCounts row="subject" from="100">917</CoverageCounts>
+  </Stats>
+</OrganismStats>
+  <OrganismStats organism="Nelumbo nucifera" target_source="Arabidopsis thaliana known RefSeq proteins">
+    <Stats AssemblyUnit="GCF_055504925.1" FullAssembly="GCF_055504915.1" FullAssemblyName="China Antique-T2T" AnnotRelId="RS_2026_09">
+      <Stat stat="Gene Count">23252</Stat>
+      <Stat stat="Total Align Lengths">9882023</Stat>
+      <Stat stat="Total Top5000 Align Lengths">4516489</Stat>
+      <Stat stat="Mean Query Coverage">88</Stat>
+      <Stat stat="Median Query Coverage">94</Stat>
+      <Stat stat="Mean Subject Coverage">86</Stat>
+      <Stat stat="Median Subject Coverage">94</Stat>
+      <CoverageCounts row="query" from="50">21455</CoverageCounts>
+      <CoverageCounts row="query" from="60">21030</CoverageCounts>
+      <CoverageCounts row="query" from="70">20244</CoverageCounts>
+      <CoverageCounts row="query" from="80">18696</CoverageCounts>
+      <CoverageCounts row="query" from="90">14550</CoverageCounts>
+      <CoverageCounts row="query" from="95">10033</CoverageCounts>
+      <CoverageCounts row="query" from="98">5097</CoverageCounts>
+      <CoverageCounts row="query" from="100">1277</CoverageCounts>
+      <CoverageCounts row="subject" from="50">20700</CoverageCounts>
+      <CoverageCounts row="subject" from="60">20204</CoverageCounts>
+      <CoverageCounts row="subject" from="70">19560</CoverageCounts>
+      <CoverageCounts row="subject" from="80">18276</CoverageCounts>
+      <CoverageCounts row="subject" from="90">14845</CoverageCounts>
+      <CoverageCounts row="subject" from="95">10619</CoverageCounts>
+      <CoverageCounts row="subject" from="98">5449</CoverageCounts>
+      <CoverageCounts row="subject" from="100">1046</CoverageCounts>
+    </Stats>
+  </OrganismStats>
+  <OrganismStats organism="Eschscholzia californica" target_source="Arabidopsis thaliana known RefSeq proteins">
+    <Stats AssemblyUnit="GCF_041430045.1" FullAssembly="GCF_041429995.1" FullAssemblyName="dmEscCali1.0.p" AnnotRelId="RS_2026_07">
+      <Stat stat="Gene Count">26729</Stat>
+      <Stat stat="Total Align Lengths">10977870</Stat>
+      <Stat stat="Total Top5000 Align Lengths">4493467</Stat>
+      <Stat stat="Mean Query Coverage">86</Stat>
+      <Stat stat="Median Query Coverage">92</Stat>
+      <Stat stat="Mean Subject Coverage">83</Stat>
+      <Stat stat="Median Subject Coverage">92</Stat>
+      <CoverageCounts row="query" from="50">24291</CoverageCounts>
+      <CoverageCounts row="query" from="60">23509</CoverageCounts>
+      <CoverageCounts row="query" from="70">22454</CoverageCounts>
+      <CoverageCounts row="query" from="80">20373</CoverageCounts>
+      <CoverageCounts row="query" from="90">15315</CoverageCounts>
+      <CoverageCounts row="query" from="95">10125</CoverageCounts>
+      <CoverageCounts row="query" from="98">5000</CoverageCounts>
+      <CoverageCounts row="query" from="100">1185</CoverageCounts>
+      <CoverageCounts row="subject" from="50">23045</CoverageCounts>
+      <CoverageCounts row="subject" from="60">22143</CoverageCounts>
+      <CoverageCounts row="subject" from="70">20984</CoverageCounts>
+      <CoverageCounts row="subject" from="80">19120</CoverageCounts>
+      <CoverageCounts row="subject" from="90">15102</CoverageCounts>
+      <CoverageCounts row="subject" from="95">10478</CoverageCounts>
+      <CoverageCounts row="subject" from="98">5239</CoverageCounts>
+      <CoverageCounts row="subject" from="100">1037</CoverageCounts>
+    </Stats>
+  </OrganismStats>
+  <OrganismStats organism="Akebia trifoliata" target_source="Arabidopsis thaliana known RefSeq proteins">
+    <Stats AssemblyUnit="GCF_017979665.1" FullAssembly="GCF_017979445.1" FullAssemblyName="ASM1797944v1" AnnotRelId="RS_2026_07">
+      <Stat stat="Gene Count">25136</Stat>
+      <Stat stat="Total Align Lengths">10334511</Stat>
+      <Stat stat="Total Top5000 Align Lengths">4502103</Stat>
+      <Stat stat="Mean Query Coverage">88</Stat>
+      <Stat stat="Median Query Coverage">93</Stat>
+      <Stat stat="Mean Subject Coverage">82</Stat>
+      <Stat stat="Median Subject Coverage">93</Stat>
+      <CoverageCounts row="query" from="50">23215</CoverageCounts>
+      <CoverageCounts row="query" from="60">22634</CoverageCounts>
+      <CoverageCounts row="query" from="70">21715</CoverageCounts>
+      <CoverageCounts row="query" from="80">19999</CoverageCounts>
+      <CoverageCounts row="query" from="90">15755</CoverageCounts>
+      <CoverageCounts row="query" from="95">10671</CoverageCounts>
+      <CoverageCounts row="query" from="98">5371</CoverageCounts>
+      <CoverageCounts row="query" from="100">1232</CoverageCounts>
+      <CoverageCounts row="subject" from="50">21333</CoverageCounts>
+      <CoverageCounts row="subject" from="60">20594</CoverageCounts>
+      <CoverageCounts row="subject" from="70">19741</CoverageCounts>
+      <CoverageCounts row="subject" from="80">18192</CoverageCounts>
+      <CoverageCounts row="subject" from="90">14413</CoverageCounts>
+      <CoverageCounts row="subject" from="95">10106</CoverageCounts>
+      <CoverageCounts row="subject" from="98">5026</CoverageCounts>
+      <CoverageCounts row="subject" from="100">1030</CoverageCounts>
+    </Stats>
+  </OrganismStats>
+</ProteinCoverageStats>
+  <TranscriptAlignStats>
+  <AssemblyStats accession="GCF_041222575.1">
+    <CategoryStats Species="Same-species" Taxid="1136207" Category="Genbank">
+      <TotalSequences>12</TotalSequences>
+      <AlignedBySplign>12</AlignedBySplign>
+      <PassedToGnomon>12</PassedToGnomon>
+      <MeanPctIdentity>98.89</MeanPctIdentity>
+      <MeanPctCoverage>99.6</MeanPctCoverage>
+    </CategoryStats>
+    <CategoryStats Species="Same-species" Taxid="1136207" Category="TSA">
+      <TotalSequences>51682</TotalSequences>
+      <AlignedBySplign>49176</AlignedBySplign>
+      <PassedToGnomon>39201</PassedToGnomon>
+      <MeanPctIdentity>98.8</MeanPctIdentity>
+      <MeanPctCoverage>97.35</MeanPctCoverage>
+    </CategoryStats>
+  </AssemblyStats>
+</TranscriptAlignStats>
+</AnnotationReports>
