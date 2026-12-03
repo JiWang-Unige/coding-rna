@@ -1,0 +1,2 @@
+eschscholzia_californica_C random 20bp WT windows: GT..AG pair 0.264 any GT 0.632 any AG 0.676 45000
+themeda_triandra_C random 20bp WT windows: GT..AG pair 0.274 any GT 0.651 any AG 0.694 45000

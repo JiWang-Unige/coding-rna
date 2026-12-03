@@ -1,0 +1,118 @@
+{
+ "amborella_trichopoda": {
+  "RS": {
+   "T2": 1.2795404582854175,
+   "Helixer": -0.4907306387755881,
+   "Tiberius": 1.5782699632587978,
+   "ANNEVO": 3.9157440861938255,
+   "CarbonA_unf": 5.34127629865759,
+   "CarbonA_filt": 5.992507920985666,
+   "Vipsania_ft": 4.640963244305539,
+   "Vipsania_pre": 3.6832822692702933
+  },
+  "flips": [
+   [
+    "Tiberius",
+    "Vipsania_ft"
+   ]
+  ],
+  "absRS_minus_median_others": {
+   "T2": -2.636203627908408,
+   "Helixer": -3.4250134474182374,
+   "Tiberius": -2.3374741229350278,
+   "ANNEVO": 0.23246181692353218,
+   "CarbonA_unf": 1.6579940293872966,
+   "CarbonA_filt": 2.309225651715373,
+   "Vipsania_ft": 0.9576809750352453,
+   "Vipsania_pre": -0.23246181692353218
+  },
+  "rule_flip": true,
+  "rule_outlier": [],
+  "rank_R1": [
+   "CarbonA_filt",
+   "CarbonA_unf",
+   "ANNEVO",
+   "Vipsania_ft",
+   "Tiberius",
+   "Vipsania_pre",
+   "T2",
+   "Helixer"
+  ],
+  "rank_R2": [
+   "CarbonA_filt",
+   "CarbonA_unf",
+   "ANNEVO",
+   "Tiberius",
+   "Vipsania_ft",
+   "Vipsania_pre",
+   "T2",
+   "Helixer"
+  ],
+  "ref_vs_ref": {
+   "inter": 11426,
+   "r1": 16467,
+   "r2": 21574,
+   "F1_sym": 60.07202754922321,
+   "R2_as_pred_vs_R1_precision": 52.96189858162603,
+   "recall": 69.38725936721929
+  }
+ },
+ "akebia_trifoliata": {
+  "RS": {
+   "T2": 2.304520942000231,
+   "Helixer": 1.7341240935575541,
+   "Tiberius": 3.311679074035901,
+   "ANNEVO": 5.072908850700344,
+   "CarbonA_unf": 4.543438869584875,
+   "CarbonA_filt": 4.643801772509477,
+   "Vipsania_ft": 1.5202148999992957,
+   "Vipsania_pre": 1.2918794203581214
+  },
+  "flips": [
+   [
+    "Tiberius",
+    "Vipsania_ft"
+   ]
+  ],
+  "absRS_minus_median_others": {
+   "T2": -1.00715813203567,
+   "Helixer": -1.5775549804783466,
+   "Tiberius": 1.00715813203567,
+   "ANNEVO": 2.768387908700113,
+   "CarbonA_unf": 2.2389179275846445,
+   "CarbonA_filt": 2.339280830509246,
+   "Vipsania_ft": -1.791464174036605,
+   "Vipsania_pre": -2.0197996536777794
+  },
+  "rule_flip": true,
+  "rule_outlier": [],
+  "rank_R1": [
+   "CarbonA_filt",
+   "CarbonA_unf",
+   "ANNEVO",
+   "Tiberius",
+   "Vipsania_ft",
+   "Vipsania_pre",
+   "T2",
+   "Helixer"
+  ],
+  "rank_R2": [
+   "CarbonA_filt",
+   "CarbonA_unf",
+   "ANNEVO",
+   "Vipsania_ft",
+   "Tiberius",
+   "Vipsania_pre",
+   "T2",
+   "Helixer"
+  ],
+  "ref_vs_ref": {
+   "inter": 14524,
+   "r1": 23926,
+   "r2": 23182,
+   "F1_sym": 61.662562622059944,
+   "R2_as_pred_vs_R1_precision": 62.652057630920545,
+   "recall": 60.70383683022653
+  }
+ }
+}

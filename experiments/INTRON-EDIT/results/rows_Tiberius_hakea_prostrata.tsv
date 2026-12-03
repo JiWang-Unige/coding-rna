@@ -1,0 +1,661 @@
+sample	set	cond	hit	junction	ngenes	npred	hit_genome
+hakea_prostrata_L000	L	WT	1	1	1	4	1
+hakea_prostrata_L000	L	short_2k	1	1	1	4	
+hakea_prostrata_L000	L	short_4k	1	1	1	4	
+hakea_prostrata_L000	L	sham_del	1	1	1	4	
+hakea_prostrata_L000	L	swap	1	1	1	4	
+hakea_prostrata_L001	L	WT	1	1	1	4	1
+hakea_prostrata_L001	L	short_2k	1	1	1	5	
+hakea_prostrata_L001	L	short_4k	1	1	1	4	
+hakea_prostrata_L001	L	sham_del	1	1	1	4	
+hakea_prostrata_L001	L	swap	1	1	1	4	
+hakea_prostrata_L002	L	WT	0	1	1	4	0
+hakea_prostrata_L002	L	short_2k	0	1	1	4	
+hakea_prostrata_L002	L	short_4k	0	1	1	4	
+hakea_prostrata_L002	L	sham_del	0	1	1	4	
+hakea_prostrata_L002	L	swap	0	1	1	4	
+hakea_prostrata_L003	L	WT	1	1	1	2	1
+hakea_prostrata_L003	L	short_2k	1	1	1	3	
+hakea_prostrata_L003	L	short_4k	1	1	1	3	
+hakea_prostrata_L003	L	sham_del	1	1	1	3	
+hakea_prostrata_L003	L	swap	1	1	1	3	
+hakea_prostrata_L004	L	WT	0	0	0	0	0
+hakea_prostrata_L004	L	short_2k	0	0	0	0	
+hakea_prostrata_L004	L	short_4k	0	0	0	0	
+hakea_prostrata_L004	L	sham_del	0	0	0	0	
+hakea_prostrata_L004	L	swap	0	0	1	2	
+hakea_prostrata_L005	L	WT	1	1	1	5	1
+hakea_prostrata_L005	L	short_2k	1	1	1	5	
+hakea_prostrata_L005	L	short_4k	1	1	1	5	
+hakea_prostrata_L005	L	sham_del	1	1	1	5	
+hakea_prostrata_L005	L	swap	1	1	1	5	
+hakea_prostrata_L006	L	WT	1	1	1	5	1
+hakea_prostrata_L006	L	short_2k	1	1	1	5	
+hakea_prostrata_L006	L	short_4k	1	1	1	5	
+hakea_prostrata_L006	L	sham_del	1	1	1	5	
+hakea_prostrata_L006	L	swap	1	1	1	4	
+hakea_prostrata_L007	L	WT	1	1	1	4	1
+hakea_prostrata_L007	L	short_2k	1	1	1	4	
+hakea_prostrata_L007	L	short_4k	1	1	1	4	
+hakea_prostrata_L007	L	sham_del	1	1	1	4	
+hakea_prostrata_L007	L	swap	0	0	2	5	
+hakea_prostrata_L008	L	WT	0	1	1	4	0
+hakea_prostrata_L008	L	short_2k	0	1	1	4	
+hakea_prostrata_L008	L	short_4k	0	1	1	3	
+hakea_prostrata_L008	L	sham_del	0	1	1	4	
+hakea_prostrata_L008	L	swap	0	1	1	6	
+hakea_prostrata_L009	L	WT	1	1	1	5	1
+hakea_prostrata_L009	L	short_2k	1	1	1	5	
+hakea_prostrata_L009	L	short_4k	1	1	1	4	
+hakea_prostrata_L009	L	sham_del	1	1	1	5	
+hakea_prostrata_L009	L	swap	1	1	1	5	
+hakea_prostrata_L010	L	WT	1	1	1	5	1
+hakea_prostrata_L010	L	short_2k	1	1	1	5	
+hakea_prostrata_L010	L	short_4k	1	1	1	6	
+hakea_prostrata_L010	L	sham_del	1	1	1	5	
+hakea_prostrata_L010	L	swap	1	1	1	5	
+hakea_prostrata_L011	L	WT	0	1	1	2	0
+hakea_prostrata_L011	L	short_2k	0	1	1	2	
+hakea_prostrata_L011	L	short_4k	0	1	1	2	
+hakea_prostrata_L011	L	sham_del	0	1	1	2	
+hakea_prostrata_L011	L	swap	0	1	1	2	
+hakea_prostrata_L012	L	WT	0	1	1	4	0
+hakea_prostrata_L012	L	short_2k	0	1	1	5	
+hakea_prostrata_L012	L	short_4k	0	1	1	5	
+hakea_prostrata_L012	L	sham_del	0	1	1	4	
+hakea_prostrata_L012	L	swap	0	0	2	6	
+hakea_prostrata_L013	L	WT	1	1	1	3	1
+hakea_prostrata_L013	L	short_2k	1	1	1	3	
+hakea_prostrata_L013	L	short_4k	1	1	1	3	
+hakea_prostrata_L013	L	sham_del	1	1	1	4	
+hakea_prostrata_L013	L	swap	1	1	1	3	
+hakea_prostrata_L014	L	WT	1	1	1	5	0
+hakea_prostrata_L014	L	short_2k	1	1	1	5	
+hakea_prostrata_L014	L	short_4k	1	1	1	5	
+hakea_prostrata_L014	L	sham_del	0	1	1	5	
+hakea_prostrata_L014	L	swap	0	0	1	5	
+hakea_prostrata_L015	L	WT	0	1	1	4	0
+hakea_prostrata_L015	L	short_2k	1	1	1	3	
+hakea_prostrata_L015	L	short_4k	1	1	1	4	
+hakea_prostrata_L015	L	sham_del	0	0	1	1	
+hakea_prostrata_L015	L	swap	0	0	2	5	
+hakea_prostrata_L016	L	WT	0	1	1	4	0
+hakea_prostrata_L016	L	short_2k	0	1	1	4	
+hakea_prostrata_L016	L	short_4k	0	1	1	2	
+hakea_prostrata_L016	L	sham_del	0	1	1	3	
+hakea_prostrata_L016	L	swap	0	1	1	4	
+hakea_prostrata_L017	L	WT	0	0	1	3	0
+hakea_prostrata_L017	L	short_2k	0	0	1	3	
+hakea_prostrata_L017	L	short_4k	0	0	1	3	
+hakea_prostrata_L017	L	sham_del	0	0	1	3	
+hakea_prostrata_L017	L	swap	0	0	1	3	
+hakea_prostrata_L018	L	WT	0	0	2	2	0
+hakea_prostrata_L018	L	short_2k	1	1	1	1	
+hakea_prostrata_L018	L	short_4k	1	1	1	1	
+hakea_prostrata_L018	L	sham_del	1	1	1	2	
+hakea_prostrata_L018	L	swap	0	0	2	2	
+hakea_prostrata_L019	L	WT	1	1	1	4	1
+hakea_prostrata_L019	L	short_2k	1	1	1	4	
+hakea_prostrata_L019	L	short_4k	0	1	1	4	
+hakea_prostrata_L019	L	sham_del	1	1	1	4	
+hakea_prostrata_L019	L	swap	1	1	1	4	
+hakea_prostrata_L020	L	WT	1	1	1	3	1
+hakea_prostrata_L020	L	short_2k	1	1	1	3	
+hakea_prostrata_L020	L	short_4k	1	1	1	3	
+hakea_prostrata_L020	L	sham_del	1	1	1	3	
+hakea_prostrata_L020	L	swap	1	1	1	2	
+hakea_prostrata_L021	L	WT	0	0	0	1	0
+hakea_prostrata_L021	L	short_2k	0	0	0	1	
+hakea_prostrata_L021	L	short_4k	0	0	0	1	
+hakea_prostrata_L021	L	sham_del	0	0	0	1	
+hakea_prostrata_L021	L	swap	0	0	0	2	
+hakea_prostrata_L022	L	WT	1	1	1	2	0
+hakea_prostrata_L022	L	short_2k	1	1	1	3	
+hakea_prostrata_L022	L	short_4k	1	1	1	2	
+hakea_prostrata_L022	L	sham_del	1	1	1	3	
+hakea_prostrata_L022	L	swap	1	1	1	3	
+hakea_prostrata_L023	L	WT	1	1	1	1	1
+hakea_prostrata_L023	L	short_2k	1	1	1	1	
+hakea_prostrata_L023	L	short_4k	1	1	1	2	
+hakea_prostrata_L023	L	sham_del	1	1	1	2	
+hakea_prostrata_L023	L	swap	1	1	1	1	
+hakea_prostrata_L024	L	WT	1	1	1	7	1
+hakea_prostrata_L024	L	short_2k	0	0	1	7	
+hakea_prostrata_L024	L	short_4k	1	1	1	7	
+hakea_prostrata_L024	L	sham_del	1	1	1	7	
+hakea_prostrata_L024	L	swap	1	1	1	7	
+hakea_prostrata_L025	L	WT	1	1	1	3	1
+hakea_prostrata_L025	L	short_2k	1	1	1	2	
+hakea_prostrata_L025	L	short_4k	1	1	1	2	
+hakea_prostrata_L025	L	sham_del	1	1	1	3	
+hakea_prostrata_L025	L	swap	1	1	1	2	
+hakea_prostrata_L026	L	WT	0	0	0	5	0
+hakea_prostrata_L026	L	short_2k	0	0	0	5	
+hakea_prostrata_L026	L	short_4k	0	0	0	5	
+hakea_prostrata_L026	L	sham_del	0	0	0	4	
+hakea_prostrata_L026	L	swap	0	0	0	6	
+hakea_prostrata_L027	L	WT	0	1	1	2	0
+hakea_prostrata_L027	L	short_2k	0	1	1	1	
+hakea_prostrata_L027	L	short_4k	0	1	1	1	
+hakea_prostrata_L027	L	sham_del	0	1	1	2	
+hakea_prostrata_L027	L	swap	0	1	1	1	
+hakea_prostrata_L028	L	WT	1	1	1	3	1
+hakea_prostrata_L028	L	short_2k	1	1	1	3	
+hakea_prostrata_L028	L	short_4k	1	1	1	3	
+hakea_prostrata_L028	L	sham_del	1	1	1	2	
+hakea_prostrata_L028	L	swap	1	1	1	3	
+hakea_prostrata_L029	L	WT	1	1	1	4	0
+hakea_prostrata_L029	L	short_2k	1	1	1	4	
+hakea_prostrata_L029	L	short_4k	1	1	1	4	
+hakea_prostrata_L029	L	sham_del	1	1	1	4	
+hakea_prostrata_L029	L	swap	1	1	1	4	
+hakea_prostrata_L030	L	WT	1	1	1	3	1
+hakea_prostrata_L030	L	short_2k	1	1	1	3	
+hakea_prostrata_L030	L	short_4k	1	1	1	2	
+hakea_prostrata_L030	L	sham_del	1	1	1	3	
+hakea_prostrata_L030	L	swap	1	1	1	3	
+hakea_prostrata_L031	L	WT	0	0	1	5	0
+hakea_prostrata_L031	L	short_2k	1	1	1	6	
+hakea_prostrata_L031	L	short_4k	1	1	1	5	
+hakea_prostrata_L031	L	sham_del	0	0	2	7	
+hakea_prostrata_L031	L	swap	0	0	1	5	
+hakea_prostrata_L032	L	WT	1	1	1	2	0
+hakea_prostrata_L032	L	short_2k	1	1	1	3	
+hakea_prostrata_L032	L	short_4k	1	1	1	2	
+hakea_prostrata_L032	L	sham_del	0	1	1	4	
+hakea_prostrata_L032	L	swap	1	1	1	2	
+hakea_prostrata_L033	L	WT	1	1	1	5	1
+hakea_prostrata_L033	L	short_2k	1	1	1	6	
+hakea_prostrata_L033	L	short_4k	1	1	1	6	
+hakea_prostrata_L033	L	sham_del	0	1	1	5	
+hakea_prostrata_L033	L	swap	1	1	1	6	
+hakea_prostrata_L034	L	WT	1	1	1	4	1
+hakea_prostrata_L034	L	short_2k	1	1	1	4	
+hakea_prostrata_L034	L	short_4k	1	1	1	4	
+hakea_prostrata_L034	L	sham_del	1	1	1	3	
+hakea_prostrata_L034	L	swap	1	1	1	4	
+hakea_prostrata_L035	L	WT	1	1	1	5	1
+hakea_prostrata_L035	L	short_2k	1	1	1	5	
+hakea_prostrata_L035	L	short_4k	1	1	1	4	
+hakea_prostrata_L035	L	sham_del	1	1	1	5	
+hakea_prostrata_L035	L	swap	1	1	1	5	
+hakea_prostrata_L036	L	WT	1	1	1	3	1
+hakea_prostrata_L036	L	short_2k	1	1	1	3	
+hakea_prostrata_L036	L	short_4k	1	1	1	3	
+hakea_prostrata_L036	L	sham_del	1	1	1	2	
+hakea_prostrata_L036	L	swap	1	1	1	3	
+hakea_prostrata_L037	L	WT	0	0	1	5	0
+hakea_prostrata_L037	L	short_2k	1	1	1	4	
+hakea_prostrata_L037	L	short_4k	1	1	1	4	
+hakea_prostrata_L037	L	sham_del	1	1	1	3	
+hakea_prostrata_L037	L	swap	0	1	1	5	
+hakea_prostrata_L038	L	WT	1	1	1	4	1
+hakea_prostrata_L038	L	short_2k	1	1	1	4	
+hakea_prostrata_L038	L	short_4k	1	1	1	4	
+hakea_prostrata_L038	L	sham_del	1	1	1	4	
+hakea_prostrata_L038	L	swap	1	1	1	4	
+hakea_prostrata_L039	L	WT	1	1	1	1	0
+hakea_prostrata_L039	L	short_2k	1	1	1	1	
+hakea_prostrata_L039	L	short_4k	1	1	1	1	
+hakea_prostrata_L039	L	sham_del	1	1	1	1	
+hakea_prostrata_L039	L	swap	1	1	1	1	
+hakea_prostrata_L040	L	WT	0	0	1	2	1
+hakea_prostrata_L040	L	short_2k	1	1	1	2	
+hakea_prostrata_L040	L	short_4k	1	1	1	2	
+hakea_prostrata_L040	L	sham_del	1	1	1	2	
+hakea_prostrata_L040	L	swap	1	1	1	2	
+hakea_prostrata_L041	L	WT	0	1	1	3	0
+hakea_prostrata_L041	L	short_2k	0	1	1	4	
+hakea_prostrata_L041	L	short_4k	0	1	1	4	
+hakea_prostrata_L041	L	sham_del	0	1	1	4	
+hakea_prostrata_L041	L	swap	0	1	1	3	
+hakea_prostrata_L042	L	WT	1	1	1	4	1
+hakea_prostrata_L042	L	short_2k	1	1	1	4	
+hakea_prostrata_L042	L	short_4k	1	1	1	5	
+hakea_prostrata_L042	L	sham_del	1	1	1	4	
+hakea_prostrata_L042	L	swap	1	1	1	4	
+hakea_prostrata_L043	L	WT	0	0	1	3	0
+hakea_prostrata_L043	L	short_2k	0	0	1	3	
+hakea_prostrata_L043	L	short_4k	0	0	1	3	
+hakea_prostrata_L043	L	sham_del	0	0	1	3	
+hakea_prostrata_L043	L	swap	0	0	1	3	
+hakea_prostrata_L044	L	WT	1	1	1	4	1
+hakea_prostrata_L044	L	short_2k	1	1	1	4	
+hakea_prostrata_L044	L	short_4k	1	1	1	4	
+hakea_prostrata_L044	L	sham_del	1	1	1	4	
+hakea_prostrata_L044	L	swap	1	1	1	4	
+hakea_prostrata_L045	L	WT	1	1	1	3	1
+hakea_prostrata_L045	L	short_2k	1	1	1	3	
+hakea_prostrata_L045	L	short_4k	1	1	1	3	
+hakea_prostrata_L045	L	sham_del	1	1	1	3	
+hakea_prostrata_L045	L	swap	1	1	1	3	
+hakea_prostrata_L046	L	WT	1	1	1	3	1
+hakea_prostrata_L046	L	short_2k	0	1	1	3	
+hakea_prostrata_L046	L	short_4k	1	1	1	4	
+hakea_prostrata_L046	L	sham_del	1	1	1	3	
+hakea_prostrata_L046	L	swap	0	0	1	3	
+hakea_prostrata_L047	L	WT	1	1	1	3	1
+hakea_prostrata_L047	L	short_2k	1	1	1	4	
+hakea_prostrata_L047	L	short_4k	1	1	1	5	
+hakea_prostrata_L047	L	sham_del	1	1	1	4	
+hakea_prostrata_L047	L	swap	1	1	1	4	
+hakea_prostrata_L048	L	WT	1	1	1	5	1
+hakea_prostrata_L048	L	short_2k	1	1	1	3	
+hakea_prostrata_L048	L	short_4k	1	1	1	3	
+hakea_prostrata_L048	L	sham_del	1	1	1	4	
+hakea_prostrata_L048	L	swap	1	1	1	5	
+hakea_prostrata_L049	L	WT	0	1	1	4	0
+hakea_prostrata_L049	L	short_2k	0	1	1	4	
+hakea_prostrata_L049	L	short_4k	0	1	1	4	
+hakea_prostrata_L049	L	sham_del	0	1	1	4	
+hakea_prostrata_L049	L	swap	0	1	1	4	
+hakea_prostrata_L050	L	WT	1	1	1	4	1
+hakea_prostrata_L050	L	short_2k	1	1	1	3	
+hakea_prostrata_L050	L	short_4k	1	1	1	3	
+hakea_prostrata_L050	L	sham_del	1	1	1	3	
+hakea_prostrata_L050	L	swap	1	1	1	3	
+hakea_prostrata_L051	L	WT	1	1	1	7	1
+hakea_prostrata_L051	L	short_2k	1	1	1	7	
+hakea_prostrata_L051	L	short_4k	1	1	1	8	
+hakea_prostrata_L051	L	sham_del	1	1	1	8	
+hakea_prostrata_L051	L	swap	1	1	1	7	
+hakea_prostrata_L052	L	WT	1	1	1	4	1
+hakea_prostrata_L052	L	short_2k	1	1	1	4	
+hakea_prostrata_L052	L	short_4k	1	1	1	4	
+hakea_prostrata_L052	L	sham_del	1	1	1	4	
+hakea_prostrata_L052	L	swap	1	1	1	4	
+hakea_prostrata_L053	L	WT	1	1	1	3	1
+hakea_prostrata_L053	L	short_2k	1	1	1	2	
+hakea_prostrata_L053	L	short_4k	1	1	1	3	
+hakea_prostrata_L053	L	sham_del	1	1	1	2	
+hakea_prostrata_L053	L	swap	1	1	1	3	
+hakea_prostrata_L054	L	WT	1	1	1	4	1
+hakea_prostrata_L054	L	short_2k	1	1	1	4	
+hakea_prostrata_L054	L	short_4k	0	0	1	4	
+hakea_prostrata_L054	L	sham_del	1	1	1	4	
+hakea_prostrata_L054	L	swap	1	1	1	4	
+hakea_prostrata_L055	L	WT	0	0	1	4	0
+hakea_prostrata_L055	L	short_2k	0	1	1	5	
+hakea_prostrata_L055	L	short_4k	0	1	1	4	
+hakea_prostrata_L055	L	sham_del	0	0	1	4	
+hakea_prostrata_L055	L	swap	0	1	1	4	
+hakea_prostrata_L056	L	WT	1	1	1	3	1
+hakea_prostrata_L056	L	short_2k	1	1	1	3	
+hakea_prostrata_L056	L	short_4k	1	1	1	3	
+hakea_prostrata_L056	L	sham_del	1	1	1	3	
+hakea_prostrata_L056	L	swap	1	1	1	3	
+hakea_prostrata_L057	L	WT	1	1	1	7	1
+hakea_prostrata_L057	L	short_2k	1	1	1	6	
+hakea_prostrata_L057	L	short_4k	1	1	1	6	
+hakea_prostrata_L057	L	sham_del	1	1	1	5	
+hakea_prostrata_L057	L	swap	1	1	1	7	
+hakea_prostrata_L058	L	WT	1	1	1	2	1
+hakea_prostrata_L058	L	short_2k	1	1	1	2	
+hakea_prostrata_L058	L	short_4k	1	1	1	2	
+hakea_prostrata_L058	L	sham_del	1	1	1	2	
+hakea_prostrata_L058	L	swap	1	1	1	2	
+hakea_prostrata_L059	L	WT	1	1	1	2	0
+hakea_prostrata_L059	L	short_2k	1	1	1	1	
+hakea_prostrata_L059	L	short_4k	1	1	1	2	
+hakea_prostrata_L059	L	sham_del	0	1	1	1	
+hakea_prostrata_L059	L	swap	1	1	1	2	
+hakea_prostrata_S000	S	WT	1	1	1	4	1
+hakea_prostrata_S000	S	ext_4k	1	1	1	4	
+hakea_prostrata_S000	S	ext_8k	1	1	1	4	
+hakea_prostrata_S000	S	ext_16k	0	1	1	4	
+hakea_prostrata_S000	S	sham_ins_8k	1	1	1	4	
+hakea_prostrata_S000	S	ext_8k_shuf	0	0	1	4	
+hakea_prostrata_S001	S	WT	1	1	1	4	1
+hakea_prostrata_S001	S	ext_4k	1	1	1	4	
+hakea_prostrata_S001	S	ext_8k	1	1	1	4	
+hakea_prostrata_S001	S	ext_16k	0	0	1	4	
+hakea_prostrata_S001	S	sham_ins_8k	1	1	1	4	
+hakea_prostrata_S001	S	ext_8k_shuf	1	1	1	4	
+hakea_prostrata_S002	S	WT	1	1	1	2	1
+hakea_prostrata_S002	S	ext_4k	0	0	1	3	
+hakea_prostrata_S002	S	ext_8k	0	0	2	4	
+hakea_prostrata_S002	S	ext_16k	0	0	1	2	
+hakea_prostrata_S002	S	sham_ins_8k	1	1	1	3	
+hakea_prostrata_S002	S	ext_8k_shuf	1	1	1	2	
+hakea_prostrata_S003	S	WT	0	1	1	6	0
+hakea_prostrata_S003	S	ext_4k	0	1	1	6	
+hakea_prostrata_S003	S	ext_8k	0	0	1	6	
+hakea_prostrata_S003	S	ext_16k	0	0	2	7	
+hakea_prostrata_S003	S	sham_ins_8k	0	1	1	6	
+hakea_prostrata_S003	S	ext_8k_shuf	0	1	1	6	
+hakea_prostrata_S004	S	WT	1	1	1	1	1
+hakea_prostrata_S004	S	ext_4k	1	1	1	1	
+hakea_prostrata_S004	S	ext_8k	1	1	1	1	
+hakea_prostrata_S004	S	ext_16k	1	1	1	1	
+hakea_prostrata_S004	S	sham_ins_8k	1	1	1	1	
+hakea_prostrata_S004	S	ext_8k_shuf	1	1	1	1	
+hakea_prostrata_S005	S	WT	1	1	1	8	1
+hakea_prostrata_S005	S	ext_4k	0	0	1	7	
+hakea_prostrata_S005	S	ext_8k	0	0	1	7	
+hakea_prostrata_S005	S	ext_16k	0	0	1	8	
+hakea_prostrata_S005	S	sham_ins_8k	1	1	1	8	
+hakea_prostrata_S005	S	ext_8k_shuf	1	1	1	7	
+hakea_prostrata_S006	S	WT	0	1	1	4	0
+hakea_prostrata_S006	S	ext_4k	0	0	1	7	
+hakea_prostrata_S006	S	ext_8k	0	0	1	5	
+hakea_prostrata_S006	S	ext_16k	0	0	1	7	
+hakea_prostrata_S006	S	sham_ins_8k	0	1	1	4	
+hakea_prostrata_S006	S	ext_8k_shuf	0	1	1	4	
+hakea_prostrata_S007	S	WT	1	1	1	4	1
+hakea_prostrata_S007	S	ext_4k	1	1	1	4	
+hakea_prostrata_S007	S	ext_8k	1	1	1	4	
+hakea_prostrata_S007	S	ext_16k	1	1	1	4	
+hakea_prostrata_S007	S	sham_ins_8k	1	1	1	4	
+hakea_prostrata_S007	S	ext_8k_shuf	1	1	1	4	
+hakea_prostrata_S008	S	WT	1	1	1	5	1
+hakea_prostrata_S008	S	ext_4k	1	1	1	5	
+hakea_prostrata_S008	S	ext_8k	1	1	1	5	
+hakea_prostrata_S008	S	ext_16k	1	1	1	5	
+hakea_prostrata_S008	S	sham_ins_8k	1	1	1	5	
+hakea_prostrata_S008	S	ext_8k_shuf	1	1	1	5	
+hakea_prostrata_S009	S	WT	0	1	1	3	0
+hakea_prostrata_S009	S	ext_4k	0	1	1	4	
+hakea_prostrata_S009	S	ext_8k	0	1	1	4	
+hakea_prostrata_S009	S	ext_16k	0	1	1	4	
+hakea_prostrata_S009	S	sham_ins_8k	0	1	1	4	
+hakea_prostrata_S009	S	ext_8k_shuf	0	1	1	4	
+hakea_prostrata_S010	S	WT	1	1	1	4	1
+hakea_prostrata_S010	S	ext_4k	1	1	1	3	
+hakea_prostrata_S010	S	ext_8k	1	1	1	4	
+hakea_prostrata_S010	S	ext_16k	1	1	1	3	
+hakea_prostrata_S010	S	sham_ins_8k	1	1	1	4	
+hakea_prostrata_S010	S	ext_8k_shuf	1	1	1	4	
+hakea_prostrata_S011	S	WT	1	1	1	3	1
+hakea_prostrata_S011	S	ext_4k	1	1	1	3	
+hakea_prostrata_S011	S	ext_8k	0	0	0	2	
+hakea_prostrata_S011	S	ext_16k	0	0	0	2	
+hakea_prostrata_S011	S	sham_ins_8k	1	1	1	3	
+hakea_prostrata_S011	S	ext_8k_shuf	0	0	0	2	
+hakea_prostrata_S012	S	WT	1	1	1	5	1
+hakea_prostrata_S012	S	ext_4k	0	0	1	5	
+hakea_prostrata_S012	S	ext_8k	1	1	1	5	
+hakea_prostrata_S012	S	ext_16k	0	0	0	4	
+hakea_prostrata_S012	S	sham_ins_8k	1	1	1	5	
+hakea_prostrata_S012	S	ext_8k_shuf	1	1	1	5	
+hakea_prostrata_S013	S	WT	1	1	1	3	1
+hakea_prostrata_S013	S	ext_4k	1	1	1	3	
+hakea_prostrata_S013	S	ext_8k	1	1	1	3	
+hakea_prostrata_S013	S	ext_16k	1	1	1	4	
+hakea_prostrata_S013	S	sham_ins_8k	1	1	1	3	
+hakea_prostrata_S013	S	ext_8k_shuf	1	1	1	3	
+hakea_prostrata_S014	S	WT	1	1	1	6	1
+hakea_prostrata_S014	S	ext_4k	1	1	1	6	
+hakea_prostrata_S014	S	ext_8k	0	0	1	6	
+hakea_prostrata_S014	S	ext_16k	1	1	1	6	
+hakea_prostrata_S014	S	sham_ins_8k	1	1	1	6	
+hakea_prostrata_S014	S	ext_8k_shuf	0	0	1	6	
+hakea_prostrata_S015	S	WT	1	1	1	4	1
+hakea_prostrata_S015	S	ext_4k	0	0	1	4	
+hakea_prostrata_S015	S	ext_8k	0	0	1	4	
+hakea_prostrata_S015	S	ext_16k	0	0	1	4	
+hakea_prostrata_S015	S	sham_ins_8k	1	1	1	4	
+hakea_prostrata_S015	S	ext_8k_shuf	0	0	2	5	
+hakea_prostrata_S016	S	WT	1	1	1	7	1
+hakea_prostrata_S016	S	ext_4k	0	0	1	7	
+hakea_prostrata_S016	S	ext_8k	0	0	0	6	
+hakea_prostrata_S016	S	ext_16k	0	0	0	6	
+hakea_prostrata_S016	S	sham_ins_8k	0	0	0	6	
+hakea_prostrata_S016	S	ext_8k_shuf	0	0	1	7	
+hakea_prostrata_S017	S	WT	1	1	1	3	1
+hakea_prostrata_S017	S	ext_4k	1	1	1	3	
+hakea_prostrata_S017	S	ext_8k	0	0	1	3	
+hakea_prostrata_S017	S	ext_16k	1	1	1	3	
+hakea_prostrata_S017	S	sham_ins_8k	1	1	1	3	
+hakea_prostrata_S017	S	ext_8k_shuf	1	1	1	3	
+hakea_prostrata_S018	S	WT	1	1	1	6	1
+hakea_prostrata_S018	S	ext_4k	1	1	1	6	
+hakea_prostrata_S018	S	ext_8k	0	0	2	7	
+hakea_prostrata_S018	S	ext_16k	1	1	1	6	
+hakea_prostrata_S018	S	sham_ins_8k	1	1	1	6	
+hakea_prostrata_S018	S	ext_8k_shuf	1	1	1	6	
+hakea_prostrata_S019	S	WT	0	0	1	8	0
+hakea_prostrata_S019	S	ext_4k	0	0	1	7	
+hakea_prostrata_S019	S	ext_8k	0	0	1	7	
+hakea_prostrata_S019	S	ext_16k	0	0	1	8	
+hakea_prostrata_S019	S	sham_ins_8k	0	0	1	9	
+hakea_prostrata_S019	S	ext_8k_shuf	0	0	1	7	
+hakea_prostrata_S020	S	WT	1	1	1	4	1
+hakea_prostrata_S020	S	ext_4k	1	1	1	4	
+hakea_prostrata_S020	S	ext_8k	1	1	1	4	
+hakea_prostrata_S020	S	ext_16k	0	0	2	5	
+hakea_prostrata_S020	S	sham_ins_8k	1	1	1	4	
+hakea_prostrata_S020	S	ext_8k_shuf	1	1	1	4	
+hakea_prostrata_S021	S	WT	0	1	1	4	0
+hakea_prostrata_S021	S	ext_4k	0	0	0	3	
+hakea_prostrata_S021	S	ext_8k	0	0	0	3	
+hakea_prostrata_S021	S	ext_16k	0	0	0	3	
+hakea_prostrata_S021	S	sham_ins_8k	0	1	1	4	
+hakea_prostrata_S021	S	ext_8k_shuf	1	1	1	4	
+hakea_prostrata_S022	S	WT	1	1	1	3	1
+hakea_prostrata_S022	S	ext_4k	1	1	1	3	
+hakea_prostrata_S022	S	ext_8k	1	1	1	3	
+hakea_prostrata_S022	S	ext_16k	1	1	1	3	
+hakea_prostrata_S022	S	sham_ins_8k	1	1	1	3	
+hakea_prostrata_S022	S	ext_8k_shuf	1	1	1	3	
+hakea_prostrata_S023	S	WT	0	0	1	2	0
+hakea_prostrata_S023	S	ext_4k	0	0	1	2	
+hakea_prostrata_S023	S	ext_8k	0	0	2	4	
+hakea_prostrata_S023	S	ext_16k	0	0	1	3	
+hakea_prostrata_S023	S	sham_ins_8k	0	0	1	3	
+hakea_prostrata_S023	S	ext_8k_shuf	0	0	1	3	
+hakea_prostrata_S024	S	WT	1	1	1	3	1
+hakea_prostrata_S024	S	ext_4k	1	1	1	4	
+hakea_prostrata_S024	S	ext_8k	1	1	1	4	
+hakea_prostrata_S024	S	ext_16k	1	1	1	4	
+hakea_prostrata_S024	S	sham_ins_8k	1	1	1	3	
+hakea_prostrata_S024	S	ext_8k_shuf	1	1	1	3	
+hakea_prostrata_S025	S	WT	0	1	1	1	0
+hakea_prostrata_S025	S	ext_4k	0	1	2	2	
+hakea_prostrata_S025	S	ext_8k	0	1	1	1	
+hakea_prostrata_S025	S	ext_16k	0	0	3	4	
+hakea_prostrata_S025	S	sham_ins_8k	0	1	1	1	
+hakea_prostrata_S025	S	ext_8k_shuf	0	0	2	2	
+hakea_prostrata_S026	S	WT	1	1	1	5	1
+hakea_prostrata_S026	S	ext_4k	0	0	1	5	
+hakea_prostrata_S026	S	ext_8k	0	0	1	5	
+hakea_prostrata_S026	S	ext_16k	0	0	0	4	
+hakea_prostrata_S026	S	sham_ins_8k	1	1	1	5	
+hakea_prostrata_S026	S	ext_8k_shuf	0	0	1	5	
+hakea_prostrata_S027	S	WT	1	1	1	3	1
+hakea_prostrata_S027	S	ext_4k	0	0	0	2	
+hakea_prostrata_S027	S	ext_8k	0	0	1	5	
+hakea_prostrata_S027	S	ext_16k	0	0	1	4	
+hakea_prostrata_S027	S	sham_ins_8k	1	1	1	3	
+hakea_prostrata_S027	S	ext_8k_shuf	0	0	1	3	
+hakea_prostrata_S028	S	WT	0	0	1	7	0
+hakea_prostrata_S028	S	ext_4k	0	0	2	6	
+hakea_prostrata_S028	S	ext_8k	0	0	2	8	
+hakea_prostrata_S028	S	ext_16k	0	0	2	8	
+hakea_prostrata_S028	S	sham_ins_8k	0	0	1	7	
+hakea_prostrata_S028	S	ext_8k_shuf	0	0	2	8	
+hakea_prostrata_S029	S	WT	1	1	1	5	1
+hakea_prostrata_S029	S	ext_4k	1	1	1	5	
+hakea_prostrata_S029	S	ext_8k	1	1	1	5	
+hakea_prostrata_S029	S	ext_16k	1	1	1	5	
+hakea_prostrata_S029	S	sham_ins_8k	1	1	1	5	
+hakea_prostrata_S029	S	ext_8k_shuf	1	1	1	5	
+hakea_prostrata_S030	S	WT	1	1	1	1	1
+hakea_prostrata_S030	S	ext_4k	0	0	1	1	
+hakea_prostrata_S030	S	ext_8k	0	0	1	1	
+hakea_prostrata_S030	S	ext_16k	0	0	0	0	
+hakea_prostrata_S030	S	sham_ins_8k	1	1	1	1	
+hakea_prostrata_S030	S	ext_8k_shuf	0	0	1	1	
+hakea_prostrata_S031	S	WT	0	1	1	5	0
+hakea_prostrata_S031	S	ext_4k	0	0	1	5	
+hakea_prostrata_S031	S	ext_8k	0	1	1	5	
+hakea_prostrata_S031	S	ext_16k	0	0	1	5	
+hakea_prostrata_S031	S	sham_ins_8k	0	1	1	5	
+hakea_prostrata_S031	S	ext_8k_shuf	0	0	2	6	
+hakea_prostrata_S032	S	WT	1	1	1	3	1
+hakea_prostrata_S032	S	ext_4k	0	0	1	3	
+hakea_prostrata_S032	S	ext_8k	0	0	1	3	
+hakea_prostrata_S032	S	ext_16k	0	0	0	3	
+hakea_prostrata_S032	S	sham_ins_8k	1	1	1	3	
+hakea_prostrata_S032	S	ext_8k_shuf	1	1	1	3	
+hakea_prostrata_S033	S	WT	1	1	1	2	1
+hakea_prostrata_S033	S	ext_4k	1	1	1	2	
+hakea_prostrata_S033	S	ext_8k	1	1	1	2	
+hakea_prostrata_S033	S	ext_16k	1	1	1	2	
+hakea_prostrata_S033	S	sham_ins_8k	1	1	1	2	
+hakea_prostrata_S033	S	ext_8k_shuf	1	1	1	2	
+hakea_prostrata_S034	S	WT	0	0	1	4	0
+hakea_prostrata_S034	S	ext_4k	0	0	0	5	
+hakea_prostrata_S034	S	ext_8k	0	0	0	5	
+hakea_prostrata_S034	S	ext_16k	0	0	0	5	
+hakea_prostrata_S034	S	sham_ins_8k	0	0	1	5	
+hakea_prostrata_S034	S	ext_8k_shuf	0	0	0	5	
+hakea_prostrata_S035	S	WT	1	1	1	5	1
+hakea_prostrata_S035	S	ext_4k	1	1	1	5	
+hakea_prostrata_S035	S	ext_8k	1	1	1	5	
+hakea_prostrata_S035	S	ext_16k	1	1	1	5	
+hakea_prostrata_S035	S	sham_ins_8k	1	1	1	5	
+hakea_prostrata_S035	S	ext_8k_shuf	0	0	2	6	
+hakea_prostrata_S036	S	WT	1	1	1	9	1
+hakea_prostrata_S036	S	ext_4k	1	1	1	9	
+hakea_prostrata_S036	S	ext_8k	0	0	2	10	
+hakea_prostrata_S036	S	ext_16k	0	0	2	10	
+hakea_prostrata_S036	S	sham_ins_8k	1	1	1	9	
+hakea_prostrata_S036	S	ext_8k_shuf	0	0	2	10	
+hakea_prostrata_S037	S	WT	1	1	1	1	0
+hakea_prostrata_S037	S	ext_4k	0	0	1	1	
+hakea_prostrata_S037	S	ext_8k	0	0	1	2	
+hakea_prostrata_S037	S	ext_16k	0	0	1	2	
+hakea_prostrata_S037	S	sham_ins_8k	1	1	1	1	
+hakea_prostrata_S037	S	ext_8k_shuf	0	0	1	1	
+hakea_prostrata_S038	S	WT	1	1	1	3	1
+hakea_prostrata_S038	S	ext_4k	1	1	1	3	
+hakea_prostrata_S038	S	ext_8k	1	1	1	3	
+hakea_prostrata_S038	S	ext_16k	1	1	1	3	
+hakea_prostrata_S038	S	sham_ins_8k	1	1	1	3	
+hakea_prostrata_S038	S	ext_8k_shuf	1	1	1	3	
+hakea_prostrata_S039	S	WT	0	0	2	7	0
+hakea_prostrata_S039	S	ext_4k	0	0	2	7	
+hakea_prostrata_S039	S	ext_8k	0	0	2	7	
+hakea_prostrata_S039	S	ext_16k	0	0	1	6	
+hakea_prostrata_S039	S	sham_ins_8k	0	0	2	7	
+hakea_prostrata_S039	S	ext_8k_shuf	0	0	2	7	
+hakea_prostrata_S040	S	WT	1	1	1	5	1
+hakea_prostrata_S040	S	ext_4k	1	1	1	5	
+hakea_prostrata_S040	S	ext_8k	1	1	1	5	
+hakea_prostrata_S040	S	ext_16k	0	0	1	6	
+hakea_prostrata_S040	S	sham_ins_8k	1	1	1	7	
+hakea_prostrata_S040	S	ext_8k_shuf	0	0	1	6	
+hakea_prostrata_S041	S	WT	1	1	1	5	1
+hakea_prostrata_S041	S	ext_4k	0	0	2	6	
+hakea_prostrata_S041	S	ext_8k	0	0	2	6	
+hakea_prostrata_S041	S	ext_16k	0	0	2	6	
+hakea_prostrata_S041	S	sham_ins_8k	1	1	1	5	
+hakea_prostrata_S041	S	ext_8k_shuf	1	1	1	5	
+hakea_prostrata_S042	S	WT	1	1	1	9	1
+hakea_prostrata_S042	S	ext_4k	1	1	1	10	
+hakea_prostrata_S042	S	ext_8k	1	1	1	8	
+hakea_prostrata_S042	S	ext_16k	1	1	1	9	
+hakea_prostrata_S042	S	sham_ins_8k	1	1	1	8	
+hakea_prostrata_S042	S	ext_8k_shuf	1	1	1	8	
+hakea_prostrata_S043	S	WT	0	0	0	1	0
+hakea_prostrata_S043	S	ext_4k	0	0	0	2	
+hakea_prostrata_S043	S	ext_8k	0	0	0	2	
+hakea_prostrata_S043	S	ext_16k	0	0	0	2	
+hakea_prostrata_S043	S	sham_ins_8k	0	0	0	2	
+hakea_prostrata_S043	S	ext_8k_shuf	0	0	0	2	
+hakea_prostrata_S044	S	WT	0	0	0	0	0
+hakea_prostrata_S044	S	ext_4k	0	0	0	1	
+hakea_prostrata_S044	S	ext_8k	0	0	0	1	
+hakea_prostrata_S044	S	ext_16k	0	0	0	3	
+hakea_prostrata_S044	S	sham_ins_8k	0	0	0	2	
+hakea_prostrata_S044	S	ext_8k_shuf	0	0	0	1	
+hakea_prostrata_S045	S	WT	1	1	1	4	1
+hakea_prostrata_S045	S	ext_4k	1	1	1	5	
+hakea_prostrata_S045	S	ext_8k	1	1	1	5	
+hakea_prostrata_S045	S	ext_16k	1	1	1	5	
+hakea_prostrata_S045	S	sham_ins_8k	1	1	1	5	
+hakea_prostrata_S045	S	ext_8k_shuf	1	1	1	5	
+hakea_prostrata_S046	S	WT	0	0	0	3	0
+hakea_prostrata_S046	S	ext_4k	0	0	0	3	
+hakea_prostrata_S046	S	ext_8k	0	0	0	3	
+hakea_prostrata_S046	S	ext_16k	0	0	0	3	
+hakea_prostrata_S046	S	sham_ins_8k	0	0	0	3	
+hakea_prostrata_S046	S	ext_8k_shuf	0	0	0	3	
+hakea_prostrata_S047	S	WT	1	1	1	4	1
+hakea_prostrata_S047	S	ext_4k	0	0	2	5	
+hakea_prostrata_S047	S	ext_8k	1	1	1	4	
+hakea_prostrata_S047	S	ext_16k	1	1	1	4	
+hakea_prostrata_S047	S	sham_ins_8k	1	1	1	4	
+hakea_prostrata_S047	S	ext_8k_shuf	0	0	2	5	
+hakea_prostrata_S048	S	WT	1	1	1	5	1
+hakea_prostrata_S048	S	ext_4k	1	1	1	6	
+hakea_prostrata_S048	S	ext_8k	0	0	1	7	
+hakea_prostrata_S048	S	ext_16k	0	0	1	7	
+hakea_prostrata_S048	S	sham_ins_8k	1	1	1	6	
+hakea_prostrata_S048	S	ext_8k_shuf	1	1	1	7	
+hakea_prostrata_S049	S	WT	1	1	1	5	1
+hakea_prostrata_S049	S	ext_4k	1	1	1	5	
+hakea_prostrata_S049	S	ext_8k	1	1	1	5	
+hakea_prostrata_S049	S	ext_16k	0	0	2	6	
+hakea_prostrata_S049	S	sham_ins_8k	1	1	1	5	
+hakea_prostrata_S049	S	ext_8k_shuf	1	1	1	5	
+hakea_prostrata_S050	S	WT	1	1	1	6	1
+hakea_prostrata_S050	S	ext_4k	1	1	1	5	
+hakea_prostrata_S050	S	ext_8k	1	1	1	7	
+hakea_prostrata_S050	S	ext_16k	1	1	1	6	
+hakea_prostrata_S050	S	sham_ins_8k	1	1	1	5	
+hakea_prostrata_S050	S	ext_8k_shuf	1	1	1	6	
+hakea_prostrata_S051	S	WT	1	1	1	3	1
+hakea_prostrata_S051	S	ext_4k	0	0	0	4	
+hakea_prostrata_S051	S	ext_8k	0	0	1	4	
+hakea_prostrata_S051	S	ext_16k	0	0	0	3	
+hakea_prostrata_S051	S	sham_ins_8k	1	1	1	3	
+hakea_prostrata_S051	S	ext_8k_shuf	1	1	1	2	
+hakea_prostrata_S052	S	WT	1	1	1	5	1
+hakea_prostrata_S052	S	ext_4k	1	1	1	5	
+hakea_prostrata_S052	S	ext_8k	1	1	1	5	
+hakea_prostrata_S052	S	ext_16k	1	1	1	5	
+hakea_prostrata_S052	S	sham_ins_8k	1	1	1	5	
+hakea_prostrata_S052	S	ext_8k_shuf	1	1	1	5	
+hakea_prostrata_S053	S	WT	1	1	1	5	1
+hakea_prostrata_S053	S	ext_4k	0	0	0	4	
+hakea_prostrata_S053	S	ext_8k	0	0	0	4	
+hakea_prostrata_S053	S	ext_16k	0	0	0	4	
+hakea_prostrata_S053	S	sham_ins_8k	1	1	1	5	
+hakea_prostrata_S053	S	ext_8k_shuf	1	1	1	5	
+hakea_prostrata_S054	S	WT	1	1	1	1	1
+hakea_prostrata_S054	S	ext_4k	1	1	1	1	
+hakea_prostrata_S054	S	ext_8k	1	1	1	2	
+hakea_prostrata_S054	S	ext_16k	1	1	1	2	
+hakea_prostrata_S054	S	sham_ins_8k	1	1	1	2	
+hakea_prostrata_S054	S	ext_8k_shuf	0	0	2	3	
+hakea_prostrata_S055	S	WT	1	1	1	4	1
+hakea_prostrata_S055	S	ext_4k	1	1	1	4	
+hakea_prostrata_S055	S	ext_8k	1	1	1	4	
+hakea_prostrata_S055	S	ext_16k	1	1	1	4	
+hakea_prostrata_S055	S	sham_ins_8k	1	1	1	4	
+hakea_prostrata_S055	S	ext_8k_shuf	0	0	1	4	
+hakea_prostrata_S056	S	WT	1	1	1	1	1
+hakea_prostrata_S056	S	ext_4k	1	1	1	1	
+hakea_prostrata_S056	S	ext_8k	1	1	1	2	
+hakea_prostrata_S056	S	ext_16k	1	1	1	2	
+hakea_prostrata_S056	S	sham_ins_8k	1	1	1	1	
+hakea_prostrata_S056	S	ext_8k_shuf	0	0	1	1	
+hakea_prostrata_S057	S	WT	0	0	2	7	0
+hakea_prostrata_S057	S	ext_4k	0	0	1	6	
+hakea_prostrata_S057	S	ext_8k	0	0	1	6	
+hakea_prostrata_S057	S	ext_16k	0	0	1	6	
+hakea_prostrata_S057	S	sham_ins_8k	0	0	2	7	
+hakea_prostrata_S057	S	ext_8k_shuf	0	0	2	7	
+hakea_prostrata_S058	S	WT	1	1	1	1	1
+hakea_prostrata_S058	S	ext_4k	1	1	1	2	
+hakea_prostrata_S058	S	ext_8k	1	1	1	2	
+hakea_prostrata_S058	S	ext_16k	1	1	1	2	
+hakea_prostrata_S058	S	sham_ins_8k	1	1	1	1	
+hakea_prostrata_S058	S	ext_8k_shuf	1	1	1	2	
+hakea_prostrata_S059	S	WT	0	1	1	2	0
+hakea_prostrata_S059	S	ext_4k	0	1	1	2	
+hakea_prostrata_S059	S	ext_8k	0	1	1	2	
+hakea_prostrata_S059	S	ext_16k	0	1	1	2	
+hakea_prostrata_S059	S	sham_ins_8k	0	1	1	2	
+hakea_prostrata_S059	S	ext_8k_shuf	0	0	1	3	

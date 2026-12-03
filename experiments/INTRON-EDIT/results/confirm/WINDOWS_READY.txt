@@ -1,0 +1,13 @@
+# C1 确认集窗口已就绪 (2026-12-03 11:54)
+Baobab: /home/users/j/jwang/coding-rna/outputs/INTRON-EDIT_CONFIRM/windows/<species>_C/{records.fa (原大小写), records.upper.fa (大写), manifest.json, samples.tsv}
+  物种: eschscholzia_californica, themeda_triandra; 每物种 150 个 S 样本 x 6 条件(WT, ext_4k, ext_8k, sham_ins_8k, ext_16k, sham_ins_16k) = 900 条记录; 窗口 = CDS 跨度 +-20 kb
+  _W45 = 同样本、同编辑、窗口 +-45 kb（仅 Helixer 用）
+ont: ~/coding-rna/outputs/INTRON-EDIT_CONFIRM/windows/ (同内容, md5 一致)
+  窗口一致性检查(verify_windows2.py): 起止密码子/内部终止/CDS mod3/CDS 逐碱基不变/内含子长度/坐标往返/未编辑碱基=基因组 全部为 0
+  记录名: <species>_S<idx>_<cond>; manifest.json 的 samples[].recs[cond].pieces 为坐标映射（0-based 半开: [edit_start, edit_end, orig_start]，orig_start=-1 表示插入）
+  参考: ont outputs/PANEL-P6/_refcache/ref_<contig>.pkl 的 refs（样本 ref_id、exons 已写在 manifest）
+md5 (records.fa):
+860e865348a54eeb003fa4fd745df6d0  INTRON-EDIT_CONFIRM/windows/eschscholzia_californica_C/records.fa
+f256713afea8213c0b319e525e551d9d  INTRON-EDIT_CONFIRM/windows/eschscholzia_californica_W45/records.fa
+00b374258fc925517db1369ffa99dfd2  INTRON-EDIT_CONFIRM/windows/themeda_triandra_C/records.fa
+c8869d88857847ad48f890a8dca6d4f9  INTRON-EDIT_CONFIRM/windows/themeda_triandra_W45/records.fa

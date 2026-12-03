@@ -1,0 +1,32 @@
+{
+ "dryas_octopetala": {
+  "n_mrna": 30373,
+  "n_mrna_supp": 23288,
+  "n_mrna_has_me": 30373,
+  "unmapped_ref_ids": 0
+ },
+ "eschscholzia_californica": {
+  "n_mrna": 42020,
+  "n_mrna_supp": 27547,
+  "n_mrna_has_me": 42020,
+  "unmapped_ref_ids": 0
+ },
+ "akebia_trifoliata": {
+  "n_mrna": 43352,
+  "n_mrna_supp": 37906,
+  "n_mrna_has_me": 43267,
+  "unmapped_ref_ids": 0
+ },
+ "hakea_prostrata": {
+  "n_mrna": 34200,
+  "n_mrna_supp": 27289,
+  "n_mrna_has_me": 34200,
+  "unmapped_ref_ids": 0
+ },
+ "amborella_trichopoda": {
+  "n_mrna": 51765,
+  "n_mrna_supp": 48479,
+  "n_mrna_has_me": 51666,
+  "unmapped_ref_ids": 0
+ }
+}

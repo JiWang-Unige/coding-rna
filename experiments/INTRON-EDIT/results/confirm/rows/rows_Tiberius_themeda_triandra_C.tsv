@@ -1,0 +1,901 @@
+sample	set	cond	hit	junction	ngenes	npred	hit_genome
+themeda_triandra_S000	S	WT	0	1	2	4	0
+themeda_triandra_S000	S	ext_4k	0	1	2	4	
+themeda_triandra_S000	S	ext_8k	0	0	3	5	
+themeda_triandra_S000	S	sham_ins_8k	0	1	2	4	
+themeda_triandra_S000	S	ext_16k	0	0	3	5	
+themeda_triandra_S000	S	sham_ins_16k	0	1	2	4	
+themeda_triandra_S001	S	WT	0	0	1	4	0
+themeda_triandra_S001	S	ext_4k	0	0	1	4	
+themeda_triandra_S001	S	ext_8k	0	0	1	4	
+themeda_triandra_S001	S	sham_ins_8k	0	1	1	4	
+themeda_triandra_S001	S	ext_16k	0	0	1	4	
+themeda_triandra_S001	S	sham_ins_16k	0	0	1	4	
+themeda_triandra_S002	S	WT	1	1	1	2	1
+themeda_triandra_S002	S	ext_4k	0	0	1	2	
+themeda_triandra_S002	S	ext_8k	0	0	1	2	
+themeda_triandra_S002	S	sham_ins_8k	1	1	1	2	
+themeda_triandra_S002	S	ext_16k	0	0	1	2	
+themeda_triandra_S002	S	sham_ins_16k	1	1	1	2	
+themeda_triandra_S003	S	WT	1	1	1	6	1
+themeda_triandra_S003	S	ext_4k	0	0	1	6	
+themeda_triandra_S003	S	ext_8k	0	0	1	6	
+themeda_triandra_S003	S	sham_ins_8k	1	1	1	6	
+themeda_triandra_S003	S	ext_16k	0	0	0	5	
+themeda_triandra_S003	S	sham_ins_16k	1	1	1	5	
+themeda_triandra_S004	S	WT	0	1	1	5	0
+themeda_triandra_S004	S	ext_4k	0	1	1	5	
+themeda_triandra_S004	S	ext_8k	0	0	1	6	
+themeda_triandra_S004	S	sham_ins_8k	0	1	1	5	
+themeda_triandra_S004	S	ext_16k	0	0	0	3	
+themeda_triandra_S004	S	sham_ins_16k	0	1	1	4	
+themeda_triandra_S005	S	WT	1	1	1	4	1
+themeda_triandra_S005	S	ext_4k	0	0	2	5	
+themeda_triandra_S005	S	ext_8k	0	0	1	4	
+themeda_triandra_S005	S	sham_ins_8k	1	1	1	4	
+themeda_triandra_S005	S	ext_16k	0	0	2	5	
+themeda_triandra_S005	S	sham_ins_16k	1	1	1	4	
+themeda_triandra_S006	S	WT	0	0	0	2	0
+themeda_triandra_S006	S	ext_4k	0	0	0	3	
+themeda_triandra_S006	S	ext_8k	0	0	0	3	
+themeda_triandra_S006	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S006	S	ext_16k	0	0	0	3	
+themeda_triandra_S006	S	sham_ins_16k	0	0	0	3	
+themeda_triandra_S007	S	WT	0	0	0	5	0
+themeda_triandra_S007	S	ext_4k	0	0	0	5	
+themeda_triandra_S007	S	ext_8k	0	0	0	5	
+themeda_triandra_S007	S	sham_ins_8k	0	0	0	5	
+themeda_triandra_S007	S	ext_16k	0	0	0	5	
+themeda_triandra_S007	S	sham_ins_16k	0	0	0	5	
+themeda_triandra_S008	S	WT	0	0	0	2	0
+themeda_triandra_S008	S	ext_4k	0	0	0	3	
+themeda_triandra_S008	S	ext_8k	0	0	0	4	
+themeda_triandra_S008	S	sham_ins_8k	0	0	0	4	
+themeda_triandra_S008	S	ext_16k	0	0	0	4	
+themeda_triandra_S008	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S009	S	WT	1	1	1	5	1
+themeda_triandra_S009	S	ext_4k	0	0	1	6	
+themeda_triandra_S009	S	ext_8k	0	0	1	5	
+themeda_triandra_S009	S	sham_ins_8k	1	1	1	5	
+themeda_triandra_S009	S	ext_16k	0	0	1	5	
+themeda_triandra_S009	S	sham_ins_16k	1	1	1	5	
+themeda_triandra_S010	S	WT	0	0	0	0	0
+themeda_triandra_S010	S	ext_4k	0	0	0	0	
+themeda_triandra_S010	S	ext_8k	0	0	0	1	
+themeda_triandra_S010	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S010	S	ext_16k	0	0	0	3	
+themeda_triandra_S010	S	sham_ins_16k	0	0	0	3	
+themeda_triandra_S011	S	WT	0	0	0	5	0
+themeda_triandra_S011	S	ext_4k	0	0	0	6	
+themeda_triandra_S011	S	ext_8k	0	0	0	6	
+themeda_triandra_S011	S	sham_ins_8k	0	0	0	6	
+themeda_triandra_S011	S	ext_16k	0	0	0	5	
+themeda_triandra_S011	S	sham_ins_16k	0	0	0	5	
+themeda_triandra_S012	S	WT	0	0	0	1	0
+themeda_triandra_S012	S	ext_4k	0	0	0	1	
+themeda_triandra_S012	S	ext_8k	0	0	0	1	
+themeda_triandra_S012	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S012	S	ext_16k	0	0	0	1	
+themeda_triandra_S012	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S013	S	WT	0	0	0	2	0
+themeda_triandra_S013	S	ext_4k	0	0	0	1	
+themeda_triandra_S013	S	ext_8k	0	0	0	1	
+themeda_triandra_S013	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S013	S	ext_16k	0	0	0	1	
+themeda_triandra_S013	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S014	S	WT	1	1	1	2	1
+themeda_triandra_S014	S	ext_4k	1	1	1	2	
+themeda_triandra_S014	S	ext_8k	0	0	1	2	
+themeda_triandra_S014	S	sham_ins_8k	1	1	1	2	
+themeda_triandra_S014	S	ext_16k	0	0	1	2	
+themeda_triandra_S014	S	sham_ins_16k	1	1	1	2	
+themeda_triandra_S015	S	WT	0	0	0	1	0
+themeda_triandra_S015	S	ext_4k	0	0	0	1	
+themeda_triandra_S015	S	ext_8k	0	0	0	1	
+themeda_triandra_S015	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S015	S	ext_16k	0	0	0	1	
+themeda_triandra_S015	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S016	S	WT	0	0	0	3	0
+themeda_triandra_S016	S	ext_4k	0	0	0	4	
+themeda_triandra_S016	S	ext_8k	0	0	0	3	
+themeda_triandra_S016	S	sham_ins_8k	0	0	0	3	
+themeda_triandra_S016	S	ext_16k	0	0	0	3	
+themeda_triandra_S016	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S017	S	WT	1	1	1	2	1
+themeda_triandra_S017	S	ext_4k	0	0	2	2	
+themeda_triandra_S017	S	ext_8k	0	0	2	2	
+themeda_triandra_S017	S	sham_ins_8k	1	1	1	1	
+themeda_triandra_S017	S	ext_16k	0	0	1	2	
+themeda_triandra_S017	S	sham_ins_16k	1	1	1	1	
+themeda_triandra_S018	S	WT	0	1	1	8	0
+themeda_triandra_S018	S	ext_4k	0	0	1	8	
+themeda_triandra_S018	S	ext_8k	0	0	1	8	
+themeda_triandra_S018	S	sham_ins_8k	0	1	1	8	
+themeda_triandra_S018	S	ext_16k	0	0	1	8	
+themeda_triandra_S018	S	sham_ins_16k	0	1	1	8	
+themeda_triandra_S019	S	WT	1	1	1	5	1
+themeda_triandra_S019	S	ext_4k	1	1	1	5	
+themeda_triandra_S019	S	ext_8k	1	1	1	5	
+themeda_triandra_S019	S	sham_ins_8k	1	1	1	5	
+themeda_triandra_S019	S	ext_16k	1	1	1	5	
+themeda_triandra_S019	S	sham_ins_16k	1	1	1	5	
+themeda_triandra_S020	S	WT	0	0	0	1	0
+themeda_triandra_S020	S	ext_4k	0	0	0	1	
+themeda_triandra_S020	S	ext_8k	0	0	0	0	
+themeda_triandra_S020	S	sham_ins_8k	0	0	0	0	
+themeda_triandra_S020	S	ext_16k	0	0	0	0	
+themeda_triandra_S020	S	sham_ins_16k	0	0	0	0	
+themeda_triandra_S021	S	WT	0	0	0	0	0
+themeda_triandra_S021	S	ext_4k	0	0	0	0	
+themeda_triandra_S021	S	ext_8k	0	0	0	0	
+themeda_triandra_S021	S	sham_ins_8k	0	0	0	0	
+themeda_triandra_S021	S	ext_16k	0	0	0	0	
+themeda_triandra_S021	S	sham_ins_16k	0	0	0	0	
+themeda_triandra_S022	S	WT	1	1	1	3	1
+themeda_triandra_S022	S	ext_4k	0	0	2	4	
+themeda_triandra_S022	S	ext_8k	1	1	1	3	
+themeda_triandra_S022	S	sham_ins_8k	1	1	1	3	
+themeda_triandra_S022	S	ext_16k	1	1	1	3	
+themeda_triandra_S022	S	sham_ins_16k	1	1	1	3	
+themeda_triandra_S023	S	WT	0	0	1	4	0
+themeda_triandra_S023	S	ext_4k	0	0	1	4	
+themeda_triandra_S023	S	ext_8k	0	0	1	4	
+themeda_triandra_S023	S	sham_ins_8k	0	0	1	3	
+themeda_triandra_S023	S	ext_16k	0	0	1	5	
+themeda_triandra_S023	S	sham_ins_16k	0	0	1	3	
+themeda_triandra_S024	S	WT	0	0	0	1	0
+themeda_triandra_S024	S	ext_4k	0	0	0	1	
+themeda_triandra_S024	S	ext_8k	0	0	0	2	
+themeda_triandra_S024	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S024	S	ext_16k	0	0	0	2	
+themeda_triandra_S024	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S025	S	WT	1	1	1	4	1
+themeda_triandra_S025	S	ext_4k	1	1	1	4	
+themeda_triandra_S025	S	ext_8k	0	0	2	4	
+themeda_triandra_S025	S	sham_ins_8k	1	1	1	3	
+themeda_triandra_S025	S	ext_16k	0	0	2	5	
+themeda_triandra_S025	S	sham_ins_16k	1	1	1	5	
+themeda_triandra_S026	S	WT	0	0	0	2	0
+themeda_triandra_S026	S	ext_4k	0	0	1	6	
+themeda_triandra_S026	S	ext_8k	0	0	0	2	
+themeda_triandra_S026	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S026	S	ext_16k	0	0	0	5	
+themeda_triandra_S026	S	sham_ins_16k	0	0	0	3	
+themeda_triandra_S027	S	WT	1	1	1	2	0
+themeda_triandra_S027	S	ext_4k	0	0	0	2	
+themeda_triandra_S027	S	ext_8k	0	0	0	2	
+themeda_triandra_S027	S	sham_ins_8k	1	1	1	3	
+themeda_triandra_S027	S	ext_16k	0	0	0	2	
+themeda_triandra_S027	S	sham_ins_16k	1	1	1	2	
+themeda_triandra_S028	S	WT	1	1	1	4	1
+themeda_triandra_S028	S	ext_4k	0	0	2	5	
+themeda_triandra_S028	S	ext_8k	0	0	1	4	
+themeda_triandra_S028	S	sham_ins_8k	1	1	1	4	
+themeda_triandra_S028	S	ext_16k	0	0	1	4	
+themeda_triandra_S028	S	sham_ins_16k	1	1	1	4	
+themeda_triandra_S029	S	WT	0	0	0	8	0
+themeda_triandra_S029	S	ext_4k	0	0	0	8	
+themeda_triandra_S029	S	ext_8k	0	0	0	8	
+themeda_triandra_S029	S	sham_ins_8k	1	1	1	9	
+themeda_triandra_S029	S	ext_16k	0	0	0	8	
+themeda_triandra_S029	S	sham_ins_16k	1	1	1	9	
+themeda_triandra_S030	S	WT	1	1	1	3	1
+themeda_triandra_S030	S	ext_4k	1	1	1	3	
+themeda_triandra_S030	S	ext_8k	1	1	1	3	
+themeda_triandra_S030	S	sham_ins_8k	1	1	1	3	
+themeda_triandra_S030	S	ext_16k	0	0	2	4	
+themeda_triandra_S030	S	sham_ins_16k	1	1	1	3	
+themeda_triandra_S031	S	WT	1	1	1	5	1
+themeda_triandra_S031	S	ext_4k	1	1	1	5	
+themeda_triandra_S031	S	ext_8k	1	1	1	5	
+themeda_triandra_S031	S	sham_ins_8k	1	1	1	5	
+themeda_triandra_S031	S	ext_16k	0	0	2	7	
+themeda_triandra_S031	S	sham_ins_16k	1	1	1	5	
+themeda_triandra_S032	S	WT	0	0	0	2	1
+themeda_triandra_S032	S	ext_4k	0	0	0	2	
+themeda_triandra_S032	S	ext_8k	0	0	0	2	
+themeda_triandra_S032	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S032	S	ext_16k	0	0	0	2	
+themeda_triandra_S032	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S033	S	WT	1	1	1	6	1
+themeda_triandra_S033	S	ext_4k	0	0	1	5	
+themeda_triandra_S033	S	ext_8k	0	0	1	7	
+themeda_triandra_S033	S	sham_ins_8k	1	1	1	6	
+themeda_triandra_S033	S	ext_16k	0	0	2	6	
+themeda_triandra_S033	S	sham_ins_16k	1	1	1	5	
+themeda_triandra_S034	S	WT	0	0	0	3	0
+themeda_triandra_S034	S	ext_4k	0	0	0	3	
+themeda_triandra_S034	S	ext_8k	0	0	0	3	
+themeda_triandra_S034	S	sham_ins_8k	0	0	0	3	
+themeda_triandra_S034	S	ext_16k	0	0	0	3	
+themeda_triandra_S034	S	sham_ins_16k	0	0	0	3	
+themeda_triandra_S035	S	WT	1	1	1	5	1
+themeda_triandra_S035	S	ext_4k	0	0	1	5	
+themeda_triandra_S035	S	ext_8k	0	0	0	4	
+themeda_triandra_S035	S	sham_ins_8k	1	1	1	5	
+themeda_triandra_S035	S	ext_16k	0	0	0	4	
+themeda_triandra_S035	S	sham_ins_16k	1	1	1	5	
+themeda_triandra_S036	S	WT	0	0	0	1	0
+themeda_triandra_S036	S	ext_4k	0	0	0	1	
+themeda_triandra_S036	S	ext_8k	0	0	0	1	
+themeda_triandra_S036	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S036	S	ext_16k	0	0	0	1	
+themeda_triandra_S036	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S037	S	WT	1	1	1	8	1
+themeda_triandra_S037	S	ext_4k	0	0	2	9	
+themeda_triandra_S037	S	ext_8k	0	0	1	8	
+themeda_triandra_S037	S	sham_ins_8k	1	1	1	8	
+themeda_triandra_S037	S	ext_16k	0	0	1	8	
+themeda_triandra_S037	S	sham_ins_16k	1	1	1	8	
+themeda_triandra_S038	S	WT	1	1	1	2	0
+themeda_triandra_S038	S	ext_4k	1	1	1	2	
+themeda_triandra_S038	S	ext_8k	0	0	1	1	
+themeda_triandra_S038	S	sham_ins_8k	1	1	1	1	
+themeda_triandra_S038	S	ext_16k	0	0	1	2	
+themeda_triandra_S038	S	sham_ins_16k	1	1	1	2	
+themeda_triandra_S039	S	WT	0	0	0	5	0
+themeda_triandra_S039	S	ext_4k	0	0	0	4	
+themeda_triandra_S039	S	ext_8k	0	0	0	5	
+themeda_triandra_S039	S	sham_ins_8k	1	1	1	6	
+themeda_triandra_S039	S	ext_16k	0	0	0	4	
+themeda_triandra_S039	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S040	S	WT	0	0	0	1	0
+themeda_triandra_S040	S	ext_4k	0	0	0	1	
+themeda_triandra_S040	S	ext_8k	0	0	0	1	
+themeda_triandra_S040	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S040	S	ext_16k	0	0	0	1	
+themeda_triandra_S040	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S041	S	WT	1	1	1	4	1
+themeda_triandra_S041	S	ext_4k	0	1	1	5	
+themeda_triandra_S041	S	ext_8k	0	1	1	4	
+themeda_triandra_S041	S	sham_ins_8k	1	1	1	4	
+themeda_triandra_S041	S	ext_16k	1	1	1	4	
+themeda_triandra_S041	S	sham_ins_16k	1	1	1	4	
+themeda_triandra_S042	S	WT	0	0	0	3	0
+themeda_triandra_S042	S	ext_4k	0	0	0	3	
+themeda_triandra_S042	S	ext_8k	0	0	0	3	
+themeda_triandra_S042	S	sham_ins_8k	0	0	0	3	
+themeda_triandra_S042	S	ext_16k	0	0	0	3	
+themeda_triandra_S042	S	sham_ins_16k	0	0	0	3	
+themeda_triandra_S043	S	WT	1	1	1	4	1
+themeda_triandra_S043	S	ext_4k	1	1	1	4	
+themeda_triandra_S043	S	ext_8k	0	0	2	5	
+themeda_triandra_S043	S	sham_ins_8k	1	1	1	4	
+themeda_triandra_S043	S	ext_16k	1	1	1	4	
+themeda_triandra_S043	S	sham_ins_16k	1	1	1	4	
+themeda_triandra_S044	S	WT	0	0	0	3	0
+themeda_triandra_S044	S	ext_4k	0	0	0	3	
+themeda_triandra_S044	S	ext_8k	0	0	0	3	
+themeda_triandra_S044	S	sham_ins_8k	0	0	0	3	
+themeda_triandra_S044	S	ext_16k	0	0	0	3	
+themeda_triandra_S044	S	sham_ins_16k	0	0	0	3	
+themeda_triandra_S045	S	WT	0	0	0	0	0
+themeda_triandra_S045	S	ext_4k	0	0	0	0	
+themeda_triandra_S045	S	ext_8k	0	0	0	0	
+themeda_triandra_S045	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S045	S	ext_16k	0	0	0	0	
+themeda_triandra_S045	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S046	S	WT	0	0	0	3	0
+themeda_triandra_S046	S	ext_4k	0	0	0	2	
+themeda_triandra_S046	S	ext_8k	0	0	0	2	
+themeda_triandra_S046	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S046	S	ext_16k	0	0	0	3	
+themeda_triandra_S046	S	sham_ins_16k	0	0	0	3	
+themeda_triandra_S047	S	WT	0	1	1	6	0
+themeda_triandra_S047	S	ext_4k	0	1	1	7	
+themeda_triandra_S047	S	ext_8k	0	1	1	5	
+themeda_triandra_S047	S	sham_ins_8k	0	1	1	5	
+themeda_triandra_S047	S	ext_16k	0	0	2	9	
+themeda_triandra_S047	S	sham_ins_16k	0	1	1	8	
+themeda_triandra_S048	S	WT	0	0	0	2	0
+themeda_triandra_S048	S	ext_4k	0	0	0	2	
+themeda_triandra_S048	S	ext_8k	0	0	0	2	
+themeda_triandra_S048	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S048	S	ext_16k	0	0	0	2	
+themeda_triandra_S048	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S049	S	WT	0	0	0	4	0
+themeda_triandra_S049	S	ext_4k	0	0	0	5	
+themeda_triandra_S049	S	ext_8k	0	0	0	5	
+themeda_triandra_S049	S	sham_ins_8k	0	0	0	4	
+themeda_triandra_S049	S	ext_16k	0	0	0	5	
+themeda_triandra_S049	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S050	S	WT	0	1	1	4	0
+themeda_triandra_S050	S	ext_4k	0	0	0	3	
+themeda_triandra_S050	S	ext_8k	0	0	0	3	
+themeda_triandra_S050	S	sham_ins_8k	0	1	1	4	
+themeda_triandra_S050	S	ext_16k	0	0	0	4	
+themeda_triandra_S050	S	sham_ins_16k	0	1	1	5	
+themeda_triandra_S051	S	WT	1	1	1	8	1
+themeda_triandra_S051	S	ext_4k	1	1	1	7	
+themeda_triandra_S051	S	ext_8k	0	0	2	9	
+themeda_triandra_S051	S	sham_ins_8k	1	1	1	7	
+themeda_triandra_S051	S	ext_16k	0	0	2	8	
+themeda_triandra_S051	S	sham_ins_16k	1	1	1	7	
+themeda_triandra_S052	S	WT	0	0	0	4	0
+themeda_triandra_S052	S	ext_4k	0	0	1	4	
+themeda_triandra_S052	S	ext_8k	0	0	1	3	
+themeda_triandra_S052	S	sham_ins_8k	0	0	0	4	
+themeda_triandra_S052	S	ext_16k	0	0	1	4	
+themeda_triandra_S052	S	sham_ins_16k	0	0	0	3	
+themeda_triandra_S053	S	WT	1	1	1	6	1
+themeda_triandra_S053	S	ext_4k	0	0	3	7	
+themeda_triandra_S053	S	ext_8k	0	0	2	6	
+themeda_triandra_S053	S	sham_ins_8k	1	1	1	7	
+themeda_triandra_S053	S	ext_16k	0	0	2	7	
+themeda_triandra_S053	S	sham_ins_16k	1	1	1	6	
+themeda_triandra_S054	S	WT	0	0	0	3	0
+themeda_triandra_S054	S	ext_4k	0	0	0	3	
+themeda_triandra_S054	S	ext_8k	0	0	0	3	
+themeda_triandra_S054	S	sham_ins_8k	0	0	0	3	
+themeda_triandra_S054	S	ext_16k	0	0	0	3	
+themeda_triandra_S054	S	sham_ins_16k	0	0	0	3	
+themeda_triandra_S055	S	WT	0	0	0	1	0
+themeda_triandra_S055	S	ext_4k	0	0	0	1	
+themeda_triandra_S055	S	ext_8k	0	0	0	1	
+themeda_triandra_S055	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S055	S	ext_16k	0	0	0	1	
+themeda_triandra_S055	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S056	S	WT	0	0	0	1	0
+themeda_triandra_S056	S	ext_4k	0	0	0	1	
+themeda_triandra_S056	S	ext_8k	0	0	0	1	
+themeda_triandra_S056	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S056	S	ext_16k	0	0	0	1	
+themeda_triandra_S056	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S057	S	WT	0	0	1	2	0
+themeda_triandra_S057	S	ext_4k	0	0	2	3	
+themeda_triandra_S057	S	ext_8k	0	0	1	2	
+themeda_triandra_S057	S	sham_ins_8k	0	0	1	2	
+themeda_triandra_S057	S	ext_16k	0	0	2	3	
+themeda_triandra_S057	S	sham_ins_16k	0	0	1	2	
+themeda_triandra_S058	S	WT	1	1	1	4	1
+themeda_triandra_S058	S	ext_4k	0	0	0	4	
+themeda_triandra_S058	S	ext_8k	0	0	1	4	
+themeda_triandra_S058	S	sham_ins_8k	1	1	1	4	
+themeda_triandra_S058	S	ext_16k	0	0	0	5	
+themeda_triandra_S058	S	sham_ins_16k	1	1	1	6	
+themeda_triandra_S059	S	WT	0	0	0	7	0
+themeda_triandra_S059	S	ext_4k	0	0	0	7	
+themeda_triandra_S059	S	ext_8k	0	0	0	7	
+themeda_triandra_S059	S	sham_ins_8k	0	0	0	7	
+themeda_triandra_S059	S	ext_16k	0	0	0	7	
+themeda_triandra_S059	S	sham_ins_16k	0	0	0	7	
+themeda_triandra_S060	S	WT	0	1	1	5	0
+themeda_triandra_S060	S	ext_4k	0	0	1	5	
+themeda_triandra_S060	S	ext_8k	0	0	0	5	
+themeda_triandra_S060	S	sham_ins_8k	0	1	1	5	
+themeda_triandra_S060	S	ext_16k	0	0	1	5	
+themeda_triandra_S060	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S061	S	WT	0	0	0	1	0
+themeda_triandra_S061	S	ext_4k	0	0	0	0	
+themeda_triandra_S061	S	ext_8k	0	0	0	1	
+themeda_triandra_S061	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S061	S	ext_16k	0	0	0	2	
+themeda_triandra_S061	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S062	S	WT	0	0	0	2	0
+themeda_triandra_S062	S	ext_4k	0	0	0	1	
+themeda_triandra_S062	S	ext_8k	0	0	0	2	
+themeda_triandra_S062	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S062	S	ext_16k	0	0	0	3	
+themeda_triandra_S062	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S063	S	WT	0	0	0	1	1
+themeda_triandra_S063	S	ext_4k	0	0	1	2	
+themeda_triandra_S063	S	ext_8k	0	0	1	2	
+themeda_triandra_S063	S	sham_ins_8k	0	1	1	1	
+themeda_triandra_S063	S	ext_16k	0	0	0	1	
+themeda_triandra_S063	S	sham_ins_16k	1	1	1	1	
+themeda_triandra_S064	S	WT	0	1	1	7	0
+themeda_triandra_S064	S	ext_4k	0	0	0	6	
+themeda_triandra_S064	S	ext_8k	0	0	1	6	
+themeda_triandra_S064	S	sham_ins_8k	0	1	1	6	
+themeda_triandra_S064	S	ext_16k	0	0	0	6	
+themeda_triandra_S064	S	sham_ins_16k	0	1	1	7	
+themeda_triandra_S065	S	WT	0	0	1	1	0
+themeda_triandra_S065	S	ext_4k	0	0	0	0	
+themeda_triandra_S065	S	ext_8k	0	0	0	0	
+themeda_triandra_S065	S	sham_ins_8k	0	0	1	1	
+themeda_triandra_S065	S	ext_16k	0	0	0	0	
+themeda_triandra_S065	S	sham_ins_16k	0	0	0	0	
+themeda_triandra_S066	S	WT	0	1	1	4	0
+themeda_triandra_S066	S	ext_4k	0	1	1	4	
+themeda_triandra_S066	S	ext_8k	0	0	1	5	
+themeda_triandra_S066	S	sham_ins_8k	0	1	1	4	
+themeda_triandra_S066	S	ext_16k	0	0	2	5	
+themeda_triandra_S066	S	sham_ins_16k	0	1	1	4	
+themeda_triandra_S067	S	WT	0	0	0	1	0
+themeda_triandra_S067	S	ext_4k	0	0	0	1	
+themeda_triandra_S067	S	ext_8k	0	0	0	1	
+themeda_triandra_S067	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S067	S	ext_16k	0	0	0	1	
+themeda_triandra_S067	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S068	S	WT	0	0	0	0	0
+themeda_triandra_S068	S	ext_4k	0	0	0	0	
+themeda_triandra_S068	S	ext_8k	0	0	0	1	
+themeda_triandra_S068	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S068	S	ext_16k	0	0	0	0	
+themeda_triandra_S068	S	sham_ins_16k	0	0	0	0	
+themeda_triandra_S069	S	WT	0	0	1	1	0
+themeda_triandra_S069	S	ext_4k	0	0	0	0	
+themeda_triandra_S069	S	ext_8k	0	0	0	1	
+themeda_triandra_S069	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S069	S	ext_16k	0	0	0	0	
+themeda_triandra_S069	S	sham_ins_16k	0	0	1	1	
+themeda_triandra_S070	S	WT	0	0	0	3	0
+themeda_triandra_S070	S	ext_4k	0	0	0	3	
+themeda_triandra_S070	S	ext_8k	0	0	0	3	
+themeda_triandra_S070	S	sham_ins_8k	0	0	0	3	
+themeda_triandra_S070	S	ext_16k	0	0	0	4	
+themeda_triandra_S070	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S071	S	WT	0	0	0	0	0
+themeda_triandra_S071	S	ext_4k	0	0	0	2	
+themeda_triandra_S071	S	ext_8k	0	0	0	1	
+themeda_triandra_S071	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S071	S	ext_16k	0	0	0	0	
+themeda_triandra_S071	S	sham_ins_16k	0	0	0	0	
+themeda_triandra_S072	S	WT	1	1	1	5	1
+themeda_triandra_S072	S	ext_4k	0	0	1	5	
+themeda_triandra_S072	S	ext_8k	0	0	1	5	
+themeda_triandra_S072	S	sham_ins_8k	1	1	1	5	
+themeda_triandra_S072	S	ext_16k	0	0	1	5	
+themeda_triandra_S072	S	sham_ins_16k	1	1	1	5	
+themeda_triandra_S073	S	WT	0	0	0	1	0
+themeda_triandra_S073	S	ext_4k	0	0	0	1	
+themeda_triandra_S073	S	ext_8k	0	0	0	1	
+themeda_triandra_S073	S	sham_ins_8k	0	0	0	0	
+themeda_triandra_S073	S	ext_16k	0	0	0	1	
+themeda_triandra_S073	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S074	S	WT	1	1	1	5	0
+themeda_triandra_S074	S	ext_4k	0	0	1	5	
+themeda_triandra_S074	S	ext_8k	0	0	1	5	
+themeda_triandra_S074	S	sham_ins_8k	1	1	1	5	
+themeda_triandra_S074	S	ext_16k	0	0	1	5	
+themeda_triandra_S074	S	sham_ins_16k	1	1	1	5	
+themeda_triandra_S075	S	WT	0	0	1	1	1
+themeda_triandra_S075	S	ext_4k	0	0	0	0	
+themeda_triandra_S075	S	ext_8k	0	0	0	0	
+themeda_triandra_S075	S	sham_ins_8k	1	1	1	1	
+themeda_triandra_S075	S	ext_16k	0	0	0	0	
+themeda_triandra_S075	S	sham_ins_16k	0	0	1	1	
+themeda_triandra_S076	S	WT	0	1	1	4	0
+themeda_triandra_S076	S	ext_4k	0	0	1	4	
+themeda_triandra_S076	S	ext_8k	0	0	1	5	
+themeda_triandra_S076	S	sham_ins_8k	0	1	1	5	
+themeda_triandra_S076	S	ext_16k	0	0	1	4	
+themeda_triandra_S076	S	sham_ins_16k	0	1	1	4	
+themeda_triandra_S077	S	WT	1	1	1	2	1
+themeda_triandra_S077	S	ext_4k	0	0	2	3	
+themeda_triandra_S077	S	ext_8k	0	0	1	4	
+themeda_triandra_S077	S	sham_ins_8k	1	1	1	3	
+themeda_triandra_S077	S	ext_16k	0	0	1	5	
+themeda_triandra_S077	S	sham_ins_16k	1	1	1	4	
+themeda_triandra_S078	S	WT	0	0	0	4	0
+themeda_triandra_S078	S	ext_4k	0	0	0	4	
+themeda_triandra_S078	S	ext_8k	0	0	0	4	
+themeda_triandra_S078	S	sham_ins_8k	0	0	0	4	
+themeda_triandra_S078	S	ext_16k	0	0	0	4	
+themeda_triandra_S078	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S079	S	WT	0	0	0	2	0
+themeda_triandra_S079	S	ext_4k	0	0	0	1	
+themeda_triandra_S079	S	ext_8k	0	0	0	1	
+themeda_triandra_S079	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S079	S	ext_16k	0	0	0	1	
+themeda_triandra_S079	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S080	S	WT	0	0	0	0	0
+themeda_triandra_S080	S	ext_4k	0	0	0	1	
+themeda_triandra_S080	S	ext_8k	0	0	0	2	
+themeda_triandra_S080	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S080	S	ext_16k	0	0	0	1	
+themeda_triandra_S080	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S081	S	WT	1	1	1	10	1
+themeda_triandra_S081	S	ext_4k	0	0	2	9	
+themeda_triandra_S081	S	ext_8k	1	1	1	9	
+themeda_triandra_S081	S	sham_ins_8k	1	1	1	9	
+themeda_triandra_S081	S	ext_16k	0	0	2	11	
+themeda_triandra_S081	S	sham_ins_16k	1	1	1	10	
+themeda_triandra_S082	S	WT	1	1	1	7	0
+themeda_triandra_S082	S	ext_4k	1	1	1	7	
+themeda_triandra_S082	S	ext_8k	1	1	1	8	
+themeda_triandra_S082	S	sham_ins_8k	1	1	1	8	
+themeda_triandra_S082	S	ext_16k	1	1	1	7	
+themeda_triandra_S082	S	sham_ins_16k	1	1	1	7	
+themeda_triandra_S083	S	WT	1	1	1	3	1
+themeda_triandra_S083	S	ext_4k	0	0	1	3	
+themeda_triandra_S083	S	ext_8k	0	0	0	2	
+themeda_triandra_S083	S	sham_ins_8k	1	1	1	3	
+themeda_triandra_S083	S	ext_16k	0	0	1	3	
+themeda_triandra_S083	S	sham_ins_16k	1	1	1	3	
+themeda_triandra_S084	S	WT	0	0	0	3	0
+themeda_triandra_S084	S	ext_4k	0	0	0	4	
+themeda_triandra_S084	S	ext_8k	0	0	0	2	
+themeda_triandra_S084	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S084	S	ext_16k	0	0	0	2	
+themeda_triandra_S084	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S085	S	WT	0	0	0	4	0
+themeda_triandra_S085	S	ext_4k	0	0	0	4	
+themeda_triandra_S085	S	ext_8k	0	0	0	4	
+themeda_triandra_S085	S	sham_ins_8k	0	0	0	4	
+themeda_triandra_S085	S	ext_16k	0	0	0	4	
+themeda_triandra_S085	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S086	S	WT	0	1	1	8	0
+themeda_triandra_S086	S	ext_4k	0	0	1	8	
+themeda_triandra_S086	S	ext_8k	0	0	1	9	
+themeda_triandra_S086	S	sham_ins_8k	0	0	1	9	
+themeda_triandra_S086	S	ext_16k	0	0	1	10	
+themeda_triandra_S086	S	sham_ins_16k	0	1	1	9	
+themeda_triandra_S087	S	WT	0	0	2	7	0
+themeda_triandra_S087	S	ext_4k	0	0	2	7	
+themeda_triandra_S087	S	ext_8k	0	0	2	7	
+themeda_triandra_S087	S	sham_ins_8k	0	0	2	7	
+themeda_triandra_S087	S	ext_16k	0	0	1	6	
+themeda_triandra_S087	S	sham_ins_16k	0	0	0	5	
+themeda_triandra_S088	S	WT	1	1	1	6	1
+themeda_triandra_S088	S	ext_4k	1	1	1	6	
+themeda_triandra_S088	S	ext_8k	1	1	1	7	
+themeda_triandra_S088	S	sham_ins_8k	1	1	1	7	
+themeda_triandra_S088	S	ext_16k	1	1	1	5	
+themeda_triandra_S088	S	sham_ins_16k	1	1	1	5	
+themeda_triandra_S089	S	WT	1	1	1	6	1
+themeda_triandra_S089	S	ext_4k	0	0	0	5	
+themeda_triandra_S089	S	ext_8k	0	0	1	6	
+themeda_triandra_S089	S	sham_ins_8k	1	1	1	6	
+themeda_triandra_S089	S	ext_16k	0	0	1	6	
+themeda_triandra_S089	S	sham_ins_16k	1	1	1	6	
+themeda_triandra_S090	S	WT	1	1	1	4	1
+themeda_triandra_S090	S	ext_4k	0	0	1	5	
+themeda_triandra_S090	S	ext_8k	0	0	1	4	
+themeda_triandra_S090	S	sham_ins_8k	1	1	1	4	
+themeda_triandra_S090	S	ext_16k	0	0	1	5	
+themeda_triandra_S090	S	sham_ins_16k	1	1	1	5	
+themeda_triandra_S091	S	WT	0	0	0	1	0
+themeda_triandra_S091	S	ext_4k	0	0	0	2	
+themeda_triandra_S091	S	ext_8k	0	0	0	1	
+themeda_triandra_S091	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S091	S	ext_16k	0	0	0	2	
+themeda_triandra_S091	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S092	S	WT	0	0	0	1	0
+themeda_triandra_S092	S	ext_4k	0	0	0	1	
+themeda_triandra_S092	S	ext_8k	0	0	0	1	
+themeda_triandra_S092	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S092	S	ext_16k	0	0	0	1	
+themeda_triandra_S092	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S093	S	WT	1	1	1	7	0
+themeda_triandra_S093	S	ext_4k	0	0	0	5	
+themeda_triandra_S093	S	ext_8k	0	0	0	5	
+themeda_triandra_S093	S	sham_ins_8k	1	1	1	6	
+themeda_triandra_S093	S	ext_16k	0	0	0	5	
+themeda_triandra_S093	S	sham_ins_16k	1	1	1	6	
+themeda_triandra_S094	S	WT	1	1	1	3	1
+themeda_triandra_S094	S	ext_4k	1	1	1	2	
+themeda_triandra_S094	S	ext_8k	1	1	1	3	
+themeda_triandra_S094	S	sham_ins_8k	1	1	1	3	
+themeda_triandra_S094	S	ext_16k	1	1	1	3	
+themeda_triandra_S094	S	sham_ins_16k	1	1	1	3	
+themeda_triandra_S095	S	WT	0	0	0	3	0
+themeda_triandra_S095	S	ext_4k	0	0	0	3	
+themeda_triandra_S095	S	ext_8k	0	0	0	3	
+themeda_triandra_S095	S	sham_ins_8k	0	0	0	3	
+themeda_triandra_S095	S	ext_16k	0	0	0	3	
+themeda_triandra_S095	S	sham_ins_16k	0	0	0	3	
+themeda_triandra_S096	S	WT	1	1	1	4	1
+themeda_triandra_S096	S	ext_4k	0	0	0	3	
+themeda_triandra_S096	S	ext_8k	0	0	0	3	
+themeda_triandra_S096	S	sham_ins_8k	0	0	1	4	
+themeda_triandra_S096	S	ext_16k	0	0	1	4	
+themeda_triandra_S096	S	sham_ins_16k	0	0	1	4	
+themeda_triandra_S097	S	WT	0	1	1	5	0
+themeda_triandra_S097	S	ext_4k	0	0	0	4	
+themeda_triandra_S097	S	ext_8k	0	0	0	5	
+themeda_triandra_S097	S	sham_ins_8k	0	1	1	6	
+themeda_triandra_S097	S	ext_16k	0	0	0	6	
+themeda_triandra_S097	S	sham_ins_16k	0	1	1	6	
+themeda_triandra_S098	S	WT	0	0	0	5	0
+themeda_triandra_S098	S	ext_4k	0	0	0	4	
+themeda_triandra_S098	S	ext_8k	0	0	0	5	
+themeda_triandra_S098	S	sham_ins_8k	0	0	0	5	
+themeda_triandra_S098	S	ext_16k	0	0	0	4	
+themeda_triandra_S098	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S099	S	WT	0	0	0	3	0
+themeda_triandra_S099	S	ext_4k	0	0	0	3	
+themeda_triandra_S099	S	ext_8k	0	0	0	3	
+themeda_triandra_S099	S	sham_ins_8k	0	0	0	3	
+themeda_triandra_S099	S	ext_16k	0	0	0	2	
+themeda_triandra_S099	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S100	S	WT	0	0	0	1	0
+themeda_triandra_S100	S	ext_4k	0	0	0	1	
+themeda_triandra_S100	S	ext_8k	0	0	0	3	
+themeda_triandra_S100	S	sham_ins_8k	0	0	0	4	
+themeda_triandra_S100	S	ext_16k	0	0	0	2	
+themeda_triandra_S100	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S101	S	WT	0	0	0	1	0
+themeda_triandra_S101	S	ext_4k	0	0	0	2	
+themeda_triandra_S101	S	ext_8k	0	0	1	4	
+themeda_triandra_S101	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S101	S	ext_16k	0	0	0	3	
+themeda_triandra_S101	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S102	S	WT	0	0	0	4	0
+themeda_triandra_S102	S	ext_4k	0	0	0	2	
+themeda_triandra_S102	S	ext_8k	0	0	0	2	
+themeda_triandra_S102	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S102	S	ext_16k	0	0	0	3	
+themeda_triandra_S102	S	sham_ins_16k	0	0	0	3	
+themeda_triandra_S103	S	WT	0	0	0	1	0
+themeda_triandra_S103	S	ext_4k	0	0	1	2	
+themeda_triandra_S103	S	ext_8k	0	0	0	1	
+themeda_triandra_S103	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S103	S	ext_16k	0	0	0	1	
+themeda_triandra_S103	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S104	S	WT	0	0	0	4	0
+themeda_triandra_S104	S	ext_4k	0	0	0	4	
+themeda_triandra_S104	S	ext_8k	0	0	0	5	
+themeda_triandra_S104	S	sham_ins_8k	0	0	0	5	
+themeda_triandra_S104	S	ext_16k	0	0	0	5	
+themeda_triandra_S104	S	sham_ins_16k	0	0	0	5	
+themeda_triandra_S105	S	WT	1	1	1	9	1
+themeda_triandra_S105	S	ext_4k	0	0	2	10	
+themeda_triandra_S105	S	ext_8k	0	0	2	10	
+themeda_triandra_S105	S	sham_ins_8k	1	1	1	9	
+themeda_triandra_S105	S	ext_16k	0	0	2	10	
+themeda_triandra_S105	S	sham_ins_16k	1	1	1	10	
+themeda_triandra_S106	S	WT	0	1	1	3	0
+themeda_triandra_S106	S	ext_4k	0	0	1	4	
+themeda_triandra_S106	S	ext_8k	0	0	1	4	
+themeda_triandra_S106	S	sham_ins_8k	0	1	1	4	
+themeda_triandra_S106	S	ext_16k	0	0	0	4	
+themeda_triandra_S106	S	sham_ins_16k	0	1	1	4	
+themeda_triandra_S107	S	WT	0	0	0	1	0
+themeda_triandra_S107	S	ext_4k	0	0	1	3	
+themeda_triandra_S107	S	ext_8k	0	0	1	2	
+themeda_triandra_S107	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S107	S	ext_16k	0	0	1	2	
+themeda_triandra_S107	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S108	S	WT	0	0	0	1	0
+themeda_triandra_S108	S	ext_4k	0	0	0	3	
+themeda_triandra_S108	S	ext_8k	0	0	0	1	
+themeda_triandra_S108	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S108	S	ext_16k	0	0	0	1	
+themeda_triandra_S108	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S109	S	WT	1	1	1	7	1
+themeda_triandra_S109	S	ext_4k	0	0	0	6	
+themeda_triandra_S109	S	ext_8k	0	0	2	8	
+themeda_triandra_S109	S	sham_ins_8k	1	1	1	7	
+themeda_triandra_S109	S	ext_16k	0	0	0	6	
+themeda_triandra_S109	S	sham_ins_16k	1	1	1	6	
+themeda_triandra_S110	S	WT	0	0	0	5	0
+themeda_triandra_S110	S	ext_4k	0	0	0	5	
+themeda_triandra_S110	S	ext_8k	0	0	0	5	
+themeda_triandra_S110	S	sham_ins_8k	0	0	0	5	
+themeda_triandra_S110	S	ext_16k	0	0	0	5	
+themeda_triandra_S110	S	sham_ins_16k	0	0	0	5	
+themeda_triandra_S111	S	WT	0	1	1	2	0
+themeda_triandra_S111	S	ext_4k	0	0	0	2	
+themeda_triandra_S111	S	ext_8k	0	0	0	2	
+themeda_triandra_S111	S	sham_ins_8k	0	1	1	2	
+themeda_triandra_S111	S	ext_16k	0	0	0	2	
+themeda_triandra_S111	S	sham_ins_16k	0	1	1	2	
+themeda_triandra_S112	S	WT	1	1	1	3	1
+themeda_triandra_S112	S	ext_4k	1	1	1	2	
+themeda_triandra_S112	S	ext_8k	1	1	1	3	
+themeda_triandra_S112	S	sham_ins_8k	1	1	1	3	
+themeda_triandra_S112	S	ext_16k	0	0	2	4	
+themeda_triandra_S112	S	sham_ins_16k	1	1	1	3	
+themeda_triandra_S113	S	WT	0	1	1	3	0
+themeda_triandra_S113	S	ext_4k	0	0	1	4	
+themeda_triandra_S113	S	ext_8k	0	0	1	3	
+themeda_triandra_S113	S	sham_ins_8k	0	1	1	4	
+themeda_triandra_S113	S	ext_16k	0	0	2	4	
+themeda_triandra_S113	S	sham_ins_16k	0	1	1	5	
+themeda_triandra_S114	S	WT	1	1	1	7	1
+themeda_triandra_S114	S	ext_4k	1	1	1	7	
+themeda_triandra_S114	S	ext_8k	1	1	1	7	
+themeda_triandra_S114	S	sham_ins_8k	1	1	1	7	
+themeda_triandra_S114	S	ext_16k	1	1	1	7	
+themeda_triandra_S114	S	sham_ins_16k	1	1	1	7	
+themeda_triandra_S115	S	WT	1	1	1	7	1
+themeda_triandra_S115	S	ext_4k	0	0	2	7	
+themeda_triandra_S115	S	ext_8k	0	0	1	6	
+themeda_triandra_S115	S	sham_ins_8k	1	1	1	6	
+themeda_triandra_S115	S	ext_16k	0	0	2	8	
+themeda_triandra_S115	S	sham_ins_16k	1	1	1	7	
+themeda_triandra_S116	S	WT	1	1	1	4	1
+themeda_triandra_S116	S	ext_4k	1	1	1	4	
+themeda_triandra_S116	S	ext_8k	1	1	1	4	
+themeda_triandra_S116	S	sham_ins_8k	1	1	1	4	
+themeda_triandra_S116	S	ext_16k	0	0	2	5	
+themeda_triandra_S116	S	sham_ins_16k	1	1	1	4	
+themeda_triandra_S117	S	WT	0	0	0	3	0
+themeda_triandra_S117	S	ext_4k	0	0	0	3	
+themeda_triandra_S117	S	ext_8k	0	0	0	2	
+themeda_triandra_S117	S	sham_ins_8k	0	0	0	3	
+themeda_triandra_S117	S	ext_16k	0	0	0	3	
+themeda_triandra_S117	S	sham_ins_16k	0	0	0	3	
+themeda_triandra_S118	S	WT	0	1	1	5	0
+themeda_triandra_S118	S	ext_4k	0	0	0	4	
+themeda_triandra_S118	S	ext_8k	0	0	0	4	
+themeda_triandra_S118	S	sham_ins_8k	0	1	1	5	
+themeda_triandra_S118	S	ext_16k	0	0	0	4	
+themeda_triandra_S118	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S119	S	WT	0	0	0	2	0
+themeda_triandra_S119	S	ext_4k	0	0	0	2	
+themeda_triandra_S119	S	ext_8k	0	0	0	2	
+themeda_triandra_S119	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S119	S	ext_16k	0	0	0	2	
+themeda_triandra_S119	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S120	S	WT	0	0	0	1	0
+themeda_triandra_S120	S	ext_4k	0	0	0	1	
+themeda_triandra_S120	S	ext_8k	0	0	0	2	
+themeda_triandra_S120	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S120	S	ext_16k	0	0	0	2	
+themeda_triandra_S120	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S121	S	WT	0	0	0	4	1
+themeda_triandra_S121	S	ext_4k	0	0	0	4	
+themeda_triandra_S121	S	ext_8k	0	0	1	5	
+themeda_triandra_S121	S	sham_ins_8k	0	0	0	3	
+themeda_triandra_S121	S	ext_16k	0	0	0	3	
+themeda_triandra_S121	S	sham_ins_16k	0	0	0	3	
+themeda_triandra_S122	S	WT	0	0	0	0	0
+themeda_triandra_S122	S	ext_4k	0	0	0	0	
+themeda_triandra_S122	S	ext_8k	0	0	0	0	
+themeda_triandra_S122	S	sham_ins_8k	0	0	0	0	
+themeda_triandra_S122	S	ext_16k	0	0	0	0	
+themeda_triandra_S122	S	sham_ins_16k	0	0	0	0	
+themeda_triandra_S123	S	WT	0	0	0	3	0
+themeda_triandra_S123	S	ext_4k	0	0	0	4	
+themeda_triandra_S123	S	ext_8k	0	0	0	4	
+themeda_triandra_S123	S	sham_ins_8k	0	0	0	3	
+themeda_triandra_S123	S	ext_16k	0	0	0	4	
+themeda_triandra_S123	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S124	S	WT	0	0	0	4	0
+themeda_triandra_S124	S	ext_4k	0	0	0	4	
+themeda_triandra_S124	S	ext_8k	0	0	0	4	
+themeda_triandra_S124	S	sham_ins_8k	0	0	0	4	
+themeda_triandra_S124	S	ext_16k	0	0	0	4	
+themeda_triandra_S124	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S125	S	WT	0	0	0	2	0
+themeda_triandra_S125	S	ext_4k	0	0	1	1	
+themeda_triandra_S125	S	ext_8k	0	0	1	1	
+themeda_triandra_S125	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S125	S	ext_16k	0	0	1	2	
+themeda_triandra_S125	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S126	S	WT	1	1	1	1	1
+themeda_triandra_S126	S	ext_4k	0	0	0	0	
+themeda_triandra_S126	S	ext_8k	0	0	2	2	
+themeda_triandra_S126	S	sham_ins_8k	1	1	1	2	
+themeda_triandra_S126	S	ext_16k	0	0	1	1	
+themeda_triandra_S126	S	sham_ins_16k	1	1	1	1	
+themeda_triandra_S127	S	WT	0	0	0	2	0
+themeda_triandra_S127	S	ext_4k	0	0	0	2	
+themeda_triandra_S127	S	ext_8k	0	0	0	2	
+themeda_triandra_S127	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S127	S	ext_16k	0	0	0	2	
+themeda_triandra_S127	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S128	S	WT	0	0	0	1	0
+themeda_triandra_S128	S	ext_4k	0	0	0	1	
+themeda_triandra_S128	S	ext_8k	0	0	0	2	
+themeda_triandra_S128	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S128	S	ext_16k	0	0	0	3	
+themeda_triandra_S128	S	sham_ins_16k	0	0	0	2	
+themeda_triandra_S129	S	WT	1	1	1	3	1
+themeda_triandra_S129	S	ext_4k	1	1	1	2	
+themeda_triandra_S129	S	ext_8k	1	1	1	3	
+themeda_triandra_S129	S	sham_ins_8k	1	1	1	3	
+themeda_triandra_S129	S	ext_16k	0	0	2	2	
+themeda_triandra_S129	S	sham_ins_16k	1	1	1	1	
+themeda_triandra_S130	S	WT	0	0	0	6	0
+themeda_triandra_S130	S	ext_4k	0	0	0	6	
+themeda_triandra_S130	S	ext_8k	0	0	0	5	
+themeda_triandra_S130	S	sham_ins_8k	0	0	0	4	
+themeda_triandra_S130	S	ext_16k	0	0	0	5	
+themeda_triandra_S130	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S131	S	WT	0	0	0	5	0
+themeda_triandra_S131	S	ext_4k	0	0	0	5	
+themeda_triandra_S131	S	ext_8k	0	0	0	4	
+themeda_triandra_S131	S	sham_ins_8k	0	0	0	4	
+themeda_triandra_S131	S	ext_16k	0	0	0	4	
+themeda_triandra_S131	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S132	S	WT	0	0	0	3	0
+themeda_triandra_S132	S	ext_4k	0	0	0	4	
+themeda_triandra_S132	S	ext_8k	0	0	0	3	
+themeda_triandra_S132	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S132	S	ext_16k	0	0	0	4	
+themeda_triandra_S132	S	sham_ins_16k	0	0	0	4	
+themeda_triandra_S133	S	WT	1	1	1	2	1
+themeda_triandra_S133	S	ext_4k	1	1	1	2	
+themeda_triandra_S133	S	ext_8k	1	1	1	2	
+themeda_triandra_S133	S	sham_ins_8k	1	1	1	2	
+themeda_triandra_S133	S	ext_16k	1	1	1	2	
+themeda_triandra_S133	S	sham_ins_16k	1	1	1	2	
+themeda_triandra_S134	S	WT	0	0	0	1	0
+themeda_triandra_S134	S	ext_4k	0	0	0	1	
+themeda_triandra_S134	S	ext_8k	0	0	0	1	
+themeda_triandra_S134	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S134	S	ext_16k	0	0	0	1	
+themeda_triandra_S134	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S135	S	WT	0	1	2	7	0
+themeda_triandra_S135	S	ext_4k	0	0	0	8	
+themeda_triandra_S135	S	ext_8k	0	0	1	8	
+themeda_triandra_S135	S	sham_ins_8k	0	1	2	9	
+themeda_triandra_S135	S	ext_16k	0	0	0	5	
+themeda_triandra_S135	S	sham_ins_16k	0	1	3	8	
+themeda_triandra_S136	S	WT	0	1	1	3	0
+themeda_triandra_S136	S	ext_4k	0	1	1	3	
+themeda_triandra_S136	S	ext_8k	0	1	1	3	
+themeda_triandra_S136	S	sham_ins_8k	0	1	1	3	
+themeda_triandra_S136	S	ext_16k	0	0	1	5	
+themeda_triandra_S136	S	sham_ins_16k	0	1	1	4	
+themeda_triandra_S137	S	WT	1	1	1	6	1
+themeda_triandra_S137	S	ext_4k	0	0	0	5	
+themeda_triandra_S137	S	ext_8k	0	0	0	5	
+themeda_triandra_S137	S	sham_ins_8k	1	1	1	6	
+themeda_triandra_S137	S	ext_16k	0	0	0	5	
+themeda_triandra_S137	S	sham_ins_16k	1	1	1	6	
+themeda_triandra_S138	S	WT	1	1	1	9	1
+themeda_triandra_S138	S	ext_4k	1	1	1	10	
+themeda_triandra_S138	S	ext_8k	1	1	1	10	
+themeda_triandra_S138	S	sham_ins_8k	1	1	1	10	
+themeda_triandra_S138	S	ext_16k	1	1	1	10	
+themeda_triandra_S138	S	sham_ins_16k	1	1	1	10	
+themeda_triandra_S139	S	WT	0	0	0	0	0
+themeda_triandra_S139	S	ext_4k	0	0	0	1	
+themeda_triandra_S139	S	ext_8k	0	0	0	1	
+themeda_triandra_S139	S	sham_ins_8k	0	0	0	1	
+themeda_triandra_S139	S	ext_16k	0	0	0	1	
+themeda_triandra_S139	S	sham_ins_16k	0	0	0	1	
+themeda_triandra_S140	S	WT	1	1	1	7	1
+themeda_triandra_S140	S	ext_4k	1	1	1	8	
+themeda_triandra_S140	S	ext_8k	0	0	0	7	
+themeda_triandra_S140	S	sham_ins_8k	1	1	1	8	
+themeda_triandra_S140	S	ext_16k	0	0	0	7	
+themeda_triandra_S140	S	sham_ins_16k	1	1	1	8	
+themeda_triandra_S141	S	WT	1	1	1	4	1
+themeda_triandra_S141	S	ext_4k	1	1	1	4	
+themeda_triandra_S141	S	ext_8k	1	1	1	4	
+themeda_triandra_S141	S	sham_ins_8k	1	1	1	4	
+themeda_triandra_S141	S	ext_16k	0	0	2	7	
+themeda_triandra_S141	S	sham_ins_16k	1	1	1	5	
+themeda_triandra_S142	S	WT	1	1	1	4	0
+themeda_triandra_S142	S	ext_4k	0	0	0	3	
+themeda_triandra_S142	S	ext_8k	0	0	0	3	
+themeda_triandra_S142	S	sham_ins_8k	1	1	1	4	
+themeda_triandra_S142	S	ext_16k	0	0	0	3	
+themeda_triandra_S142	S	sham_ins_16k	1	1	1	4	
+themeda_triandra_S143	S	WT	1	1	1	5	1
+themeda_triandra_S143	S	ext_4k	0	0	2	6	
+themeda_triandra_S143	S	ext_8k	0	0	2	6	
+themeda_triandra_S143	S	sham_ins_8k	1	1	1	5	
+themeda_triandra_S143	S	ext_16k	0	0	1	5	
+themeda_triandra_S143	S	sham_ins_16k	1	1	1	5	
+themeda_triandra_S144	S	WT	1	1	1	7	1
+themeda_triandra_S144	S	ext_4k	1	1	1	7	
+themeda_triandra_S144	S	ext_8k	0	0	2	8	
+themeda_triandra_S144	S	sham_ins_8k	1	1	1	7	
+themeda_triandra_S144	S	ext_16k	0	0	2	8	
+themeda_triandra_S144	S	sham_ins_16k	1	1	1	7	
+themeda_triandra_S145	S	WT	0	1	2	8	0
+themeda_triandra_S145	S	ext_4k	0	0	2	7	
+themeda_triandra_S145	S	ext_8k	0	0	2	7	
+themeda_triandra_S145	S	sham_ins_8k	0	0	1	6	
+themeda_triandra_S145	S	ext_16k	0	0	2	7	
+themeda_triandra_S145	S	sham_ins_16k	0	1	1	6	
+themeda_triandra_S146	S	WT	1	1	1	5	1
+themeda_triandra_S146	S	ext_4k	1	1	1	4	
+themeda_triandra_S146	S	ext_8k	1	1	1	6	
+themeda_triandra_S146	S	sham_ins_8k	1	1	1	6	
+themeda_triandra_S146	S	ext_16k	0	0	1	4	
+themeda_triandra_S146	S	sham_ins_16k	1	1	1	4	
+themeda_triandra_S147	S	WT	0	0	1	2	0
+themeda_triandra_S147	S	ext_4k	0	0	1	2	
+themeda_triandra_S147	S	ext_8k	0	0	1	2	
+themeda_triandra_S147	S	sham_ins_8k	1	1	1	2	
+themeda_triandra_S147	S	ext_16k	0	0	1	2	
+themeda_triandra_S147	S	sham_ins_16k	1	1	1	2	
+themeda_triandra_S148	S	WT	0	1	1	3	0
+themeda_triandra_S148	S	ext_4k	0	0	1	4	
+themeda_triandra_S148	S	ext_8k	0	0	1	4	
+themeda_triandra_S148	S	sham_ins_8k	0	1	1	3	
+themeda_triandra_S148	S	ext_16k	0	0	0	2	
+themeda_triandra_S148	S	sham_ins_16k	0	1	1	3	
+themeda_triandra_S149	S	WT	0	0	0	2	0
+themeda_triandra_S149	S	ext_4k	0	0	0	2	
+themeda_triandra_S149	S	ext_8k	0	0	0	2	
+themeda_triandra_S149	S	sham_ins_8k	0	0	0	2	
+themeda_triandra_S149	S	ext_16k	0	0	0	1	
+themeda_triandra_S149	S	sham_ins_16k	0	0	0	2	

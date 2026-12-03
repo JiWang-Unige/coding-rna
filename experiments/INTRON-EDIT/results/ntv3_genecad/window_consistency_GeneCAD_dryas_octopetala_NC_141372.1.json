@@ -1,0 +1,22 @@
+{
+ "species": "dryas_octopetala",
+ "contig": "NC_141372.1",
+ "n": 19,
+ "wt_window": 0.5789473684210527,
+ "genome": 0.5789473684210527,
+ "diff_pp": 0.0,
+ "discordant_window_only": 0,
+ "discordant_genome_only": 0,
+ "by_set": {
+  "L": {
+   "n": 8,
+   "window": 3,
+   "genome": 3
+  },
+  "S": {
+   "n": 11,
+   "window": 8,
+   "genome": 8
+  }
+ }
+}

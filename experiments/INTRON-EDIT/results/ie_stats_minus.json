@@ -1,0 +1,2547 @@
+{
+ "Helixer": {
+  "S": {
+   "n": {
+    "hakea_prostrata": 32,
+    "akebia_trifoliata": 25,
+    "zizania_latifolia": 30,
+    "dryas_octopetala": 33
+   },
+   "hit": {
+    "WT": 0.0,
+    "ext_4k": 0.0,
+    "ext_8k": 0.0,
+    "ext_16k": 0.0,
+    "sham_ins_8k": 0.0,
+    "ext_8k_shuf": 0.0
+   },
+   "hit_sp": {
+    "hakea_prostrata": {
+     "WT": 0.0,
+     "ext_4k": 0.0,
+     "ext_8k": 0.0,
+     "ext_16k": 0.0,
+     "sham_ins_8k": 0.0,
+     "ext_8k_shuf": 0.0
+    },
+    "akebia_trifoliata": {
+     "WT": 0.0,
+     "ext_4k": 0.0,
+     "ext_8k": 0.0,
+     "ext_16k": 0.0,
+     "sham_ins_8k": 0.0,
+     "ext_8k_shuf": 0.0
+    },
+    "zizania_latifolia": {
+     "WT": 0.0,
+     "ext_4k": 0.0,
+     "ext_8k": 0.0,
+     "ext_16k": 0.0,
+     "sham_ins_8k": 0.0,
+     "ext_8k_shuf": 0.0
+    },
+    "dryas_octopetala": {
+     "WT": 0.0,
+     "ext_4k": 0.0,
+     "ext_8k": 0.0,
+     "ext_16k": 0.0,
+     "sham_ins_8k": 0.0,
+     "ext_8k_shuf": 0.0
+    }
+   },
+   "junction": {
+    "WT": 0.0,
+    "ext_4k": 0.0,
+    "ext_8k": 0.0,
+    "ext_16k": 0.0,
+    "sham_ins_8k": 0.0,
+    "ext_8k_shuf": 0.0
+   },
+   "ngenes_mean": {
+    "WT": 0.05,
+    "ext_4k": 0.325,
+    "ext_8k": 0.35,
+    "ext_16k": 0.275,
+    "sham_ins_8k": 0.39166666666666666,
+    "ext_8k_shuf": 0.39166666666666666
+   },
+   "frac_split": {
+    "WT": 0.008333333333333333,
+    "ext_4k": 0.08333333333333333,
+    "ext_8k": 0.08333333333333333,
+    "ext_16k": 0.08333333333333333,
+    "sham_ins_8k": 0.11666666666666667,
+    "ext_8k_shuf": 0.09166666666666666
+   },
+   "contrast": {
+    "induced_failure_ext8k": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "induced_failure_ext4k": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "induced_failure_ext16k": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "induced_failure_sham_ins_8k": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "induced_failure_ext8k_shuf": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ext8k_minus_sham (failure excess)": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ext8k_minus_shuf (failure excess)": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "contrast_sp": {
+    "hakea_prostrata": {
+     "induced_failure_ext8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext4k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext16k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     }
+    },
+    "akebia_trifoliata": {
+     "induced_failure_ext8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext4k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext16k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     }
+    },
+    "zizania_latifolia": {
+     "induced_failure_ext8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext4k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext16k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     }
+    },
+    "dryas_octopetala": {
+     "induced_failure_ext8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext4k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext16k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     }
+    }
+   }
+  },
+  "L": {
+   "n": {
+    "hakea_prostrata": 23,
+    "akebia_trifoliata": 27,
+    "zizania_latifolia": 27,
+    "dryas_octopetala": 35
+   },
+   "hit": {
+    "WT": 0.0,
+    "short_2k": 0.008928571428571428,
+    "short_4k": 0.0,
+    "sham_del": 0.0,
+    "swap": 0.0
+   },
+   "hit_sp": {
+    "hakea_prostrata": {
+     "WT": 0.0,
+     "short_2k": 0.0,
+     "short_4k": 0.0,
+     "sham_del": 0.0,
+     "swap": 0.0
+    },
+    "akebia_trifoliata": {
+     "WT": 0.0,
+     "short_2k": 0.037037037037037035,
+     "short_4k": 0.0,
+     "sham_del": 0.0,
+     "swap": 0.0
+    },
+    "zizania_latifolia": {
+     "WT": 0.0,
+     "short_2k": 0.0,
+     "short_4k": 0.0,
+     "sham_del": 0.0,
+     "swap": 0.0
+    },
+    "dryas_octopetala": {
+     "WT": 0.0,
+     "short_2k": 0.0,
+     "short_4k": 0.0,
+     "sham_del": 0.0,
+     "swap": 0.0
+    }
+   },
+   "junction": {
+    "WT": 0.0625,
+    "short_2k": 0.026785714285714284,
+    "short_4k": 0.03571428571428571,
+    "sham_del": 0.017857142857142856,
+    "swap": 0.05357142857142857
+   },
+   "ngenes_mean": {
+    "WT": 2.1339285714285716,
+    "short_2k": 1.4642857142857142,
+    "short_4k": 1.75,
+    "sham_del": 2.017857142857143,
+    "swap": 1.4910714285714286
+   },
+   "frac_split": {
+    "WT": 0.49107142857142855,
+    "short_2k": 0.35714285714285715,
+    "short_4k": 0.41964285714285715,
+    "sham_del": 0.45535714285714285,
+    "swap": 0.4107142857142857
+   },
+   "contrast": {
+    "rescue_short2k": {
+     "point": 0.008928571428571428,
+     "lo": 0.0,
+     "hi": 0.026785714285714284
+    },
+    "rescue_short4k": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "rescue_sham_del": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "rescue_swap": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "short2k_minus_sham_del": {
+     "point": 0.008928571428571428,
+     "lo": 0.0,
+     "hi": 0.026785714285714284
+    },
+    "short2k_minus_swap": {
+     "point": 0.008928571428571428,
+     "lo": 0.0,
+     "hi": 0.026785714285714284
+    }
+   },
+   "contrast_sp": {
+    "hakea_prostrata": {
+     "rescue_short2k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_short4k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "short2k_minus_swap": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     }
+    },
+    "akebia_trifoliata": {
+     "rescue_short2k": {
+      "point": 0.037037037037037035,
+      "lo": 0.0,
+      "hi": 0.1111111111111111
+     },
+     "rescue_short4k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.037037037037037035,
+      "lo": 0.0,
+      "hi": 0.1111111111111111
+     },
+     "short2k_minus_swap": {
+      "point": 0.037037037037037035,
+      "lo": 0.0,
+      "hi": 0.1111111111111111
+     }
+    },
+    "zizania_latifolia": {
+     "rescue_short2k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_short4k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "short2k_minus_swap": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     }
+    },
+    "dryas_octopetala": {
+     "rescue_short2k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_short4k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "short2k_minus_swap": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     }
+    }
+   }
+  },
+  "window": {
+   "n": 232,
+   "wt_window": 0.0,
+   "genome": 0.4396551724137931,
+   "diff_pp": -43.96551724137931,
+   "wt_window_L": null,
+   "L_window": 0.0,
+   "L_genome": 0.3125,
+   "L_diff_pp": -31.25,
+   "S_window": 0.0,
+   "S_genome": 0.5583333333333333,
+   "S_diff_pp": -55.833333333333336
+  },
+  "G1": {
+   "S_criterion": false,
+   "L_criterion": false,
+   "satisfied": false
+  }
+ },
+ "Tiberius": {
+  "S": {
+   "n": {
+    "hakea_prostrata": 32,
+    "akebia_trifoliata": 25,
+    "zizania_latifolia": 30,
+    "dryas_octopetala": 33
+   },
+   "hit": {
+    "WT": 0.6166666666666667,
+    "ext_4k": 0.48333333333333334,
+    "ext_8k": 0.375,
+    "ext_16k": 0.3416666666666667,
+    "sham_ins_8k": 0.6083333333333333,
+    "ext_8k_shuf": 0.43333333333333335
+   },
+   "hit_sp": {
+    "hakea_prostrata": {
+     "WT": 0.71875,
+     "ext_4k": 0.53125,
+     "ext_8k": 0.375,
+     "ext_16k": 0.40625,
+     "sham_ins_8k": 0.71875,
+     "ext_8k_shuf": 0.5625
+    },
+    "akebia_trifoliata": {
+     "WT": 0.6,
+     "ext_4k": 0.52,
+     "ext_8k": 0.36,
+     "ext_16k": 0.36,
+     "sham_ins_8k": 0.6,
+     "ext_8k_shuf": 0.44
+    },
+    "zizania_latifolia": {
+     "WT": 0.4,
+     "ext_4k": 0.23333333333333334,
+     "ext_8k": 0.2,
+     "ext_16k": 0.16666666666666666,
+     "sham_ins_8k": 0.36666666666666664,
+     "ext_8k_shuf": 0.26666666666666666
+    },
+    "dryas_octopetala": {
+     "WT": 0.7272727272727273,
+     "ext_4k": 0.6363636363636364,
+     "ext_8k": 0.5454545454545454,
+     "ext_16k": 0.42424242424242425,
+     "sham_ins_8k": 0.7272727272727273,
+     "ext_8k_shuf": 0.45454545454545453
+    }
+   },
+   "junction": {
+    "WT": 0.7583333333333333,
+    "ext_4k": 0.55,
+    "ext_8k": 0.43333333333333335,
+    "ext_16k": 0.39166666666666666,
+    "sham_ins_8k": 0.7583333333333333,
+    "ext_8k_shuf": 0.5
+   },
+   "ngenes_mean": {
+    "WT": 0.925,
+    "ext_4k": 0.9166666666666666,
+    "ext_8k": 0.95,
+    "ext_16k": 0.95,
+    "sham_ins_8k": 0.95,
+    "ext_8k_shuf": 0.9166666666666666
+   },
+   "frac_split": {
+    "WT": 0.025,
+    "ext_4k": 0.08333333333333333,
+    "ext_8k": 0.125,
+    "ext_16k": 0.175,
+    "sham_ins_8k": 0.05,
+    "ext_8k_shuf": 0.10833333333333334
+   },
+   "contrast": {
+    "induced_failure_ext8k": {
+     "point": 0.2416666666666667,
+     "lo": 0.15833333333333338,
+     "hi": 0.325
+    },
+    "induced_failure_ext4k": {
+     "point": 0.13333333333333336,
+     "lo": 0.06666666666666665,
+     "hi": 0.20000000000000007
+    },
+    "induced_failure_ext16k": {
+     "point": 0.275,
+     "lo": 0.19166666666666665,
+     "hi": 0.3583333333333334
+    },
+    "induced_failure_sham_ins_8k": {
+     "point": 0.008333333333333415,
+     "lo": 0.0,
+     "hi": 0.025000000000000022
+    },
+    "induced_failure_ext8k_shuf": {
+     "point": 0.18333333333333335,
+     "lo": 0.11645833333333326,
+     "hi": 0.25833333333333336
+    },
+    "ext8k_minus_sham (failure excess)": {
+     "point": 0.23333333333333328,
+     "lo": 0.15833333333333327,
+     "hi": 0.31666666666666665
+    },
+    "ext8k_minus_shuf (failure excess)": {
+     "point": 0.05833333333333335,
+     "lo": -0.016666666666666663,
+     "hi": 0.1333333333333333
+    }
+   },
+   "contrast_sp": {
+    "hakea_prostrata": {
+     "induced_failure_ext8k": {
+      "point": 0.34375,
+      "lo": 0.1875,
+      "hi": 0.5
+     },
+     "induced_failure_ext4k": {
+      "point": 0.1875,
+      "lo": 0.0625,
+      "hi": 0.34375
+     },
+     "induced_failure_ext16k": {
+      "point": 0.3125,
+      "lo": 0.15625,
+      "hi": 0.46875
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.15625,
+      "lo": 0.03125,
+      "hi": 0.28125
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.34375,
+      "lo": 0.1875,
+      "hi": 0.5
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.1875,
+      "lo": 0.03125,
+      "hi": 0.34375
+     }
+    },
+    "akebia_trifoliata": {
+     "induced_failure_ext8k": {
+      "point": 0.24,
+      "lo": 0.08000000000000002,
+      "hi": 0.4
+     },
+     "induced_failure_ext4k": {
+      "point": 0.07999999999999996,
+      "lo": 0.0,
+      "hi": 0.2
+     },
+     "induced_failure_ext16k": {
+      "point": 0.24,
+      "lo": 0.07999999999999996,
+      "hi": 0.4
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.15999999999999998,
+      "lo": 0.0,
+      "hi": 0.36
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.24,
+      "lo": 0.08000000000000002,
+      "hi": 0.4
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.08000000000000002,
+      "lo": -0.12,
+      "hi": 0.28
+     }
+    },
+    "zizania_latifolia": {
+     "induced_failure_ext8k": {
+      "point": 0.2,
+      "lo": 0.06666666666666665,
+      "hi": 0.33416666666666217
+     },
+     "induced_failure_ext4k": {
+      "point": 0.16666666666666669,
+      "lo": 0.0,
+      "hi": 0.33333333333333337
+     },
+     "induced_failure_ext16k": {
+      "point": 0.23333333333333336,
+      "lo": 0.06666666666666665,
+      "hi": 0.4
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.03333333333333338,
+      "lo": 0.0,
+      "hi": 0.10000000000000003
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.13333333333333336,
+      "lo": 0.033333333333333326,
+      "hi": 0.26666666666666666
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.16666666666666663,
+      "lo": 0.033333333333333354,
+      "hi": 0.30000000000000004
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.06666666666666665,
+      "lo": 0.0,
+      "hi": 0.16666666666666669
+     }
+    },
+    "dryas_octopetala": {
+     "induced_failure_ext8k": {
+      "point": 0.18181818181818188,
+      "lo": 0.030303030303030276,
+      "hi": 0.33333333333333337
+     },
+     "induced_failure_ext4k": {
+      "point": 0.09090909090909094,
+      "lo": -0.030303030303030387,
+      "hi": 0.24242424242424243
+     },
+     "induced_failure_ext16k": {
+      "point": 0.30303030303030304,
+      "lo": 0.12121212121212122,
+      "hi": 0.4848484848484848
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.27272727272727276,
+      "lo": 0.09090909090909094,
+      "hi": 0.45454545454545453
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.18181818181818188,
+      "lo": 0.030303030303030276,
+      "hi": 0.33333333333333337
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": -0.09090909090909088,
+      "lo": -0.24242424242424243,
+      "hi": 0.06060606060606066
+     }
+    }
+   }
+  },
+  "L": {
+   "n": {
+    "hakea_prostrata": 23,
+    "akebia_trifoliata": 27,
+    "zizania_latifolia": 27,
+    "dryas_octopetala": 35
+   },
+   "hit": {
+    "WT": 0.4732142857142857,
+    "short_2k": 0.5089285714285714,
+    "short_4k": 0.5089285714285714,
+    "sham_del": 0.45535714285714285,
+    "swap": 0.4107142857142857
+   },
+   "hit_sp": {
+    "hakea_prostrata": {
+     "WT": 0.7391304347826086,
+     "short_2k": 0.6956521739130435,
+     "short_4k": 0.7391304347826086,
+     "sham_del": 0.6521739130434783,
+     "swap": 0.6956521739130435
+    },
+    "akebia_trifoliata": {
+     "WT": 0.5185185185185185,
+     "short_2k": 0.5555555555555556,
+     "short_4k": 0.5185185185185185,
+     "sham_del": 0.5185185185185185,
+     "swap": 0.4074074074074074
+    },
+    "zizania_latifolia": {
+     "WT": 0.2962962962962963,
+     "short_2k": 0.37037037037037035,
+     "short_4k": 0.37037037037037035,
+     "sham_del": 0.2962962962962963,
+     "swap": 0.3333333333333333
+    },
+    "dryas_octopetala": {
+     "WT": 0.4,
+     "short_2k": 0.45714285714285713,
+     "short_4k": 0.45714285714285713,
+     "sham_del": 0.4,
+     "swap": 0.2857142857142857
+    }
+   },
+   "junction": {
+    "WT": 0.6071428571428571,
+    "short_2k": 0.6696428571428571,
+    "short_4k": 0.6517857142857143,
+    "sham_del": 0.6160714285714286,
+    "swap": 0.5625
+   },
+   "ngenes_mean": {
+    "WT": 1.1071428571428572,
+    "short_2k": 1.0535714285714286,
+    "short_4k": 1.1160714285714286,
+    "sham_del": 1.1160714285714286,
+    "swap": 1.1071428571428572
+   },
+   "frac_split": {
+    "WT": 0.15178571428571427,
+    "short_2k": 0.11607142857142858,
+    "short_4k": 0.13392857142857142,
+    "sham_del": 0.15178571428571427,
+    "swap": 0.17857142857142858
+   },
+   "contrast": {
+    "rescue_short2k": {
+     "point": 0.0357142857142857,
+     "lo": 0.0,
+     "hi": 0.08035714285714285
+    },
+    "rescue_short4k": {
+     "point": 0.0357142857142857,
+     "lo": -0.008928571428571452,
+     "hi": 0.08928571428571425
+    },
+    "rescue_sham_del": {
+     "point": -0.01785714285714285,
+     "lo": -0.0625,
+     "hi": 0.01808035714285597
+    },
+    "rescue_swap": {
+     "point": -0.0625,
+     "lo": -0.12500000000000006,
+     "hi": 0.0
+    },
+    "short2k_minus_sham_del": {
+     "point": 0.05357142857142855,
+     "lo": 0.008928571428571397,
+     "hi": 0.09843749999999882
+    },
+    "short2k_minus_swap": {
+     "point": 0.0982142857142857,
+     "lo": 0.044642857142857095,
+     "hi": 0.1607142857142857
+    }
+   },
+   "contrast_sp": {
+    "hakea_prostrata": {
+     "rescue_short2k": {
+      "point": -0.04347826086956519,
+      "lo": -0.13043478260869568,
+      "hi": 0.0
+     },
+     "rescue_short4k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_sham_del": {
+      "point": -0.08695652173913038,
+      "lo": -0.21739130434782605,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": -0.04347826086956519,
+      "lo": -0.13043478260869568,
+      "hi": 0.0
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.04347826086956519,
+      "lo": -0.08695652173913049,
+      "hi": 0.21739130434782605
+     },
+     "short2k_minus_swap": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     }
+    },
+    "akebia_trifoliata": {
+     "rescue_short2k": {
+      "point": 0.03703703703703709,
+      "lo": 0.0,
+      "hi": 0.11111111111111116
+     },
+     "rescue_short4k": {
+      "point": 0.0,
+      "lo": -0.14814814814814814,
+      "hi": 0.14814814814814814
+     },
+     "rescue_sham_del": {
+      "point": 0.0,
+      "lo": -0.1111111111111111,
+      "hi": 0.1111111111111111
+     },
+     "rescue_swap": {
+      "point": -0.1111111111111111,
+      "lo": -0.22222222222222227,
+      "hi": 0.0
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.03703703703703709,
+      "lo": 0.0,
+      "hi": 0.11111111111111116
+     },
+     "short2k_minus_swap": {
+      "point": 0.1481481481481482,
+      "lo": 0.037037037037037035,
+      "hi": 0.29629629629629634
+     }
+    },
+    "zizania_latifolia": {
+     "rescue_short2k": {
+      "point": 0.07407407407407407,
+      "lo": 0.0,
+      "hi": 0.18518518518518517
+     },
+     "rescue_short4k": {
+      "point": 0.07407407407407407,
+      "lo": 0.0,
+      "hi": 0.18518518518518517
+     },
+     "rescue_sham_del": {
+      "point": 0.0,
+      "lo": -0.1111111111111111,
+      "hi": 0.1111111111111111
+     },
+     "rescue_swap": {
+      "point": 0.037037037037037035,
+      "lo": -0.07407407407407407,
+      "hi": 0.18518518518518517
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.07407407407407407,
+      "lo": 0.0,
+      "hi": 0.18518518518518517
+     },
+     "short2k_minus_swap": {
+      "point": 0.037037037037037035,
+      "lo": -0.07407407407407407,
+      "hi": 0.14907407407406906
+     }
+    },
+    "dryas_octopetala": {
+     "rescue_short2k": {
+      "point": 0.057142857142857106,
+      "lo": 0.0,
+      "hi": 0.14285714285714285
+     },
+     "rescue_short4k": {
+      "point": 0.057142857142857106,
+      "lo": 0.0,
+      "hi": 0.14285714285714285
+     },
+     "rescue_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": -0.11428571428571432,
+      "lo": -0.2857142857142857,
+      "hi": 0.02857142857142858
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.057142857142857106,
+      "lo": 0.0,
+      "hi": 0.14285714285714285
+     },
+     "short2k_minus_swap": {
+      "point": 0.17142857142857143,
+      "lo": 0.057142857142857134,
+      "hi": 0.3142857142857143
+     }
+    }
+   }
+  },
+  "window": {
+   "n": 232,
+   "wt_window": 0.5474137931034483,
+   "genome": 0.5172413793103449,
+   "diff_pp": 3.0172413793103425,
+   "wt_window_L": null,
+   "L_window": 0.4732142857142857,
+   "L_genome": 0.41964285714285715,
+   "L_diff_pp": 5.357142857142855,
+   "S_window": 0.6166666666666667,
+   "S_genome": 0.6083333333333333,
+   "S_diff_pp": 0.8333333333333415
+  },
+  "G1": {
+   "S_criterion": true,
+   "L_criterion": false,
+   "satisfied": true
+  }
+ },
+ "CarbonA_unf": {
+  "S": {
+   "n": {
+    "hakea_prostrata": 32,
+    "akebia_trifoliata": 25,
+    "zizania_latifolia": 30,
+    "dryas_octopetala": 33
+   },
+   "hit": {
+    "WT": 0.6583333333333333,
+    "ext_4k": 0.625,
+    "ext_8k": 0.5333333333333333,
+    "ext_16k": 0.48333333333333334,
+    "sham_ins_8k": 0.6583333333333333,
+    "ext_8k_shuf": 0.5916666666666667
+   },
+   "hit_sp": {
+    "hakea_prostrata": {
+     "WT": 0.75,
+     "ext_4k": 0.6875,
+     "ext_8k": 0.5625,
+     "ext_16k": 0.59375,
+     "sham_ins_8k": 0.71875,
+     "ext_8k_shuf": 0.65625
+    },
+    "akebia_trifoliata": {
+     "WT": 0.64,
+     "ext_4k": 0.64,
+     "ext_8k": 0.6,
+     "ext_16k": 0.52,
+     "sham_ins_8k": 0.72,
+     "ext_8k_shuf": 0.6
+    },
+    "zizania_latifolia": {
+     "WT": 0.4666666666666667,
+     "ext_4k": 0.4,
+     "ext_8k": 0.36666666666666664,
+     "ext_16k": 0.3,
+     "sham_ins_8k": 0.43333333333333335,
+     "ext_8k_shuf": 0.4666666666666667
+    },
+    "dryas_octopetala": {
+     "WT": 0.7575757575757576,
+     "ext_4k": 0.7575757575757576,
+     "ext_8k": 0.6060606060606061,
+     "ext_16k": 0.5151515151515151,
+     "sham_ins_8k": 0.7575757575757576,
+     "ext_8k_shuf": 0.6363636363636364
+    }
+   },
+   "junction": {
+    "WT": 0.7333333333333333,
+    "ext_4k": 0.6916666666666667,
+    "ext_8k": 0.5916666666666667,
+    "ext_16k": 0.5333333333333333,
+    "sham_ins_8k": 0.7416666666666667,
+    "ext_8k_shuf": 0.6583333333333333
+   },
+   "ngenes_mean": {
+    "WT": 0.8666666666666667,
+    "ext_4k": 0.8166666666666667,
+    "ext_8k": 0.7916666666666666,
+    "ext_16k": 0.7833333333333333,
+    "sham_ins_8k": 0.8583333333333333,
+    "ext_8k_shuf": 0.8583333333333333
+   },
+   "frac_split": {
+    "WT": 0.008333333333333333,
+    "ext_4k": 0.025,
+    "ext_8k": 0.025,
+    "ext_16k": 0.05,
+    "sham_ins_8k": 0.008333333333333333,
+    "ext_8k_shuf": 0.03333333333333333
+   },
+   "contrast": {
+    "induced_failure_ext8k": {
+     "point": 0.125,
+     "lo": 0.07479166666666663,
+     "hi": 0.18333333333333335
+    },
+    "induced_failure_ext4k": {
+     "point": 0.033333333333333326,
+     "lo": 0.0,
+     "hi": 0.07500000000000007
+    },
+    "induced_failure_ext16k": {
+     "point": 0.175,
+     "lo": 0.10833333333333328,
+     "hi": 0.2416666666666667
+    },
+    "induced_failure_sham_ins_8k": {
+     "point": 0.0,
+     "lo": -0.033333333333333326,
+     "hi": 0.033333333333333326
+    },
+    "induced_failure_ext8k_shuf": {
+     "point": 0.06666666666666665,
+     "lo": 0.01666666666666672,
+     "hi": 0.1166666666666667
+    },
+    "ext8k_minus_sham (failure excess)": {
+     "point": 0.125,
+     "lo": 0.06666666666666665,
+     "hi": 0.1833333333333334
+    },
+    "ext8k_minus_shuf (failure excess)": {
+     "point": 0.05833333333333335,
+     "lo": -0.008333333333333304,
+     "hi": 0.125
+    }
+   },
+   "contrast_sp": {
+    "hakea_prostrata": {
+     "induced_failure_ext8k": {
+      "point": 0.1875,
+      "lo": 0.0625,
+      "hi": 0.3125
+     },
+     "induced_failure_ext4k": {
+      "point": 0.0625,
+      "lo": 0.0,
+      "hi": 0.15625
+     },
+     "induced_failure_ext16k": {
+      "point": 0.15625,
+      "lo": 0.03125,
+      "hi": 0.28125
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.03125,
+      "lo": 0.0,
+      "hi": 0.09375
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.09375,
+      "lo": 0.0,
+      "hi": 0.1875
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.15625,
+      "lo": 0.0,
+      "hi": 0.3125
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.09375,
+      "lo": -0.03125,
+      "hi": 0.21875
+     }
+    },
+    "akebia_trifoliata": {
+     "induced_failure_ext8k": {
+      "point": 0.040000000000000036,
+      "lo": 0.0,
+      "hi": 0.12
+     },
+     "induced_failure_ext4k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext16k": {
+      "point": 0.12,
+      "lo": -0.040000000000000036,
+      "hi": 0.28
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": -0.07999999999999996,
+      "lo": -0.20000000000000007,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.040000000000000036,
+      "lo": 0.0,
+      "hi": 0.12
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.12,
+      "lo": 0.0,
+      "hi": 0.27999999999999997
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.0,
+      "lo": -0.12,
+      "hi": 0.12
+     }
+    },
+    "zizania_latifolia": {
+     "induced_failure_ext8k": {
+      "point": 0.10000000000000003,
+      "lo": 0.0,
+      "hi": 0.23333333333333328
+     },
+     "induced_failure_ext4k": {
+      "point": 0.06666666666666665,
+      "lo": 0.0,
+      "hi": 0.16666666666666669
+     },
+     "induced_failure_ext16k": {
+      "point": 0.16666666666666669,
+      "lo": 0.06666666666666665,
+      "hi": 0.3
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.033333333333333326,
+      "lo": 0.0,
+      "hi": 0.10000000000000003
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.06666666666666671,
+      "lo": 0.0,
+      "hi": 0.16666666666666669
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.10000000000000003,
+      "lo": 0.0,
+      "hi": 0.23333333333333328
+     }
+    },
+    "dryas_octopetala": {
+     "induced_failure_ext8k": {
+      "point": 0.1515151515151515,
+      "lo": 0.030303030303030387,
+      "hi": 0.2727272727272728
+     },
+     "induced_failure_ext4k": {
+      "point": 0.0,
+      "lo": -0.09090909090909094,
+      "hi": 0.09090909090909094
+     },
+     "induced_failure_ext16k": {
+      "point": 0.24242424242424243,
+      "lo": 0.09090909090909094,
+      "hi": 0.393939393939394
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.12121212121212122,
+      "lo": 0.0,
+      "hi": 0.2727272727272727
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.1515151515151515,
+      "lo": 0.030303030303030387,
+      "hi": 0.2727272727272728
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.030303030303030276,
+      "lo": -0.12121212121212122,
+      "hi": 0.21212121212121204
+     }
+    }
+   }
+  },
+  "L": {
+   "n": {
+    "hakea_prostrata": 23,
+    "akebia_trifoliata": 27,
+    "zizania_latifolia": 27,
+    "dryas_octopetala": 35
+   },
+   "hit": {
+    "WT": 0.5892857142857143,
+    "short_2k": 0.6160714285714286,
+    "short_4k": 0.6071428571428571,
+    "sham_del": 0.5714285714285714,
+    "swap": 0.5446428571428571
+   },
+   "hit_sp": {
+    "hakea_prostrata": {
+     "WT": 0.6956521739130435,
+     "short_2k": 0.782608695652174,
+     "short_4k": 0.7391304347826086,
+     "sham_del": 0.6956521739130435,
+     "swap": 0.6521739130434783
+    },
+    "akebia_trifoliata": {
+     "WT": 0.6296296296296297,
+     "short_2k": 0.6296296296296297,
+     "short_4k": 0.6666666666666666,
+     "sham_del": 0.6296296296296297,
+     "swap": 0.6296296296296297
+    },
+    "zizania_latifolia": {
+     "WT": 0.5925925925925926,
+     "short_2k": 0.5925925925925926,
+     "short_4k": 0.5925925925925926,
+     "sham_del": 0.5555555555555556,
+     "swap": 0.5555555555555556
+    },
+    "dryas_octopetala": {
+     "WT": 0.4857142857142857,
+     "short_2k": 0.5142857142857142,
+     "short_4k": 0.4857142857142857,
+     "sham_del": 0.45714285714285713,
+     "swap": 0.4
+    }
+   },
+   "junction": {
+    "WT": 0.7142857142857143,
+    "short_2k": 0.7410714285714286,
+    "short_4k": 0.7321428571428571,
+    "sham_del": 0.7142857142857143,
+    "swap": 0.6785714285714286
+   },
+   "ngenes_mean": {
+    "WT": 0.9196428571428571,
+    "short_2k": 0.9196428571428571,
+    "short_4k": 0.9196428571428571,
+    "sham_del": 0.9285714285714286,
+    "swap": 0.9017857142857143
+   },
+   "frac_split": {
+    "WT": 0.044642857142857144,
+    "short_2k": 0.026785714285714284,
+    "short_4k": 0.026785714285714284,
+    "sham_del": 0.044642857142857144,
+    "swap": 0.026785714285714284
+   },
+   "contrast": {
+    "rescue_short2k": {
+     "point": 0.0267857142857143,
+     "lo": 0.0,
+     "hi": 0.0625
+    },
+    "rescue_short4k": {
+     "point": 0.017857142857142794,
+     "lo": 0.0,
+     "hi": 0.044642857142857206
+    },
+    "rescue_sham_del": {
+     "point": -0.017857142857142905,
+     "lo": -0.044642857142857206,
+     "hi": 0.0
+    },
+    "rescue_swap": {
+     "point": -0.044642857142857206,
+     "lo": -0.0892857142857143,
+     "hi": 0.0
+    },
+    "short2k_minus_sham_del": {
+     "point": 0.044642857142857206,
+     "lo": 0.008928571428571397,
+     "hi": 0.08928571428571425
+    },
+    "short2k_minus_swap": {
+     "point": 0.07142857142857151,
+     "lo": 0.017857142857142905,
+     "hi": 0.125
+    }
+   },
+   "contrast_sp": {
+    "hakea_prostrata": {
+     "rescue_short2k": {
+      "point": 0.08695652173913049,
+      "lo": 0.0,
+      "hi": 0.21739130434782605
+     },
+     "rescue_short4k": {
+      "point": 0.04347826086956519,
+      "lo": 0.0,
+      "hi": 0.13043478260869568
+     },
+     "rescue_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": -0.04347826086956519,
+      "lo": -0.13043478260869568,
+      "hi": 0.0
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.08695652173913049,
+      "lo": 0.0,
+      "hi": 0.21739130434782605
+     },
+     "short2k_minus_swap": {
+      "point": 0.13043478260869568,
+      "lo": 0.0,
+      "hi": 0.26086956521739135
+     }
+    },
+    "akebia_trifoliata": {
+     "rescue_short2k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_short4k": {
+      "point": 0.03703703703703698,
+      "lo": 0.0,
+      "hi": 0.11111111111111116
+     },
+     "rescue_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": 0.0,
+      "lo": -0.1111111111111111,
+      "hi": 0.11111111111111116
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "short2k_minus_swap": {
+      "point": 0.0,
+      "lo": -0.11111111111111116,
+      "hi": 0.1111111111111111
+     }
+    },
+    "zizania_latifolia": {
+     "rescue_short2k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_short4k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_sham_del": {
+      "point": -0.03703703703703698,
+      "lo": -0.11111111111111116,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": -0.03703703703703698,
+      "lo": -0.11111111111111116,
+      "hi": 0.0
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.03703703703703698,
+      "lo": 0.0,
+      "hi": 0.11111111111111116
+     },
+     "short2k_minus_swap": {
+      "point": 0.03703703703703698,
+      "lo": 0.0,
+      "hi": 0.11111111111111116
+     }
+    },
+    "dryas_octopetala": {
+     "rescue_short2k": {
+      "point": 0.028571428571428525,
+      "lo": 0.0,
+      "hi": 0.08571428571428574
+     },
+     "rescue_short4k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_sham_del": {
+      "point": -0.02857142857142858,
+      "lo": -0.08571428571428574,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": -0.08571428571428569,
+      "lo": -0.19999999999999996,
+      "hi": 0.0
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.057142857142857106,
+      "lo": 0.0,
+      "hi": 0.14285714285714285
+     },
+     "short2k_minus_swap": {
+      "point": 0.11428571428571421,
+      "lo": 0.028571428571428525,
+      "hi": 0.22857142857142854
+     }
+    }
+   }
+  },
+  "window": {
+   "n": 232,
+   "wt_window": 0.625,
+   "genome": 0.6077586206896551,
+   "diff_pp": 1.7241379310344862,
+   "wt_window_L": null,
+   "L_window": 0.5892857142857143,
+   "L_genome": 0.5446428571428571,
+   "L_diff_pp": 4.464285714285721,
+   "S_window": 0.6583333333333333,
+   "S_genome": 0.6666666666666666,
+   "S_diff_pp": -0.8333333333333304
+  },
+  "G1": {
+   "S_criterion": true,
+   "L_criterion": false,
+   "satisfied": true
+  }
+ },
+ "T2": {
+  "S": {
+   "n": {
+    "hakea_prostrata": 32,
+    "akebia_trifoliata": 25,
+    "zizania_latifolia": 30,
+    "dryas_octopetala": 33
+   },
+   "hit": {
+    "WT": 0.6,
+    "ext_4k": 0.225,
+    "ext_8k": 0.008333333333333333,
+    "ext_16k": 0.0,
+    "sham_ins_8k": 0.6083333333333333,
+    "ext_8k_shuf": 0.03333333333333333
+   },
+   "hit_sp": {
+    "hakea_prostrata": {
+     "WT": 0.65625,
+     "ext_4k": 0.28125,
+     "ext_8k": 0.03125,
+     "ext_16k": 0.0,
+     "sham_ins_8k": 0.65625,
+     "ext_8k_shuf": 0.09375
+    },
+    "akebia_trifoliata": {
+     "WT": 0.64,
+     "ext_4k": 0.28,
+     "ext_8k": 0.0,
+     "ext_16k": 0.0,
+     "sham_ins_8k": 0.68,
+     "ext_8k_shuf": 0.0
+    },
+    "zizania_latifolia": {
+     "WT": 0.43333333333333335,
+     "ext_4k": 0.2,
+     "ext_8k": 0.0,
+     "ext_16k": 0.0,
+     "sham_ins_8k": 0.43333333333333335,
+     "ext_8k_shuf": 0.03333333333333333
+    },
+    "dryas_octopetala": {
+     "WT": 0.6666666666666666,
+     "ext_4k": 0.15151515151515152,
+     "ext_8k": 0.0,
+     "ext_16k": 0.0,
+     "sham_ins_8k": 0.6666666666666666,
+     "ext_8k_shuf": 0.0
+    }
+   },
+   "junction": {
+    "WT": 0.7416666666666667,
+    "ext_4k": 0.3,
+    "ext_8k": 0.008333333333333333,
+    "ext_16k": 0.0,
+    "sham_ins_8k": 0.75,
+    "ext_8k_shuf": 0.03333333333333333
+   },
+   "ngenes_mean": {
+    "WT": 0.85,
+    "ext_4k": 0.7583333333333333,
+    "ext_8k": 0.8,
+    "ext_16k": 0.8333333333333334,
+    "sham_ins_8k": 0.85,
+    "ext_8k_shuf": 0.8666666666666667
+   },
+   "frac_split": {
+    "WT": 0.0,
+    "ext_4k": 0.058333333333333334,
+    "ext_8k": 0.175,
+    "ext_16k": 0.21666666666666667,
+    "sham_ins_8k": 0.0,
+    "ext_8k_shuf": 0.2
+   },
+   "contrast": {
+    "induced_failure_ext8k": {
+     "point": 0.5916666666666667,
+     "lo": 0.5083333333333333,
+     "hi": 0.675
+    },
+    "induced_failure_ext4k": {
+     "point": 0.375,
+     "lo": 0.2833333333333334,
+     "hi": 0.4666666666666666
+    },
+    "induced_failure_ext16k": {
+     "point": 0.6,
+     "lo": 0.5166666666666667,
+     "hi": 0.6833333333333333
+    },
+    "induced_failure_sham_ins_8k": {
+     "point": -0.008333333333333304,
+     "lo": -0.025000000000000022,
+     "hi": 0.0
+    },
+    "induced_failure_ext8k_shuf": {
+     "point": 0.5666666666666667,
+     "lo": 0.48333333333333334,
+     "hi": 0.65
+    },
+    "ext8k_minus_sham (failure excess)": {
+     "point": 0.6,
+     "lo": 0.5166666666666666,
+     "hi": 0.6833333333333333
+    },
+    "ext8k_minus_shuf (failure excess)": {
+     "point": 0.025,
+     "lo": -0.008333333333333335,
+     "hi": 0.06666666666666667
+    }
+   },
+   "contrast_sp": {
+    "hakea_prostrata": {
+     "induced_failure_ext8k": {
+      "point": 0.625,
+      "lo": 0.46875,
+      "hi": 0.78125
+     },
+     "induced_failure_ext4k": {
+      "point": 0.375,
+      "lo": 0.21875,
+      "hi": 0.53125
+     },
+     "induced_failure_ext16k": {
+      "point": 0.65625,
+      "lo": 0.5,
+      "hi": 0.8125
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.5625,
+      "lo": 0.40546875000000004,
+      "hi": 0.71875
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.625,
+      "lo": 0.46875,
+      "hi": 0.78125
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.0625,
+      "lo": -0.0625,
+      "hi": 0.1875
+     }
+    },
+    "akebia_trifoliata": {
+     "induced_failure_ext8k": {
+      "point": 0.64,
+      "lo": 0.44,
+      "hi": 0.84
+     },
+     "induced_failure_ext4k": {
+      "point": 0.36,
+      "lo": 0.19999999999999996,
+      "hi": 0.56
+     },
+     "induced_failure_ext16k": {
+      "point": 0.64,
+      "lo": 0.44,
+      "hi": 0.84
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": -0.040000000000000036,
+      "lo": -0.12,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.64,
+      "lo": 0.44,
+      "hi": 0.84
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.68,
+      "lo": 0.48,
+      "hi": 0.84
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     }
+    },
+    "zizania_latifolia": {
+     "induced_failure_ext8k": {
+      "point": 0.43333333333333335,
+      "lo": 0.26666666666666666,
+      "hi": 0.6
+     },
+     "induced_failure_ext4k": {
+      "point": 0.23333333333333334,
+      "lo": 0.06666666666666665,
+      "hi": 0.4
+     },
+     "induced_failure_ext16k": {
+      "point": 0.43333333333333335,
+      "lo": 0.26666666666666666,
+      "hi": 0.6
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.4,
+      "lo": 0.2333333333333333,
+      "hi": 0.5666666666666667
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.43333333333333335,
+      "lo": 0.26666666666666666,
+      "hi": 0.6
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.03333333333333333,
+      "lo": 0.0,
+      "hi": 0.1
+     }
+    },
+    "dryas_octopetala": {
+     "induced_failure_ext8k": {
+      "point": 0.6666666666666666,
+      "lo": 0.5151515151515151,
+      "hi": 0.8181818181818182
+     },
+     "induced_failure_ext4k": {
+      "point": 0.5151515151515151,
+      "lo": 0.3636363636363636,
+      "hi": 0.6969696969696969
+     },
+     "induced_failure_ext16k": {
+      "point": 0.6666666666666666,
+      "lo": 0.5151515151515151,
+      "hi": 0.8181818181818182
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.6666666666666666,
+      "lo": 0.5151515151515151,
+      "hi": 0.8181818181818182
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.6666666666666666,
+      "lo": 0.5151515151515151,
+      "hi": 0.8181818181818182
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     }
+    }
+   }
+  },
+  "L": {
+   "n": {
+    "hakea_prostrata": 23,
+    "akebia_trifoliata": 27,
+    "zizania_latifolia": 27,
+    "dryas_octopetala": 35
+   },
+   "hit": {
+    "WT": 0.09821428571428571,
+    "short_2k": 0.4375,
+    "short_4k": 0.26785714285714285,
+    "sham_del": 0.09821428571428571,
+    "swap": 0.008928571428571428
+   },
+   "hit_sp": {
+    "hakea_prostrata": {
+     "WT": 0.17391304347826086,
+     "short_2k": 0.43478260869565216,
+     "short_4k": 0.391304347826087,
+     "sham_del": 0.17391304347826086,
+     "swap": 0.0
+    },
+    "akebia_trifoliata": {
+     "WT": 0.07407407407407407,
+     "short_2k": 0.3333333333333333,
+     "short_4k": 0.18518518518518517,
+     "sham_del": 0.07407407407407407,
+     "swap": 0.0
+    },
+    "zizania_latifolia": {
+     "WT": 0.14814814814814814,
+     "short_2k": 0.5555555555555556,
+     "short_4k": 0.2962962962962963,
+     "sham_del": 0.14814814814814814,
+     "swap": 0.037037037037037035
+    },
+    "dryas_octopetala": {
+     "WT": 0.02857142857142857,
+     "short_2k": 0.42857142857142855,
+     "short_4k": 0.22857142857142856,
+     "sham_del": 0.02857142857142857,
+     "swap": 0.0
+    }
+   },
+   "junction": {
+    "WT": 0.10714285714285714,
+    "short_2k": 0.7053571428571429,
+    "short_4k": 0.38392857142857145,
+    "sham_del": 0.10714285714285714,
+    "swap": 0.008928571428571428
+   },
+   "ngenes_mean": {
+    "WT": 1.2946428571428572,
+    "short_2k": 1.0625,
+    "short_4k": 1.1428571428571428,
+    "sham_del": 1.2946428571428572,
+    "swap": 1.2589285714285714
+   },
+   "frac_split": {
+    "WT": 0.36607142857142855,
+    "short_2k": 0.15178571428571427,
+    "short_4k": 0.23214285714285715,
+    "sham_del": 0.36607142857142855,
+    "swap": 0.375
+   },
+   "contrast": {
+    "rescue_short2k": {
+     "point": 0.3392857142857143,
+     "lo": 0.25,
+     "hi": 0.4285714285714286
+    },
+    "rescue_short4k": {
+     "point": 0.16964285714285715,
+     "lo": 0.10714285714285712,
+     "hi": 0.24107142857142858
+    },
+    "rescue_sham_del": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "rescue_swap": {
+     "point": -0.08928571428571429,
+     "lo": -0.14285714285714285,
+     "hi": -0.04464285714285714
+    },
+    "short2k_minus_sham_del": {
+     "point": 0.3392857142857143,
+     "lo": 0.25,
+     "hi": 0.4285714285714286
+    },
+    "short2k_minus_swap": {
+     "point": 0.42857142857142855,
+     "lo": 0.3392857142857143,
+     "hi": 0.5178571428571429
+    }
+   },
+   "contrast_sp": {
+    "hakea_prostrata": {
+     "rescue_short2k": {
+      "point": 0.2608695652173913,
+      "lo": 0.08695652173913043,
+      "hi": 0.4347826086956522
+     },
+     "rescue_short4k": {
+      "point": 0.2173913043478261,
+      "lo": 0.043478260869565244,
+      "hi": 0.3913043478260869
+     },
+     "rescue_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": -0.17391304347826086,
+      "lo": -0.34782608695652173,
+      "hi": -0.043478260869565216
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.2608695652173913,
+      "lo": 0.08695652173913043,
+      "hi": 0.4347826086956522
+     },
+     "short2k_minus_swap": {
+      "point": 0.43478260869565216,
+      "lo": 0.21739130434782608,
+      "hi": 0.6521739130434783
+     }
+    },
+    "akebia_trifoliata": {
+     "rescue_short2k": {
+      "point": 0.25925925925925924,
+      "lo": 0.1111111111111111,
+      "hi": 0.4444444444444444
+     },
+     "rescue_short4k": {
+      "point": 0.1111111111111111,
+      "lo": 0.0,
+      "hi": 0.25925925925925924
+     },
+     "rescue_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": -0.07407407407407407,
+      "lo": -0.18518518518518517,
+      "hi": 0.0
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.25925925925925924,
+      "lo": 0.1111111111111111,
+      "hi": 0.4444444444444444
+     },
+     "short2k_minus_swap": {
+      "point": 0.3333333333333333,
+      "lo": 0.1842592592592593,
+      "hi": 0.5185185185185185
+     }
+    },
+    "zizania_latifolia": {
+     "rescue_short2k": {
+      "point": 0.40740740740740744,
+      "lo": 0.2222222222222222,
+      "hi": 0.5925925925925926
+     },
+     "rescue_short4k": {
+      "point": 0.14814814814814814,
+      "lo": 0.037037037037037035,
+      "hi": 0.2962962962962963
+     },
+     "rescue_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": -0.1111111111111111,
+      "lo": -0.25925925925925924,
+      "hi": 0.0
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.40740740740740744,
+      "lo": 0.2222222222222222,
+      "hi": 0.5925925925925926
+     },
+     "short2k_minus_swap": {
+      "point": 0.5185185185185186,
+      "lo": 0.3333333333333333,
+      "hi": 0.7037037037037037
+     }
+    },
+    "dryas_octopetala": {
+     "rescue_short2k": {
+      "point": 0.39999999999999997,
+      "lo": 0.22857142857142856,
+      "hi": 0.5714285714285714
+     },
+     "rescue_short4k": {
+      "point": 0.19999999999999998,
+      "lo": 0.08571428571428572,
+      "hi": 0.34285714285714286
+     },
+     "rescue_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": -0.02857142857142857,
+      "lo": -0.08571428571428572,
+      "hi": 0.0
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.39999999999999997,
+      "lo": 0.22857142857142856,
+      "hi": 0.5714285714285714
+     },
+     "short2k_minus_swap": {
+      "point": 0.42857142857142855,
+      "lo": 0.2571428571428571,
+      "hi": 0.6
+     }
+    }
+   }
+  },
+  "window": {
+   "n": 232,
+   "wt_window": 0.3577586206896552,
+   "genome": 0.34051724137931033,
+   "diff_pp": 1.7241379310344862,
+   "wt_window_L": null,
+   "L_window": 0.09821428571428571,
+   "L_genome": 0.03571428571428571,
+   "L_diff_pp": 6.25,
+   "S_window": 0.6,
+   "S_genome": 0.625,
+   "S_diff_pp": -2.500000000000002
+  },
+  "G1": {
+   "S_criterion": true,
+   "L_criterion": true,
+   "satisfied": true
+  }
+ },
+ "ANNEVO": {
+  "S": {
+   "n": {
+    "hakea_prostrata": 32,
+    "akebia_trifoliata": 25,
+    "zizania_latifolia": 30,
+    "dryas_octopetala": 33
+   },
+   "hit": {
+    "WT": 0.6416666666666667,
+    "ext_4k": 0.5333333333333333,
+    "ext_8k": 0.45,
+    "ext_16k": 0.10833333333333334,
+    "sham_ins_8k": 0.6416666666666667,
+    "ext_8k_shuf": 0.5583333333333333
+   },
+   "hit_sp": {
+    "hakea_prostrata": {
+     "WT": 0.75,
+     "ext_4k": 0.53125,
+     "ext_8k": 0.375,
+     "ext_16k": 0.15625,
+     "sham_ins_8k": 0.71875,
+     "ext_8k_shuf": 0.59375
+    },
+    "akebia_trifoliata": {
+     "WT": 0.64,
+     "ext_4k": 0.6,
+     "ext_8k": 0.52,
+     "ext_16k": 0.16,
+     "sham_ins_8k": 0.6,
+     "ext_8k_shuf": 0.56
+    },
+    "zizania_latifolia": {
+     "WT": 0.4666666666666667,
+     "ext_4k": 0.36666666666666664,
+     "ext_8k": 0.3,
+     "ext_16k": 0.03333333333333333,
+     "sham_ins_8k": 0.4666666666666667,
+     "ext_8k_shuf": 0.4
+    },
+    "dryas_octopetala": {
+     "WT": 0.696969696969697,
+     "ext_4k": 0.6363636363636364,
+     "ext_8k": 0.6060606060606061,
+     "ext_16k": 0.09090909090909091,
+     "sham_ins_8k": 0.7575757575757576,
+     "ext_8k_shuf": 0.6666666666666666
+    }
+   },
+   "junction": {
+    "WT": 0.7666666666666667,
+    "ext_4k": 0.625,
+    "ext_8k": 0.5416666666666666,
+    "ext_16k": 0.125,
+    "sham_ins_8k": 0.7583333333333333,
+    "ext_8k_shuf": 0.6666666666666666
+   },
+   "ngenes_mean": {
+    "WT": 0.9,
+    "ext_4k": 0.8916666666666667,
+    "ext_8k": 0.8833333333333333,
+    "ext_16k": 1.075,
+    "sham_ins_8k": 0.8833333333333333,
+    "ext_8k_shuf": 0.8833333333333333
+   },
+   "frac_split": {
+    "WT": 0.008333333333333333,
+    "ext_4k": 0.058333333333333334,
+    "ext_8k": 0.075,
+    "ext_16k": 0.2833333333333333,
+    "sham_ins_8k": 0.008333333333333333,
+    "ext_8k_shuf": 0.03333333333333333
+   },
+   "contrast": {
+    "induced_failure_ext8k": {
+     "point": 0.1916666666666667,
+     "lo": 0.1166666666666667,
+     "hi": 0.26666666666666666
+    },
+    "induced_failure_ext4k": {
+     "point": 0.10833333333333339,
+     "lo": 0.04166666666666663,
+     "hi": 0.175
+    },
+    "induced_failure_ext16k": {
+     "point": 0.5333333333333334,
+     "lo": 0.45,
+     "hi": 0.6166666666666667
+    },
+    "induced_failure_sham_ins_8k": {
+     "point": 0.0,
+     "lo": -0.033333333333333326,
+     "hi": 0.033333333333333326
+    },
+    "induced_failure_ext8k_shuf": {
+     "point": 0.08333333333333337,
+     "lo": 0.025000000000000022,
+     "hi": 0.14166666666666672
+    },
+    "ext8k_minus_sham (failure excess)": {
+     "point": 0.1916666666666667,
+     "lo": 0.12479166666666662,
+     "hi": 0.2666666666666666
+    },
+    "ext8k_minus_shuf (failure excess)": {
+     "point": 0.10833333333333334,
+     "lo": 0.03333333333333338,
+     "hi": 0.17500000000000004
+    }
+   },
+   "contrast_sp": {
+    "hakea_prostrata": {
+     "induced_failure_ext8k": {
+      "point": 0.375,
+      "lo": 0.21875,
+      "hi": 0.5625
+     },
+     "induced_failure_ext4k": {
+      "point": 0.21875,
+      "lo": 0.09375,
+      "hi": 0.375
+     },
+     "induced_failure_ext16k": {
+      "point": 0.59375,
+      "lo": 0.4375,
+      "hi": 0.75
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.03125,
+      "lo": 0.0,
+      "hi": 0.09375
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.15625,
+      "lo": 0.03125,
+      "hi": 0.28125
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.34375,
+      "lo": 0.1875,
+      "hi": 0.5
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.21875,
+      "lo": 0.0625,
+      "hi": 0.375
+     }
+    },
+    "akebia_trifoliata": {
+     "induced_failure_ext8k": {
+      "point": 0.12,
+      "lo": -0.040000000000000036,
+      "hi": 0.28
+     },
+     "induced_failure_ext4k": {
+      "point": 0.040000000000000036,
+      "lo": -0.08000000000000007,
+      "hi": 0.19999999999999996
+     },
+     "induced_failure_ext16k": {
+      "point": 0.48,
+      "lo": 0.28,
+      "hi": 0.6799999999999999
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.040000000000000036,
+      "lo": 0.0,
+      "hi": 0.12
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.07999999999999996,
+      "lo": -0.07999999999999996,
+      "hi": 0.24000000000000005
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.07999999999999996,
+      "lo": -0.07999999999999996,
+      "hi": 0.24
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.040000000000000036,
+      "lo": -0.08000000000000007,
+      "hi": 0.16000000000000003
+     }
+    },
+    "zizania_latifolia": {
+     "induced_failure_ext8k": {
+      "point": 0.16666666666666669,
+      "lo": 0.03333333333333338,
+      "hi": 0.30000000000000004
+     },
+     "induced_failure_ext4k": {
+      "point": 0.10000000000000003,
+      "lo": 0.0,
+      "hi": 0.23333333333333334
+     },
+     "induced_failure_ext16k": {
+      "point": 0.43333333333333335,
+      "lo": 0.26666666666666666,
+      "hi": 0.6
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.06666666666666665,
+      "lo": 0.0,
+      "hi": 0.16666666666666669
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.16666666666666669,
+      "lo": 0.03333333333333338,
+      "hi": 0.30000000000000004
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.10000000000000003,
+      "lo": -0.033333333333333326,
+      "hi": 0.23333333333333336
+     }
+    },
+    "dryas_octopetala": {
+     "induced_failure_ext8k": {
+      "point": 0.09090909090909094,
+      "lo": -0.030303030303030276,
+      "hi": 0.24242424242424238
+     },
+     "induced_failure_ext4k": {
+      "point": 0.06060606060606066,
+      "lo": -0.06060606060606055,
+      "hi": 0.18181818181818188
+     },
+     "induced_failure_ext16k": {
+      "point": 0.6060606060606061,
+      "lo": 0.4545454545454545,
+      "hi": 0.7575757575757576
+     },
+     "induced_failure_sham_ins_8k": {
+      "point": -0.06060606060606055,
+      "lo": -0.1515151515151515,
+      "hi": 0.0
+     },
+     "induced_failure_ext8k_shuf": {
+      "point": 0.030303030303030387,
+      "lo": -0.06060606060606066,
+      "hi": 0.12121212121212122
+     },
+     "ext8k_minus_sham (failure excess)": {
+      "point": 0.1515151515151515,
+      "lo": 0.030303030303030387,
+      "hi": 0.2727272727272728
+     },
+     "ext8k_minus_shuf (failure excess)": {
+      "point": 0.06060606060606055,
+      "lo": -0.06060606060606055,
+      "hi": 0.18181818181818188
+     }
+    }
+   }
+  },
+  "L": {
+   "n": {
+    "hakea_prostrata": 23,
+    "akebia_trifoliata": 27,
+    "zizania_latifolia": 27,
+    "dryas_octopetala": 35
+   },
+   "hit": {
+    "WT": 0.5535714285714286,
+    "short_2k": 0.5982142857142857,
+    "short_4k": 0.5892857142857143,
+    "sham_del": 0.5625,
+    "swap": 0.4732142857142857
+   },
+   "hit_sp": {
+    "hakea_prostrata": {
+     "WT": 0.6521739130434783,
+     "short_2k": 0.7391304347826086,
+     "short_4k": 0.7391304347826086,
+     "sham_del": 0.6521739130434783,
+     "swap": 0.6086956521739131
+    },
+    "akebia_trifoliata": {
+     "WT": 0.6296296296296297,
+     "short_2k": 0.6666666666666666,
+     "short_4k": 0.7037037037037037,
+     "sham_del": 0.6666666666666666,
+     "swap": 0.5555555555555556
+    },
+    "zizania_latifolia": {
+     "WT": 0.5185185185185185,
+     "short_2k": 0.5185185185185185,
+     "short_4k": 0.5555555555555556,
+     "sham_del": 0.48148148148148145,
+     "swap": 0.4444444444444444
+    },
+    "dryas_octopetala": {
+     "WT": 0.45714285714285713,
+     "short_2k": 0.5142857142857142,
+     "short_4k": 0.42857142857142855,
+     "sham_del": 0.4857142857142857,
+     "swap": 0.34285714285714286
+    }
+   },
+   "junction": {
+    "WT": 0.6517857142857143,
+    "short_2k": 0.7232142857142857,
+    "short_4k": 0.7053571428571429,
+    "sham_del": 0.6696428571428571,
+    "swap": 0.5714285714285714
+   },
+   "ngenes_mean": {
+    "WT": 0.9642857142857143,
+    "short_2k": 0.9553571428571429,
+    "short_4k": 0.9375,
+    "sham_del": 0.9732142857142857,
+    "swap": 0.9910714285714286
+   },
+   "frac_split": {
+    "WT": 0.08928571428571429,
+    "short_2k": 0.07142857142857142,
+    "short_4k": 0.044642857142857144,
+    "sham_del": 0.08035714285714286,
+    "swap": 0.11607142857142858
+   },
+   "contrast": {
+    "rescue_short2k": {
+     "point": 0.044642857142857095,
+     "lo": 0.0,
+     "hi": 0.0982142857142857
+    },
+    "rescue_short4k": {
+     "point": 0.0357142857142857,
+     "lo": -0.008928571428571397,
+     "hi": 0.08928571428571425
+    },
+    "rescue_sham_del": {
+     "point": 0.008928571428571397,
+     "lo": -0.017857142857142905,
+     "hi": 0.03571428571428581
+    },
+    "rescue_swap": {
+     "point": -0.0803571428571429,
+     "lo": -0.1428571428571429,
+     "hi": -0.026785714285714246
+    },
+    "short2k_minus_sham_del": {
+     "point": 0.0357142857142857,
+     "lo": -0.017857142857142794,
+     "hi": 0.0892857142857143
+    },
+    "short2k_minus_swap": {
+     "point": 0.125,
+     "lo": 0.0535714285714286,
+     "hi": 0.1964285714285714
+    }
+   },
+   "contrast_sp": {
+    "hakea_prostrata": {
+     "rescue_short2k": {
+      "point": 0.08695652173913038,
+      "lo": 0.0,
+      "hi": 0.21739130434782605
+     },
+     "rescue_short4k": {
+      "point": 0.08695652173913038,
+      "lo": 0.0,
+      "hi": 0.21739130434782605
+     },
+     "rescue_sham_del": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": -0.04347826086956519,
+      "lo": -0.13043478260869568,
+      "hi": 0.0
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.08695652173913038,
+      "lo": 0.0,
+      "hi": 0.21739130434782605
+     },
+     "short2k_minus_swap": {
+      "point": 0.13043478260869557,
+      "lo": 0.0,
+      "hi": 0.26086956521739135
+     }
+    },
+    "akebia_trifoliata": {
+     "rescue_short2k": {
+      "point": 0.03703703703703698,
+      "lo": -0.07407407407407413,
+      "hi": 0.1481481481481482
+     },
+     "rescue_short4k": {
+      "point": 0.07407407407407407,
+      "lo": 0.0,
+      "hi": 0.18518518518518517
+     },
+     "rescue_sham_del": {
+      "point": 0.03703703703703698,
+      "lo": 0.0,
+      "hi": 0.11111111111111116
+     },
+     "rescue_swap": {
+      "point": -0.07407407407407407,
+      "lo": -0.22222222222222227,
+      "hi": 0.07407407407407407
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.0,
+      "lo": -0.11111111111111116,
+      "hi": 0.1111111111111111
+     },
+     "short2k_minus_swap": {
+      "point": 0.11111111111111105,
+      "lo": -0.03703703703703709,
+      "hi": 0.2592592592592593
+     }
+    },
+    "zizania_latifolia": {
+     "rescue_short2k": {
+      "point": 0.0,
+      "lo": -0.1111111111111111,
+      "hi": 0.1111111111111111
+     },
+     "rescue_short4k": {
+      "point": 0.03703703703703709,
+      "lo": 0.0,
+      "hi": 0.11111111111111116
+     },
+     "rescue_sham_del": {
+      "point": -0.037037037037037035,
+      "lo": -0.11111111111111116,
+      "hi": 0.0
+     },
+     "rescue_swap": {
+      "point": -0.07407407407407407,
+      "lo": -0.2222222222222222,
+      "hi": 0.07407407407407407
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.037037037037037035,
+      "lo": -0.07407407407407407,
+      "hi": 0.1481481481481482
+     },
+     "short2k_minus_swap": {
+      "point": 0.07407407407407407,
+      "lo": -0.07407407407407407,
+      "hi": 0.2222222222222222
+     }
+    },
+    "dryas_octopetala": {
+     "rescue_short2k": {
+      "point": 0.057142857142857106,
+      "lo": 0.0,
+      "hi": 0.14285714285714285
+     },
+     "rescue_short4k": {
+      "point": -0.02857142857142858,
+      "lo": -0.11428571428571432,
+      "hi": 0.05714285714285716
+     },
+     "rescue_sham_del": {
+      "point": 0.02857142857142858,
+      "lo": 0.0,
+      "hi": 0.08571428571428574
+     },
+     "rescue_swap": {
+      "point": -0.11428571428571427,
+      "lo": -0.22857142857142854,
+      "hi": -0.028571428571428525
+     },
+     "short2k_minus_sham_del": {
+      "point": 0.028571428571428525,
+      "lo": -0.05714285714285716,
+      "hi": 0.11428571428571432
+     },
+     "short2k_minus_swap": {
+      "point": 0.17142857142857137,
+      "lo": 0.057142857142857106,
+      "hi": 0.3142857142857142
+     }
+    }
+   }
+  },
+  "window": {
+   "n": 232,
+   "wt_window": 0.5991379310344828,
+   "genome": 0.5905172413793104,
+   "diff_pp": 0.8620689655172376,
+   "wt_window_L": null,
+   "L_window": 0.5535714285714286,
+   "L_genome": 0.5178571428571429,
+   "L_diff_pp": 3.57142857142857,
+   "S_window": 0.6416666666666667,
+   "S_genome": 0.6583333333333333,
+   "S_diff_pp": -1.6666666666666607
+  },
+  "G1": {
+   "S_criterion": true,
+   "L_criterion": false,
+   "satisfied": true
+  }
+ }
+}
