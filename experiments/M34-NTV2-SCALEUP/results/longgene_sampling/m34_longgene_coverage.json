@@ -1,0 +1,82 @@
+{
+ "arabidopsis_thaliana": {
+  "catalog_transcripts": 17804,
+  "eligible_train": {
+   "n": 13325,
+   "affected": 0,
+   "affected_list": [],
+   "max_span": 25800,
+   "n_span_ge_24576": 2,
+   "n_span_ge_36864": 0
+  },
+  "all_catalog_train": {
+   "n": 13487,
+   "affected": 0,
+   "affected_list": [],
+   "max_span": 25800,
+   "n_span_ge_24576": 2,
+   "n_span_ge_36864": 0
+  },
+  "gff_cds_parents_train": {
+   "n": 23648,
+   "affected": 0,
+   "affected_list": [],
+   "n_span_ge_36864": 0
+  }
+ },
+ "oryza_sativa": {
+  "catalog_transcripts": 4993,
+  "eligible_train": {
+   "n": 3284,
+   "affected": 0,
+   "affected_list": [],
+   "max_span": 23716,
+   "n_span_ge_24576": 0,
+   "n_span_ge_36864": 0
+  },
+  "all_catalog_train": {
+   "n": 3377,
+   "affected": 1,
+   "affected_list": [
+    {
+     "id": "rna-XM_066304282.1",
+     "gene": "gene-LOC107276857",
+     "span_bp": 47002,
+     "uncovered_bp": 5841,
+     "n_cells_m30": 4,
+     "n_cells_all": 6,
+     "strand": "-",
+     "eligible": false
+    }
+   ],
+   "max_span": 47002,
+   "n_span_ge_24576": 3,
+   "n_span_ge_36864": 1
+  },
+  "gff_cds_parents_train": {
+   "n": 4821,
+   "affected": 1,
+   "affected_list": [
+    {
+     "id": "rna-XM_066304282.1",
+     "span_bp": 47002,
+     "uncovered_bp": 5841,
+     "contig": "NC_089043.1"
+    }
+   ],
+   "n_span_ge_36864": 2
+  }
+ },
+ "_total": {
+  "n": {
+   "eligible_train": 16609,
+   "all_catalog_train": 16864,
+   "gff_cds_parents_train": 28469
+  },
+  "affected": {
+   "eligible_train": 0,
+   "all_catalog_train": 1,
+   "gff_cds_parents_train": 1
+  }
+ }
+}

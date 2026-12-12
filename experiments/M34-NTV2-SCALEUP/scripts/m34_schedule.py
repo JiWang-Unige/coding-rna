@@ -2,6 +2,8 @@
 Sampler law (one law for all arms, seed 1): per draw, species by the arm's weights (equal per species); then with probability 0.5 a window uniform over
 that species' (training contig, strand, 24,576-bp grid window) pool, else 'gene-first': a uniform labeled eligible gene of that species, then a uniform grid
 window among the (<=5) windows covering its CDS span, on the gene's strand (identical to the M30 sampler).  Validation/DEV/never-used contigs are not in the pool.
+Optional arm key gene_cells: 'm30' (default; `m34_common.gene_cells`, what every arm above was trained with) | 'full' (`gene_cells_full`: every grid
+window overlapping the CDS span, so a gene-first draw can also land on the right end of a span longer than ~37 kb).  Arms without the key are bitwise unchanged.
 Outputs (ont ~/coding-rna/outputs/M34-NTV2-SCALEUP/schedules/): schedule_<arm>.jsonl, schedule_summary.json
 usage: m34_schedule.py [arm ...]
 """
@@ -68,8 +70,12 @@ def positives(P, seqid, strand, a, b):
     return out
 
 
+GENE_CELL_RULES = {'m30': C.gene_cells, 'full': C.gene_cells_full}
+
+
 def draw_schedule(arm, spec, pools):
     rng = np.random.default_rng(spec.get('sampling_seed', SAMPLING_SEED))
+    cell_rule = GENE_CELL_RULES[spec.get('gene_cells', 'm30')]
     names = spec['species']
     w = np.full(len(names), 1.0 / len(names))
     rows = []
@@ -92,7 +98,7 @@ def draw_schedule(arm, spec, pools):
         else:
             mode = 'G'
             gid, c, strand, span = P['genes'][int(rng.integers(len(P['genes'])))]
-            cells = C.gene_cells(span, P['lengths'][c])
+            cells = cell_rule(span, P['lengths'][c])
             a, b = cells[int(rng.integers(len(cells)))]
         rows.append(dict(draw=i, step=i // BATCH + 1, species=key, seqid=c, strand=strand, start=a, end=b, mode=mode,
                          id=f'{key}|{c}|{a}|{strand}', **({'gene': gid} if mode == 'G' else {})))
@@ -139,6 +145,8 @@ def main():
             labeled_genes_exposed_unique_per_species=dict(Counter(k[0] for k in exposures)),
             windows_with_positive_fraction=sum(bool(pos_by_window[r['id']]) for r in rows) / len(rows),
             sampling_seed=spec.get('sampling_seed', SAMPLING_SEED), uniform_fraction=UNIFORM_FRACTION)
+        if 'gene_cells' in spec:                                           # only new arms carry the key; old summaries stay identical
+            summary[arm]['gene_cells'] = spec['gene_cells']
         print(arm, summary[arm]['unique_windows'], summary[arm]['draws_per_species'], flush=True)
     json.dump(summary, open(sp_path, 'w'), indent=1)
 

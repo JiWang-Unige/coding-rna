@@ -133,3 +133,18 @@ def gene_cells(span, length):
     starts = _GRID[length][1]
     i = bisect.bisect_right(starts, span[0]) - 1
     return [(a, b) for a, b in cells[max(0, i - 2):min(len(cells), i + 3)] if a < span[1] and b > span[0]]
+
+
+def gene_cells_full(span, length):
+    """Every grid window (a, b) overlapping the CDS span [s, e).  Fix for the long-gene direction bias of `gene_cells` (Codex audit 2026-12-12):
+    `gene_cells` keeps only the grid cells i-2..i+2 around the cell i that holds s, so when the span reaches past cell i+3 (which starts 36,864 bp
+    after cell i) the right-hand cells are dropped, and beyond cell i+2's end a gene-first draw can never show the gene's right end.  Identical to
+    `gene_cells` whenever the span fits in those cells (every eligible training gene of the two legacy species; 0.6% of those of the 8 new species,
+    see results/longgene_sampling/README.md); kept separate so the
+    frozen M30/M34 schedules are unchanged.  Selected in `m34_schedule` by the arm key gene_cells='full'."""
+    import bisect
+    cells = grid(length)
+    starts = _GRID[length][1]
+    lo = max(0, bisect.bisect_right(starts, span[0] - WIDTH))       # first cell with a > s - WIDTH (can overlap the span)
+    hi = bisect.bisect_left(starts, span[1])                        # cells with a < e
+    return [(a, b) for a, b in cells[lo:hi] if a < span[1] and b > span[0]]
