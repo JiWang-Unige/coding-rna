@@ -14,7 +14,7 @@ LOCK=$HOME/ab-initio-TE/outputs/TE_GPU_LOCK
 CLAIM=$HOME/ab-initio-TE/outputs/TE_GPU_CLAIM
 CPUS=2-7,10-23
 mkdir -p $O/logs
-ev() { echo "{\"t\":\"$(date -Is)\",\"event\":\"$1\"$2}" >> $O/events.jsonl; }
+ev() { echo "{\"t\":\"$(date -Is)\",\"event\":\"$1\"${2:-}}" >> $O/events.jsonl; }
 gpu() {   # gpu <tag> <cmd...> : run under the shared GPU lock, with a claim line
   local tag=$1; shift
   local line="coding-rna GATEA-JOIN $tag pid$$ $(date +%Y-%m-%d_%H:%M:%S)"
