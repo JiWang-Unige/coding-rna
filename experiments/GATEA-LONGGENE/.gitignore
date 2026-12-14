@@ -2,3 +2,4 @@ data/windows.fa
 data/windows.fa.gz
 __pycache__/
 *.pyc
+data/dev_ref/
