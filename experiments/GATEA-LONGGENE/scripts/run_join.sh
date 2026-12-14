@@ -33,11 +33,11 @@ if [ ! -f $O/S1_DONE ]; then
   touch $O/S1_DONE; ev s1_done
 fi
 
-# S2 DEV posterior log_p (tau = 1), then drop the potentials
+# S2 DEV posterior log_p (tau = 1; generanno env as the panel postq, m36_cpu_queue.PY: needs numba), then drop the potentials
 if [ ! -f $O/S2_DONE ]; then
   cd $HOME/coding-rna-reorg/experiments/M33-NTV2-FOLLOWUP/scripts
   for s in NC_003074.8 NC_089041.1; do for st in + -; do
-    nice -n 10 taskset -c $CPUS $PY m33_posterior.py $O/dev_base $s $st 1 $O/dev_post/dev >> $O/logs/s2_post.out 2>> $O/logs/s2_post.err < /dev/null || { ev s2_failed; touch $O/FAILED_S2; exit 1; }
+    nice -n 10 taskset -c $CPUS $HOME/envs/generanno/bin/python m33_posterior.py $O/dev_base $s $st 1 $O/dev_post/dev >> $O/logs/s2_post.out 2>> $O/logs/s2_post.err < /dev/null || { ev s2_failed; touch $O/FAILED_S2; exit 1; }
   done; done
   cd $HOME/coding-rna-reorg/experiments/M34-NTV2-SCALEUP/scripts
   rm -rf $O/dev_base/pot
