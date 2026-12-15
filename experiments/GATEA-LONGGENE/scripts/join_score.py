@@ -18,6 +18,7 @@ TS = (-1.0, -2.0, -3.0)
 DELTAS = (1.0, 2.0, 4.0, 8.0, 16.0, 32.0)
 SPAN_BINS = [('<5k', 0, 5000), ('5-10k', 5000, 10000), ('10-20k', 10000, 20000), ('20-50k', 20000, 50000), ('>=50k', 50000, 10**12)]
 MIN_BP = 60
+ALLOW_MISSING = False
 
 
 def cds_ok(ex):
@@ -66,6 +67,9 @@ def load_runs(runs_path, res_dir):
         p = Path(res_dir) / f"{r['id']}.json"
         r['res'] = json.load(open(p))['segs'] if p.exists() else None
         runs.append(r)
+    missing = [r['id'] for r in runs if r['res'] is None]
+    if missing and not ALLOW_MISSING:                    # hard failure (ChatGPT review R1, D / P1-3): a missing res must not silently fall back to no-join
+        raise SystemExit(f'{len(missing)} runs have no res file, e.g. {missing[:3]}')
     return runs
 
 
@@ -183,23 +187,32 @@ def dev_main(argv):
                 return b['split']
         return 'cross'
     res_ = dict(n_runs=len(runs), n_runs_missing=sum(r['res'] is None for r in runs), grid=[])
-    for subset in (('fit', 'select'), ('gate',)):
-        keep = lambda s, k, sub=subset: split_of(s, k) in sub
+    # runs crossing a fit/select/gate block boundary are not applied (protocol 47 §2; review R1, L-3 / P1-4)
+    run_split = {r['id']: split_of(r['seq'], [(r['genes'][0][0][0], 0), (0, max(g[-1][1] for g in r['genes']))]) for r in runs}
+    res_['n_runs_cross_block'] = sum(v == 'cross' for v in run_split.values())
+
+    def evaluate(subset, t, dl):
+        keep = lambda s, k: split_of(s, k) in subset
         b0 = counts(base, refs, keep, keep)
         tp0, np0, nr0 = (sum(v[i] for v in b0.values()) for i in range(3))
         h10_0 = sum(sum(1 for (st, k, sp), h in zip(refs[s], v[3]) if h is True and sp >= 10000) for s, v in b0.items())
         n10 = sum(sum(1 for (st, k, sp), h in zip(refs[s], v[3]) if h is not None and sp >= 10000) for s, v in b0.items())
-        res_[f'base_{"+".join(subset)}'] = dict(tp=tp0, n_pred=np0, n_ref=nr0, F1=f1(tp0, np0, nr0), hit10=h10_0, n10=n10)
-        for t in TS:
-            for dl in DELTAS:
-                new, acc = apply(base, runs, t, dl)
-                c = counts(new, refs, keep, keep)
-                tp, npr, nr = (sum(v[i] for v in c.values()) for i in range(3))
-                h10 = sum(sum(1 for (st, k, sp), h in zip(refs[s], v[3]) if h is True and sp >= 10000) for s, v in c.items())
-                res_['grid'].append(dict(subset='+'.join(subset), t=t, delta=dl, n_accepted=len(acc), tp=tp, n_pred=npr, dF1=f1(tp, npr, nr) - f1(tp0, np0, nr0),
-                                         dhit10=h10 - h10_0, dtp=tp - tp0, dpred=npr - np0))
+        base_rec = dict(tp=tp0, n_pred=np0, n_ref=nr0, F1=f1(tp0, np0, nr0), hit10=h10_0, n10=n10)
+        if t is None:
+            return base_rec, None
+        sub_runs = [r for r in runs if run_split[r['id']] in subset]
+        new, acc = apply(base, sub_runs, t, dl)
+        c = counts(new, refs, keep, keep)
+        tp, npr, nr = (sum(v[i] for v in c.values()) for i in range(3))
+        h10 = sum(sum(1 for (st, k, sp), h in zip(refs[s], v[3]) if h is True and sp >= 10000) for s, v in c.items())
+        return base_rec, dict(subset='+'.join(subset), t=t, delta=dl, n_accepted=len(acc), tp=tp, n_pred=npr, dF1=f1(tp, npr, nr) - f1(tp0, np0, nr0),
+                              dhit10=h10 - h10_0, dtp=tp - tp0, dpred=npr - np0)
+    res_['base_fit+select'] = evaluate(('fit', 'select'), None, None)[0]
+    for t in TS:
+        for dl in DELTAS:
+            res_['grid'].append(evaluate(('fit', 'select'), t, dl)[1])
     # §4 selection on fit+select
-    G = [g for g in res_['grid'] if g['subset'] == 'fit+select']
+    G = res_['grid']
     ok = [g for g in G if g['dF1'] >= 0 and g['dhit10'] > 0]
     sel = None
     if ok:
@@ -209,7 +222,8 @@ def dev_main(argv):
         sel = tied[0]
     res_['selected'] = sel
     if sel:
-        gate = [g for g in res_['grid'] if g['subset'] == 'gate' and g['t'] == sel['t'] and g['delta'] == sel['delta']][0]
+        # DEV-gate evaluated exactly once, for the selected setting only (protocol 47 §4; review R1, L-2 / P0-2)
+        res_['base_gate'], gate = evaluate(('gate',), sel['t'], sel['delta'])
         res_['gate'] = gate
         res_['verdict_dev'] = 'PASS' if gate['dF1'] >= -0.1 else 'STOP (gate dF1 < -0.1)'
     else:
@@ -276,6 +290,8 @@ def panel_main(argv):
     main, per = panel_eval(base, refs, sp_of, runs, t, dl, boot=2000)
     check = {sp: (per[sp]['tp0'], per[sp]['n_pred0'], per[sp]['n_ref']) == (tot[sp]['tp'], tot[sp]['n_pred'], tot[sp]['n_ref']) for sp in per}
     main['baseline_matches_panel_totals'] = check
+    if not all(check.values()):                          # hard failure (review R1, P1-3)
+        raise SystemExit(f'baseline does not reproduce panel_totals: {check}')
     c1 = main['d_recall10'] >= 5 and main['ci95_d_recall10'][0] > 0
     c2 = main['d_medianF1'] >= 0 and main['ci95_d_medianF1'][0] > -0.3
     c3 = main['n_species_F1_not_lower'] >= 7

@@ -15,6 +15,7 @@ for s, rows in refs.items():
     for st, k, span in rows:
         byseq.setdefault((s, st), []).append(k)
 c, jfrac = Counter(), []
+uref, uhit = set(), set()          # unique references behind same-reference seams (review R1, N-2)
 for run in runs:
     seg = J.choose(run, t, dl)
     if seg is None:
@@ -35,8 +36,10 @@ for run in runs:
         if jg is None or J.ov_bp(jg, r) == 0:
             c['no_joined_gene'] += 1
             continue
+        uref.add((run['seq'], run['strand'], r))
         if jg == r:
             c['exact_hit'] += 1
+            uhit.add((run['seq'], run['strand'], r))
             continue
         rint = [(r[x][1], r[x + 1][0]) for x in range(len(r) - 1)]
         jint = {(jg[x][1], jg[x + 1][0]) for x in range(len(jg) - 1)}
@@ -48,9 +51,11 @@ for run in runs:
         elif bridged[0] in jint:
             c['miss_bridged_intron_exact_other_error'] += 1
         else:
-            don_ok = any(x[0] == bridged[0][0] for x in jint)
-            acc_ok = any(x[1] == bridged[0][1] for x in jint)
+            left_ok = any(x[0] == bridged[0][0] for x in jint)
+            right_ok = any(x[1] == bridged[0][1] for x in jint)
+            # genomic-ascending intron (left, right): '+' strand left = donor, '-' strand left = acceptor (fixed 2026-12-15 after ChatGPT review R1, N-1)
+            don_ok, acc_ok = (left_ok, right_ok) if run['strand'] == '+' else (right_ok, left_ok)
             c['miss_bridged_intron_wrong_' + ('donor_ok' if don_ok else 'acceptor_ok' if acc_ok else 'both_wrong')] += 1
-out = dict(t=t, delta=dl, counts=dict(c), mean_ref_intron_recovered_in_missed=sum(jfrac) / max(len(jfrac), 1), n_missed=len(jfrac))
+out = dict(t=t, delta=dl, unit='same-reference seam (not unique gene)', counts=dict(c), n_unique_refs=len(uref), n_unique_refs_exact=len(uhit), mean_ref_intron_recovered_in_missed=sum(jfrac) / max(len(jfrac), 1), n_missed=len(jfrac))
 json.dump(out, open(outp, 'w'), indent=1)
 print(json.dumps(out, indent=1))

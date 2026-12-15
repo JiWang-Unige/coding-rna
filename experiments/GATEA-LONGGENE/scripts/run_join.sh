@@ -58,7 +58,7 @@ for s in ('NC_003074.8', 'NC_089041.1'):
         p = [g['exons'] for g in json.load(open(f'{O}/dev_post/dev/tau1/{s}_{st}.json'))['genes']]
         same = a == b
         print(s, st, len(a), len(b), 'chains_equal', same, 'post_genes_equal', sorted(map(str, p)) == sorted(map(str, a)))
-        ok &= same
+        ok &= same and sorted(map(str, p)) == sorted(map(str, a))      # post genes must match too (review R1, P1-3)
 sys.exit(0 if ok else 3)
 EOF
   touch $O/S3_DONE; ev s3_done
