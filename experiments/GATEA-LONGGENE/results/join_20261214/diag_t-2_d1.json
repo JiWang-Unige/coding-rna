@@ -1,0 +1,14 @@
+{
+ "t": -2.0,
+ "delta": 1.0,
+ "counts": {
+  "exact_hit": 197,
+  "miss_bridged_intron_exact_other_error": 314,
+  "miss_bridged_intron_wrong_donor_ok": 130,
+  "miss_bridged_intron_wrong_both_wrong": 51,
+  "miss_bridged_intron_wrong_acceptor_ok": 45,
+  "miss_gap_not_in_ref_intron": 3
+ },
+ "mean_ref_intron_recovered_in_missed": 0.6818499544366644,
+ "n_missed": 543
+}
